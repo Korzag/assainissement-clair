@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://assainissement-clair.fr/sitemap.xml
