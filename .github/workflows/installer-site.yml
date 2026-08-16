@@ -1,1 +1,53 @@
+name: Installer Assainissement Clair
 
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - site-content.zip
+      - .github/workflows/installer-site.yml
+
+permissions:
+  contents: write
+
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Vérifier le paquet
+        id: package
+        shell: bash
+        run: |
+          if [ -f site-content.zip ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "Le workflow est prêt. Téléversez maintenant site-content.zip à la racine du dépôt."
+          fi
+
+      - name: Remplacer le dossier public
+        if: steps.package.outputs.present == 'true'
+        shell: bash
+        run: |
+          rm -rf public
+          mkdir -p public
+          unzip -q site-content.zip -d public
+          test -f public/index.html
+          test -f public/sitemap.xml
+
+      - name: Enregistrer la nouvelle version
+        if: steps.package.outputs.present == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public
+          if git diff --cached --quiet; then
+            echo "Aucun changement à publier."
+          else
+            git commit -m "Publier Assainissement Clair V2"
+            git push
+          fi
