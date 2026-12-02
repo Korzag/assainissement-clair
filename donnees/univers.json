@@ -13,17 +13,20 @@
       "name": "Le grand royaume",
       "kind": "Royaume",
       "direction": "Centre",
-      "description": "Le grand royaume continental constitue la majeure partie du monde connu. Il sera divisé en plusieurs régions et territoires. Des villes sont indiquées à titre provisoire sur la carte ; leurs noms et les frontières des régions restent à définir.",
-      "path": "M326 260 Q306 237 337 228 L370 236 398 218 435 226 463 211 490 230 524 215 554 233 592 222 627 238 654 218 684 234 716 219 743 235 775 215 806 229 843 217 876 235 910 224 947 240 987 222 1022 229 1065 214 1108 224 1155 209 1200 219 L1200 646 1158 634 1115 649 1076 637 1042 653 1008 642 974 664 938 649 904 667 872 650 838 670 802 660 766 677 730 657 699 670 668 651 632 665 599 644 564 656 536 635 499 649 468 627 438 633 409 610 379 620 349 592 321 599 302 570 275 556 286 528 264 504 279 476 252 449 270 422 253 396 279 370 267 345 299 324 291 295Z",
+      "description": "Le grand royaume continental s’étend entre la mer occidentale et les Monts Infinis. Sa capitale, Valdérive, se trouve au nord-ouest, près des sources de deux grands fleuves. Quatorze villes sont indiquées sur la carte ; les frontières des provinces restent à définir.",
+      "path": "M1600 270 C1555 253 1537 269 1490 250 C1448 232 1418 270 1380 249 C1353 230 1300 267 1262 246 C1227 225 1201 251 1173 252 C1130 250 1112 237 1077 250 C1050 260 1034 284 1006 271 C978 252 952 263 934 251 C899 228 881 247 851 253 C821 267 806 240 772 250 C744 256 723 234 694 243 C668 250 652 274 634 263 C607 247 590 269 573 252 C545 228 536 247 521 262 C504 277 494 253 478 267 C461 281 449 266 434 288 C420 307 400 304 385 292 C365 282 346 301 337 319 C327 338 300 325 286 348 C277 367 298 379 315 376 C338 365 348 379 342 397 C333 417 351 424 338 443 C326 458 303 443 301 468 C299 491 328 495 331 512 C332 537 308 543 320 564 C340 586 307 592 327 614 C345 627 345 643 341 660 C338 680 362 683 363 701 C360 719 384 729 378 753 C375 777 405 789 426 782 C452 772 462 804 487 796 C509 786 526 808 546 805 C575 800 590 825 615 820 C646 815 657 839 682 825 C705 812 728 853 752 837 C770 825 784 836 802 826 C822 811 840 826 859 819 C883 807 903 832 925 822 C945 813 965 839 994 828 C1020 818 1025 838 1050 825 C1083 811 1094 839 1114 829 C1144 816 1171 852 1195 840 C1222 824 1241 847 1260 831 C1288 810 1301 839 1331 831 C1368 815 1383 842 1420 824 C1452 808 1480 833 1510 821 C1548 808 1572 834 1600 818 Z",
       "label": [
-        575,
-        433
+        770,
+        465
       ],
       "related": [
         "monts-infinis",
         "ile-des-mages",
         "archipel",
-        "ocean"
+        "ocean",
+        "aureance",
+        "selorne",
+        "ville-royaume-1"
       ]
     },
     {
@@ -32,10 +35,10 @@
       "kind": "Territoire inconnu",
       "direction": "Est",
       "description": "Au-delà des Monts Infinis s’étend le monde des gobelins. Sa géographie et ses habitants sont encore largement inconnus du royaume.",
-      "path": "M922 232 L1200 212 1200 658 1154 642 1108 656 1064 646 1024 662 976 670 941 656 914 668 900 621 925 583 896 545 918 504 899 461 925 414 897 371 918 331 905 285Z",
+      "path": "M1224 243 C1253 263 1282 233 1313 250 L1600 230 V900 H1238 C1220 800 1261 760 1224 701 C1186 641 1267 602 1229 541 C1196 491 1248 446 1221 394 C1202 354 1235 305 1224 243 Z",
       "label": [
-        1066,
-        413
+        1413,
+        505
       ],
       "related": [
         "passage-nord",
@@ -51,61 +54,73 @@
       "description": "Une immense chaîne de montagnes forme la frontière orientale du royaume. À son extrémité nord subsiste un passage très étroit vers les terres inconnues.",
       "range": [
         [
-          907,
-          294
+          1224,
+          334
         ],
         [
-          895,
-          323
+          1211,
+          364
         ],
         [
-          917,
-          352
+          1238,
+          397
         ],
         [
-          899,
-          381
+          1220,
+          428
         ],
         [
-          918,
-          410
+          1241,
+          460
         ],
         [
-          904,
-          439
+          1218,
+          493
         ],
         [
-          919,
-          468
+          1236,
+          525
         ],
         [
-          899,
-          497
+          1222,
+          557
         ],
         [
-          918,
-          526
+          1240,
+          590
         ],
         [
-          901,
-          555
+          1225,
+          622
         ],
         [
-          922,
-          584
+          1246,
+          654
         ],
         [
-          902,
-          613
+          1221,
+          686
         ],
         [
-          919,
-          636
+          1242,
+          718
+        ],
+        [
+          1226,
+          750
+        ],
+        [
+          1246,
+          782
+        ],
+        [
+          1233,
+          810
         ]
       ],
       "label": [
-        849,
-        465
+        1307,
+        568
       ],
       "related": [
         "royaume",
@@ -115,17 +130,17 @@
     },
     {
       "id": "passage-nord",
-      "name": "Passage du nord",
+      "name": "Col du Dernier Seuil",
       "kind": "Passage",
       "direction": "Nord-est",
-      "description": "Un passage très étroit, à l’extrémité septentrionale des Monts Infinis, permet de rejoindre les territoires orientaux. Son nom propre et ses caractéristiques restent à définir.",
+      "description": "Le passage étroit à l’extrémité nord des Monts Infinis, qui permet de rejoindre les terres orientales inconnues. Le nom est une proposition pour cette édition de l’atlas.",
       "point": [
-        909,
-        247
+        1217,
+        270
       ],
       "label": [
-        907,
-        204
+        1217,
+        214
       ],
       "related": [
         "monts-infinis",
@@ -138,10 +153,10 @@
       "kind": "Île",
       "direction": "Nord",
       "description": "Une grande île au nord du continent. Elle accueille deux villes principales ainsi que l’Académie de magie.",
-      "path": "M419 93 L444 68 477 73 503 53 537 64 565 44 598 54 627 42 657 64 689 55 720 74 752 81 767 106 748 126 725 128 705 150 678 145 648 160 622 148 591 165 560 151 533 165 501 150 476 155 450 140 429 143 409 119Z",
+      "path": "M565 118 C548 96 581 87 596 70 C608 55 637 61 655 46 C680 29 706 61 730 51 C755 38 780 46 804 35 C831 25 853 51 881 49 C907 48 922 66 945 57 C967 51 991 71 1003 86 C1020 103 1049 99 1045 122 C1043 138 1018 139 1015 154 C1009 173 981 172 963 181 C943 192 926 177 904 190 C878 207 863 189 840 202 C815 215 796 190 770 202 C746 211 730 193 709 197 C680 202 671 181 647 183 C622 183 622 159 600 159 C578 162 558 142 565 118 Z",
       "label": [
-        589,
-        26
+        800,
+        23
       ],
       "related": [
         "ville-mages-1",
@@ -152,17 +167,17 @@
     },
     {
       "id": "ville-mages-1",
-      "name": "Première ville",
-      "kind": "Ville — nom à définir",
+      "name": "Astelune",
+      "kind": "Ville",
       "direction": "Île des Mages",
-      "description": "L’une des deux villes principales de l’Île des Mages. Son nom, sa population et son histoire seront définis ultérieurement.",
+      "description": "Ville de la partie occidentale de l’Île des Mages.",
       "point": [
-        476,
-        104
+        650,
+        116
       ],
       "label": [
-        476,
-        137
+        650,
+        148
       ],
       "parent": "ile-des-mages",
       "related": [
@@ -172,17 +187,17 @@
     },
     {
       "id": "ville-mages-2",
-      "name": "Seconde ville",
-      "kind": "Ville — nom à définir",
+      "name": "Serevane",
+      "kind": "Ville",
       "direction": "Île des Mages",
-      "description": "La seconde des deux villes principales de l’Île des Mages. Son nom, sa population et son histoire seront définis ultérieurement.",
+      "description": "Ville de la partie orientale de l’Île des Mages.",
       "point": [
-        704,
-        104
+        959,
+        116
       ],
       "label": [
-        704,
-        137
+        959,
+        148
       ],
       "parent": "ile-des-mages",
       "related": [
@@ -197,12 +212,12 @@
       "direction": "Île des Mages",
       "description": "L’Académie de magie se trouve sur l’Île des Mages. Son fonctionnement, ses enseignements et son histoire restent à définir.",
       "point": [
-        590,
-        88
+        801,
+        110
       ],
       "label": [
-        590,
-        124
+        801,
+        153
       ],
       "parent": "ile-des-mages",
       "related": [
@@ -217,8 +232,8 @@
       "direction": "Ouest",
       "description": "Neuf petites îles se trouvent à l’ouest du continent. Leurs noms, leurs habitants, leurs particularités et leurs histoires seront définis progressivement.",
       "label": [
-        153,
-        216
+        159,
+        235
       ],
       "related": [
         "ile-1",
@@ -241,14 +256,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        104,
-        279,
-        25,
-        17
+        120,
+        315,
+        38,
+        26
       ],
       "label": [
-        104,
-        283
+        120,
+        315
       ]
     },
     {
@@ -260,14 +275,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        180,
-        315,
-        27,
-        19
+        217,
+        366,
+        33,
+        24
       ],
       "label": [
-        180,
-        319
+        217,
+        366
       ]
     },
     {
@@ -279,14 +294,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        72,
-        358,
-        20,
-        26
+        81,
+        424,
+        27,
+        42
       ],
       "label": [
-        72,
-        362
+        81,
+        424
       ]
     },
     {
@@ -298,14 +313,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        135,
-        394,
-        28,
-        21
+        165,
+        470,
+        40,
+        30
       ],
       "label": [
-        135,
-        398
+        165,
+        470
       ]
     },
     {
@@ -317,14 +332,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        203,
-        426,
-        23,
-        29
+        239,
+        542,
+        26,
+        40
       ],
       "label": [
-        203,
-        430
+        239,
+        542
       ]
     },
     {
@@ -336,14 +351,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        69,
-        466,
-        23,
-        17
+        78,
+        575,
+        35,
+        24
       ],
       "label": [
-        69,
-        470
+        78,
+        575
       ]
     },
     {
@@ -355,14 +370,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        144,
-        508,
-        30,
-        22
+        159,
+        647,
+        46,
+        29
       ],
       "label": [
-        144,
-        512
+        159,
+        647
       ]
     },
     {
@@ -374,14 +389,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        214,
-        556,
-        21,
-        24
+        247,
+        712,
+        26,
+        37
       ],
       "label": [
-        214,
-        560
+        247,
+        712
       ]
     },
     {
@@ -393,14 +408,14 @@
       "parent": "archipel",
       "related": [],
       "island": [
-        92,
-        587,
-        26,
-        18
+        98,
+        770,
+        37,
+        23
       ],
       "label": [
-        92,
-        591
+        98,
+        770
       ]
     },
     {
@@ -410,8 +425,8 @@
       "direction": "Sud",
       "description": "Au sud du royaume s’étend un immense océan. Aucune terre n’y est connue.",
       "label": [
-        599,
-        744
+        800,
+        930
       ],
       "related": [
         "royaume"
@@ -419,111 +434,624 @@
     },
     {
       "id": "ville-royaume-1",
-      "name": "Ville du royaume 1",
-      "mapName": "Ville 1",
-      "kind": "Ville — nom à définir",
+      "slug": "valderive",
+      "name": "Valdérive",
+      "kind": "Ville — capitale",
+      "capital": true,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Capitale du grand royaume, au nord-ouest du continent. Les deux grands fleuves, l’Auréance et la Sélorne, prennent naissance aux abords de la cité, de part et d’autre des hauteurs.",
       "point": [
-        385,
-        320
+        485,
+        365
       ],
       "label": [
-        385,
-        349
+        485,
+        401
       ],
       "parent": "royaume",
-      "related": []
+      "related": [
+        "aureance",
+        "selorne"
+      ]
     },
     {
       "id": "ville-royaume-2",
-      "name": "Ville du royaume 2",
-      "mapName": "Ville 2",
-      "kind": "Ville — nom à définir",
+      "slug": "brumecap",
+      "name": "Brumecap",
+      "kind": "Ville",
+      "capital": false,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Ville de la côte occidentale, près de l’estuaire de l’Auréance.",
       "point": [
-        590,
-        310
+        354,
+        449
       ],
       "label": [
-        590,
-        339
+        368,
+        479
       ],
       "parent": "royaume",
       "related": []
     },
     {
       "id": "ville-royaume-3",
-      "name": "Ville du royaume 3",
-      "mapName": "Ville 3",
-      "kind": "Ville — nom à définir",
+      "slug": "hauterive",
+      "name": "Hauterive",
+      "kind": "Ville",
+      "capital": false,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Ville des terres septentrionales du royaume.",
       "point": [
-        775,
-        330
+        657,
+        314
       ],
       "label": [
-        775,
-        359
+        657,
+        343
       ],
       "parent": "royaume",
       "related": []
     },
     {
       "id": "ville-royaume-4",
-      "name": "Ville du royaume 4",
-      "mapName": "Ville 4",
-      "kind": "Ville — nom à définir",
+      "slug": "clairval",
+      "name": "Clairval",
+      "kind": "Ville",
+      "capital": false,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Ville au nord des plaines centrales.",
       "point": [
-        345,
-        465
+        838,
+        324
       ],
       "label": [
-        345,
-        494
+        838,
+        353
       ],
       "parent": "royaume",
       "related": []
     },
     {
       "id": "ville-royaume-5",
-      "name": "Ville du royaume 5",
-      "mapName": "Ville 5",
-      "kind": "Ville — nom à définir",
+      "slug": "gardefer",
+      "name": "Gardefer",
+      "kind": "Ville",
+      "capital": false,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Ville située dans le nord-est du royaume, en deçà des Monts Infinis.",
       "point": [
-        470,
-        565
+        1062,
+        315
       ],
       "label": [
-        470,
-        594
+        1062,
+        344
       ],
       "parent": "royaume",
       "related": []
     },
     {
       "id": "ville-royaume-6",
-      "name": "Ville du royaume 6",
-      "mapName": "Ville 6",
-      "kind": "Ville — nom à définir",
+      "slug": "rochebrune",
+      "name": "Rochebrune",
+      "kind": "Ville",
+      "capital": false,
       "direction": "Grand royaume",
-      "description": "Repère géographique provisoire d’une ville du royaume continental. Son nom, sa fonction, sa population et son histoire restent à définir.",
+      "description": "Ville des contreforts orientaux.",
       "point": [
-        735,
-        570
+        1116,
+        451
       ],
       "label": [
-        735,
-        599
+        1116,
+        480
       ],
       "parent": "royaume",
       "related": []
+    },
+    {
+      "id": "ville-royaume-7",
+      "slug": "mirelande",
+      "name": "Mirelande",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville située à l’est du bassin de la Sélorne.",
+      "point": [
+        1014,
+        575
+      ],
+      "label": [
+        1014,
+        604
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-8",
+      "slug": "val-de-cendre",
+      "name": "Val-de-Cendre",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville du sud-est, au pied des Monts Infinis.",
+      "point": [
+        1128,
+        744
+      ],
+      "label": [
+        1128,
+        773
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-9",
+      "slug": "selvar",
+      "name": "Selvar",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville proche de l’embouchure méridionale de la Sélorne.",
+      "point": [
+        903,
+        771
+      ],
+      "label": [
+        903,
+        800
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-10",
+      "slug": "port-aubier",
+      "name": "Port-Aubier",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville de la côte sud du royaume.",
+      "point": [
+        677,
+        766
+      ],
+      "label": [
+        677,
+        795
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-11",
+      "slug": "montfauve",
+      "name": "Montfauve",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville située dans les collines du sud-ouest.",
+      "point": [
+        479,
+        727
+      ],
+      "label": [
+        479,
+        756
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-12",
+      "slug": "belorme",
+      "name": "Belorme",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville de l’ouest du royaume, proche des terres boisées.",
+      "point": [
+        385,
+        610
+      ],
+      "label": [
+        385,
+        639
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-13",
+      "slug": "lysandre",
+      "name": "Lysandre",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville du bassin intérieur de la Sélorne.",
+      "point": [
+        615,
+        514
+      ],
+      "label": [
+        615,
+        543
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "id": "ville-royaume-14",
+      "slug": "orvannes",
+      "name": "Orvannes",
+      "kind": "Ville",
+      "capital": false,
+      "direction": "Grand royaume",
+      "description": "Ville des plaines méridionales, traversées par les eaux du grand bassin fluvial.",
+      "point": [
+        795,
+        600
+      ],
+      "label": [
+        795,
+        629
+      ],
+      "parent": "royaume",
+      "related": []
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [
+        "ville-royaume-1",
+        "ville-royaume-2"
+      ],
+      "id": "aureance",
+      "name": "L’Auréance",
+      "kind": "Fleuve",
+      "description": "Un des deux grands fleuves issus des hauteurs de Valdérive. Il s’écoule vers l’ouest, puis rejoint la mer près de Brumecap.",
+      "path": "M478 359 C466 375 459 389 448 396 S433 400 421 413 S402 415 393 429 S375 442 354 449 S333 452 310 454",
+      "label": [
+        411,
+        394
+      ],
+      "angle": -20
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [
+        "ville-royaume-1",
+        "ville-royaume-9",
+        "ville-royaume-13",
+        "ville-royaume-14"
+      ],
+      "id": "selorne",
+      "name": "La Sélorne",
+      "kind": "Fleuve",
+      "description": "Le second grand fleuve prend naissance près de Valdérive. Il traverse les terres intérieures vers le sud-est et se jette dans l’océan du sud près de Selvar.",
+      "path": "M491 369 C503 390 514 394 529 414 S544 443 568 461 S602 484 615 514 S644 550 679 562 S710 584 744 590 S775 598 795 600 S826 624 831 649 S864 676 873 700 S898 740 903 771 S895 803 910 824",
+      "label": [
+        693,
+        551
+      ],
+      "angle": 19
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "bois-de-lorne",
+      "name": "Bois de Lorne",
+      "kind": "Forêt",
+      "description": "Massif forestier situé au nord des terres intérieures, entre Valdérive et Hauterive.",
+      "groves": [
+        [
+          567,
+          322,
+          67,
+          31
+        ],
+        [
+          591,
+          360,
+          62,
+          27
+        ]
+      ],
+      "label": [
+        590,
+        300
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "foret-des-cornes",
+      "name": "Forêt des Cornes",
+      "kind": "Forêt",
+      "description": "Grande forêt des terres occidentales, au nord-est de Belorme.",
+      "groves": [
+        [
+          459,
+          511,
+          71,
+          45
+        ],
+        [
+          505,
+          558,
+          53,
+          30
+        ]
+      ],
+      "label": [
+        464,
+        492
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "sylve-noire",
+      "name": "La Sylve Noire",
+      "kind": "Forêt",
+      "description": "Vaste forêt située dans les terres de l’est, en deçà des montagnes.",
+      "groves": [
+        [
+          1002,
+          401,
+          61,
+          44
+        ],
+        [
+          1055,
+          490,
+          48,
+          31
+        ],
+        [
+          973,
+          466,
+          49,
+          33
+        ]
+      ],
+      "label": [
+        1020,
+        387
+      ]
+    },
+    {
+      "parent": "ile-des-mages",
+      "direction": "Île des Mages",
+      "related": [],
+      "id": "bois-des-voiles",
+      "name": "Bois des Voiles",
+      "kind": "Forêt",
+      "description": "Forêt située sur l’Île des Mages, au sud-ouest de l’académie.",
+      "groves": [
+        [
+          720,
+          168,
+          45,
+          19
+        ]
+      ],
+      "label": [
+        721,
+        190
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "foret-de-ronce",
+      "name": "Forêt de Ronce",
+      "kind": "Forêt",
+      "description": "Forêt méridionale entre les plaines intérieures et la côte sud.",
+      "groves": [
+        [
+          748,
+          702,
+          56,
+          35
+        ],
+        [
+          800,
+          725,
+          45,
+          27
+        ]
+      ],
+      "label": [
+        760,
+        676
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [
+        "ville-royaume-1",
+        "aureance",
+        "selorne"
+      ],
+      "id": "hauteurs-de-valderive",
+      "name": "Hauteurs de Valdérive",
+      "kind": "Collines",
+      "description": "Les hauteurs autour de la capitale, où se trouvent les sources des deux grands fleuves.",
+      "hills": [
+        [
+          425,
+          329,
+          41,
+          20
+        ],
+        [
+          480,
+          311,
+          44,
+          20
+        ],
+        [
+          526,
+          335,
+          28,
+          18
+        ]
+      ],
+      "label": [
+        470,
+        291
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [
+        "ville-royaume-11"
+      ],
+      "id": "collines-fauves",
+      "name": "Collines Fauves",
+      "kind": "Collines",
+      "description": "Région vallonnée de la partie sud-ouest du royaume.",
+      "hills": [
+        [
+          434,
+          683,
+          38,
+          22
+        ],
+        [
+          508,
+          668,
+          45,
+          24
+        ],
+        [
+          553,
+          700,
+          34,
+          19
+        ]
+      ],
+      "label": [
+        503,
+        644
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "lac-miroir",
+      "name": "Lac du Miroir",
+      "kind": "Lac",
+      "description": "Lac des plaines centrales, alimenté par les eaux des hauteurs orientales.",
+      "lake": "M881 409 C901 394 923 401 927 419 C930 437 908 441 913 456 C912 474 887 479 875 461 C864 445 861 427 881 409 Z",
+      "label": [
+        895,
+        485
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "marais-gris",
+      "name": "Marais Gris",
+      "kind": "Marais",
+      "description": "Zone humide des basses terres, à l’ouest de l’estuaire de la Sélorne.",
+      "marsh": [
+        830,
+        781,
+        39,
+        22
+      ],
+      "label": [
+        805,
+        809
+      ]
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [
+        "passage-nord"
+      ],
+      "id": "fort-veille",
+      "name": "Fort de la Veille",
+      "kind": "Forteresse",
+      "description": "Forteresse marquée à l’entrée occidentale du passage septentrional des Monts Infinis. Son histoire reste à définir.",
+      "point": [
+        1149,
+        270
+      ],
+      "label": [
+        1136,
+        246
+      ],
+      "symbol": "fort"
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "ruines-erynd",
+      "name": "Ruines d’Erynd",
+      "kind": "Ruines",
+      "description": "Site de ruines signalé dans les terres intérieures. Son origine et son histoire ne sont pas encore établies.",
+      "point": [
+        710,
+        420
+      ],
+      "label": [
+        710,
+        450
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "sanctuaire-aube",
+      "name": "Sanctuaire de l’Aube",
+      "kind": "Sanctuaire",
+      "description": "Lieu remarquable indiqué dans les terres du sud. Sa fonction religieuse et son histoire restent à préciser.",
+      "point": [
+        622,
+        665
+      ],
+      "label": [
+        622,
+        696
+      ],
+      "symbol": "temple"
+    },
+    {
+      "parent": "royaume",
+      "direction": "Grand royaume",
+      "related": [],
+      "id": "gouffre-oubli",
+      "name": "Gouffre de l’Oubli",
+      "kind": "Gouffre",
+      "description": "Site naturel marqué au pied des Monts Infinis. Sa profondeur et son histoire restent à définir.",
+      "point": [
+        1144,
+        606
+      ],
+      "label": [
+        1144,
+        635
+      ],
+      "symbol": "cave"
     }
   ],
   "entities": [
@@ -738,5 +1266,27 @@
     ],
     "complementaryUnlockLevel": 5,
     "complementaryClasses": []
+  },
+  "atlas": {
+    "width": 1600,
+    "height": 1000,
+    "edition": 3,
+    "tributaries": [
+      "M580 380 C588 404 560 429 568 461",
+      "M684 484 C680 519 650 531 679 562",
+      "M1040 375 C1017 387 971 398 925 419",
+      "M879 461 C856 476 851 504 835 530 S804 573 795 600",
+      "M1089 655 C1042 650 998 665 966 682 S914 700 873 700",
+      "M552 685 C605 670 649 659 682 632 S721 603 744 590"
+    ],
+    "routes": [
+      "M354 449 Q409 412 485 365 Q565 318 657 314 T838 324 Q943 286 1062 315 T1149 270",
+      "M354 449 Q358 530 385 610 Q421 679 479 727 Q566 775 677 766 T903 771 Q1026 790 1128 744",
+      "M485 365 Q571 436 615 514 Q711 550 795 600 T903 771",
+      "M838 324 Q921 365 1014 575 Q1060 665 1128 744",
+      "M1062 315 Q1108 367 1116 451 Q1076 517 1014 575",
+      "M385 610 Q484 580 615 514 M677 766 Q726 672 795 600",
+      "M650 116 Q726 102 801 110 T959 116"
+    ]
   }
 }
