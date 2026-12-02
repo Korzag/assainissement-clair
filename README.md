@@ -4,7 +4,7 @@ Site statique et encyclopédie d’un univers original de jeu de rôle. Les page
 
 ## Développement
 
-- `donnees/univers.json` : faits établis, lieux, tracés provisoires, relations, dix fiches de classes et collections futures. Les identifiants sont stables ; les intitulés numérotés ne sont pas des noms canoniques.
+- `donnees/univers.json` : faits établis, lieux, tracés provisoires, relations, quatre classes principales, niveaux 1 à 5 et classes complémentaires et collections futures. Les identifiants sont stables ; les intitulés numérotés ne sont pas des noms canoniques.
 - `construire.mjs` : génération des pages, des fiches, du sitemap et de la carte SVG. Node.js, sans dépendance externe.
 - `sources/` : styles et interactions. Les copies dans public sont générées.
 - `public/` : résultat statique prêt à déployer.
@@ -15,6 +15,6 @@ Pour tester : `python3 -m http.server 8000 --directory public`, puis ouvrir http
 
 ## Ajouter du contenu
 
-Compléter les entrées dans le JSON, conserver les identifiants et renseigner les relations. Les champs non connus restent nuls ou explicitement à définir. Les classes et les lieux ont des pages propres. Les collections futures sont préparées mais leur rendu spécifique devra être ajouté lorsqu’elles seront documentées. Ne pas inventer de lore. Le domaine actuel est conservé dans le sitemap.
+Compléter les entrées dans le JSON, conserver les identifiants et renseigner les relations. Les champs non connus restent nuls ou explicitement à définir. Les classes et les lieux ont des pages propres. Les villes du royaume sont ajoutées par des entrées géographiques avec coordonnées et parent `royaume`. Les classes complémentaires sont définies dans `classSystem.complementaryClasses`, chacune avec un identifiant, un nom et `baseClassIds` pour les rattacher aux classes principales. Les collections futures sont préparées mais leur rendu spécifique devra être ajouté lorsqu’elles seront documentées. Ne pas inventer de lore. Le domaine actuel est conservé dans le sitemap.
 
 Le site public sera remplacé uniquement après fusion de la branche et déploiement par Cloudflare Pages. Les proportions, formes des côtes, emplacements des villes et tracés de l’atlas sont des choix graphiques provisoires.
