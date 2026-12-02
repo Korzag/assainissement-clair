@@ -18,3 +18,7 @@ Pour tester : `python3 -m http.server 8000 --directory public`, puis ouvrir http
 Compléter les entrées dans le JSON, conserver les identifiants et renseigner les relations. Les champs non connus restent nuls ou explicitement à définir. Les classes et les lieux ont des pages propres. Les villes du royaume sont ajoutées par des entrées géographiques avec coordonnées et parent `royaume`. Les classes complémentaires sont définies dans `classSystem.complementaryClasses`, chacune avec un identifiant, un nom et `baseClassIds` pour les rattacher aux classes principales. Les collections futures sont préparées mais leur rendu spécifique devra être ajouté lorsqu’elles seront documentées. Ne pas inventer de lore. Le domaine actuel est conservé dans le sitemap.
 
 Le site public sera remplacé uniquement après fusion de la branche et déploiement par Cloudflare Pages. Les proportions, formes des côtes, emplacements des villes et tracés de l’atlas sont des choix graphiques provisoires.
+
+## Atlas — édition III
+
+La carte est générée en SVG à partir des entrées géographiques : côtes (`path`), villes et sites (`point`, `label`), forêts (`groves`), collines (`hills`), fleuves (`path`), et routes/affluents (`atlas`). Les noms et localisations inventés pour cette édition peuvent être ajustés. La capitale a deux sources proches, de part et d’autre des hauteurs. Les symboles sont vectoriels, sans image externe.

@@ -2,7 +2,7 @@
 (() => {
  const svg=document.getElementById("world-map"), viewport=document.querySelector(".atlas-window");
  if(!svg||!viewport)return;
- const W=1200,H=800; let scale=1,x=0,y=0,drag=null,suppress=false;
+ const W=svg.viewBox.baseVal.width,H=svg.viewBox.baseVal.height; let scale=1,x=0,y=0,drag=null,suppress=false;
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
  function render(){x=clamp(x,0,W-W/scale);y=clamp(y,0,H-H/scale);svg.setAttribute("viewBox",[x,y,W/scale,H/scale].join(" "));viewport.classList.toggle("zoomed",scale>1);}
  function coords(clientX,clientY){const p=svg.createSVGPoint();p.x=clientX;p.y=clientY;return p.matrixTransform(svg.getScreenCTM().inverse());}
