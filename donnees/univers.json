@@ -1,0 +1,603 @@
+{
+  "title": "ARTHESYA",
+  "tagline": "Aux frontières du monde connu",
+  "intro": [
+    "Au-delà des royaumes, des océans et des montagnes s’étendent des terres dont nul ne connaît véritablement les secrets.",
+    "Au nord, les mages possèdent leur propre île. À l’ouest, neuf îles émergent des eaux. À l’est, les Monts Infinis constituent la frontière du monde connu.",
+    "Derrière eux s’étend un territoire mystérieux : celui des gobelins.",
+    "Arthesya est un univers à explorer, dont l’histoire reste à écrire."
+  ],
+  "geography": [
+    {
+      "id": "royaume",
+      "name": "Le grand royaume",
+      "kind": "Royaume",
+      "direction": "Centre",
+      "description": "Le grand royaume continental constitue la majeure partie du monde connu. Il sera divisé en plusieurs régions et territoires, dont les noms et les frontières restent à définir.",
+      "path": "M326 260 Q306 237 337 228 L370 236 398 218 435 226 463 211 490 230 524 215 554 233 592 222 627 238 654 218 684 234 716 219 743 235 775 215 806 229 843 217 876 235 910 224 947 240 987 222 1022 229 1065 214 1108 224 1155 209 1200 219 L1200 646 1158 634 1115 649 1076 637 1042 653 1008 642 974 664 938 649 904 667 872 650 838 670 802 660 766 677 730 657 699 670 668 651 632 665 599 644 564 656 536 635 499 649 468 627 438 633 409 610 379 620 349 592 321 599 302 570 275 556 286 528 264 504 279 476 252 449 270 422 253 396 279 370 267 345 299 324 291 295Z",
+      "label": [
+        575,
+        433
+      ],
+      "related": [
+        "monts-infinis",
+        "ile-des-mages",
+        "archipel",
+        "ocean"
+      ]
+    },
+    {
+      "id": "terres-inconnues",
+      "name": "Terres inconnues",
+      "kind": "Territoire inconnu",
+      "direction": "Est",
+      "description": "Au-delà des Monts Infinis s’étend le monde des gobelins. Sa géographie et ses habitants sont encore largement inconnus du royaume.",
+      "path": "M922 232 L1200 212 1200 658 1154 642 1108 656 1064 646 1024 662 976 670 941 656 914 668 900 621 925 583 896 545 918 504 899 461 925 414 897 371 918 331 905 285Z",
+      "label": [
+        1066,
+        413
+      ],
+      "related": [
+        "passage-nord",
+        "monts-infinis",
+        "gobelins"
+      ]
+    },
+    {
+      "id": "monts-infinis",
+      "name": "Les Monts Infinis",
+      "kind": "Chaîne montagneuse",
+      "direction": "Est",
+      "description": "Une immense chaîne de montagnes forme la frontière orientale du royaume. À son extrémité nord subsiste un passage très étroit vers les terres inconnues.",
+      "range": [
+        [
+          907,
+          294
+        ],
+        [
+          895,
+          323
+        ],
+        [
+          917,
+          352
+        ],
+        [
+          899,
+          381
+        ],
+        [
+          918,
+          410
+        ],
+        [
+          904,
+          439
+        ],
+        [
+          919,
+          468
+        ],
+        [
+          899,
+          497
+        ],
+        [
+          918,
+          526
+        ],
+        [
+          901,
+          555
+        ],
+        [
+          922,
+          584
+        ],
+        [
+          902,
+          613
+        ],
+        [
+          919,
+          636
+        ]
+      ],
+      "label": [
+        849,
+        465
+      ],
+      "related": [
+        "royaume",
+        "passage-nord",
+        "terres-inconnues"
+      ]
+    },
+    {
+      "id": "passage-nord",
+      "name": "Passage du nord",
+      "kind": "Passage",
+      "direction": "Nord-est",
+      "description": "Un passage très étroit, à l’extrémité septentrionale des Monts Infinis, permet de rejoindre les territoires orientaux. Son nom propre et ses caractéristiques restent à définir.",
+      "point": [
+        909,
+        247
+      ],
+      "label": [
+        907,
+        204
+      ],
+      "related": [
+        "monts-infinis",
+        "terres-inconnues"
+      ]
+    },
+    {
+      "id": "ile-des-mages",
+      "name": "L’Île des Mages",
+      "kind": "Île",
+      "direction": "Nord",
+      "description": "Une grande île au nord du continent. Elle accueille deux villes principales ainsi que l’Académie de magie.",
+      "path": "M419 93 L444 68 477 73 503 53 537 64 565 44 598 54 627 42 657 64 689 55 720 74 752 81 767 106 748 126 725 128 705 150 678 145 648 160 622 148 591 165 560 151 533 165 501 150 476 155 450 140 429 143 409 119Z",
+      "label": [
+        589,
+        26
+      ],
+      "related": [
+        "ville-mages-1",
+        "ville-mages-2",
+        "academie",
+        "royaume"
+      ]
+    },
+    {
+      "id": "ville-mages-1",
+      "name": "Première ville",
+      "kind": "Ville — nom à définir",
+      "direction": "Île des Mages",
+      "description": "L’une des deux villes principales de l’Île des Mages. Son nom, sa population et son histoire seront définis ultérieurement.",
+      "point": [
+        476,
+        104
+      ],
+      "label": [
+        476,
+        137
+      ],
+      "parent": "ile-des-mages",
+      "related": [
+        "academie",
+        "ville-mages-2"
+      ]
+    },
+    {
+      "id": "ville-mages-2",
+      "name": "Seconde ville",
+      "kind": "Ville — nom à définir",
+      "direction": "Île des Mages",
+      "description": "La seconde des deux villes principales de l’Île des Mages. Son nom, sa population et son histoire seront définis ultérieurement.",
+      "point": [
+        704,
+        104
+      ],
+      "label": [
+        704,
+        137
+      ],
+      "parent": "ile-des-mages",
+      "related": [
+        "academie",
+        "ville-mages-1"
+      ]
+    },
+    {
+      "id": "academie",
+      "name": "Académie de magie",
+      "kind": "Institution",
+      "direction": "Île des Mages",
+      "description": "L’Académie de magie se trouve sur l’Île des Mages. Son fonctionnement, ses enseignements et son histoire restent à définir.",
+      "point": [
+        590,
+        88
+      ],
+      "label": [
+        590,
+        124
+      ],
+      "parent": "ile-des-mages",
+      "related": [
+        "ville-mages-1",
+        "ville-mages-2"
+      ]
+    },
+    {
+      "id": "archipel",
+      "name": "L’archipel des neuf îles",
+      "kind": "Archipel",
+      "direction": "Ouest",
+      "description": "Neuf petites îles se trouvent à l’ouest du continent. Leurs noms, leurs habitants, leurs particularités et leurs histoires seront définis progressivement.",
+      "label": [
+        153,
+        216
+      ],
+      "related": [
+        "ile-1",
+        "ile-2",
+        "ile-3",
+        "ile-4",
+        "ile-5",
+        "ile-6",
+        "ile-7",
+        "ile-8",
+        "ile-9"
+      ]
+    },
+    {
+      "id": "ile-1",
+      "name": "Île 1",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        104,
+        279,
+        25,
+        17
+      ],
+      "label": [
+        104,
+        283
+      ]
+    },
+    {
+      "id": "ile-2",
+      "name": "Île 2",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        180,
+        315,
+        27,
+        19
+      ],
+      "label": [
+        180,
+        319
+      ]
+    },
+    {
+      "id": "ile-3",
+      "name": "Île 3",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        72,
+        358,
+        20,
+        26
+      ],
+      "label": [
+        72,
+        362
+      ]
+    },
+    {
+      "id": "ile-4",
+      "name": "Île 4",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        135,
+        394,
+        28,
+        21
+      ],
+      "label": [
+        135,
+        398
+      ]
+    },
+    {
+      "id": "ile-5",
+      "name": "Île 5",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        203,
+        426,
+        23,
+        29
+      ],
+      "label": [
+        203,
+        430
+      ]
+    },
+    {
+      "id": "ile-6",
+      "name": "Île 6",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        69,
+        466,
+        23,
+        17
+      ],
+      "label": [
+        69,
+        470
+      ]
+    },
+    {
+      "id": "ile-7",
+      "name": "Île 7",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        144,
+        508,
+        30,
+        22
+      ],
+      "label": [
+        144,
+        512
+      ]
+    },
+    {
+      "id": "ile-8",
+      "name": "Île 8",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        214,
+        556,
+        21,
+        24
+      ],
+      "label": [
+        214,
+        560
+      ]
+    },
+    {
+      "id": "ile-9",
+      "name": "Île 9",
+      "kind": "Île — nom à définir",
+      "direction": "Archipel de l’ouest",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "parent": "archipel",
+      "related": [],
+      "island": [
+        92,
+        587,
+        26,
+        18
+      ],
+      "label": [
+        92,
+        591
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Océan du sud",
+      "kind": "Océan",
+      "direction": "Sud",
+      "description": "Au sud du royaume s’étend un immense océan. Aucune terre n’y est connue.",
+      "label": [
+        599,
+        744
+      ],
+      "related": [
+        "royaume"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "gobelins",
+      "name": "Les gobelins",
+      "kind": "Peuple",
+      "description": "Le monde des gobelins se trouve à l’est des Monts Infinis. Leur société, leur culture et leurs caractéristiques restent à définir.",
+      "related": [
+        "terres-inconnues"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "classe-1",
+      "name": null,
+      "slot": 1,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-2",
+      "name": null,
+      "slot": 2,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-3",
+      "name": null,
+      "slot": 3,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-4",
+      "name": null,
+      "slot": 4,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-5",
+      "name": null,
+      "slot": 5,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-6",
+      "name": null,
+      "slot": 6,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-7",
+      "name": null,
+      "slot": 7,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-8",
+      "name": null,
+      "slot": 8,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-9",
+      "name": null,
+      "slot": 9,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    },
+    {
+      "id": "classe-10",
+      "name": null,
+      "slot": 10,
+      "illustration": null,
+      "description": null,
+      "role": null,
+      "caracteristiques": null,
+      "competences": null,
+      "equipement": null,
+      "capacites": null,
+      "progression": null,
+      "forces": null,
+      "faiblesses": null,
+      "place": null
+    }
+  ],
+  "collections": {
+    "personnages": [],
+    "creatures": [],
+    "objets": [],
+    "sorts": [],
+    "quetes": [],
+    "factions": [],
+    "evenements": []
+  }
+}

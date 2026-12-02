@@ -1,11 +1,20 @@
-# La Marge civique
+# ARTHESYA
 
-Blog politique statique. Cloudflare Pages peut continuer à servir le dossier `public/` avec la configuration existante.
+Site statique et encyclopédie d’un univers original de jeu de rôle. Les pages sont préconstruites dans `public/` : Cloudflare Pages peut continuer à servir ce dossier sans changer la configuration de publication. L’ancien blog demeure accessible dans l’historique Git, mais ses fichiers ne sont plus présents dans cette version.
 
-## Publier une chronique
+## Développement
 
-Dupliquer un fichier JSON dans `chroniques/`. Son nom détermine l’adresse de l’article. Renseigner le titre, la date (AAAA-MM-JJ), la rubrique, le chapeau, un extrait du texte et les paragraphes. La chronique la plus récente passe à la une.
+- `donnees/univers.json` : faits établis, lieux, tracés provisoires, relations, dix fiches de classes et collections futures. Les identifiants sont stables ; les intitulés numérotés ne sont pas des noms canoniques.
+- `construire.mjs` : génération des pages, des fiches, du sitemap et de la carte SVG. Node.js, sans dépendance externe.
+- `sources/` : styles et interactions. Les copies dans public sont générées.
+- `public/` : résultat statique prêt à déployer.
 
-Lancer `python3 construire.py` puis enregistrer les changements de `chroniques/` et `public/` dans Git. Pour retirer ou renommer un article, supprimer aussi son ancien dossier dans `public/chroniques/`.
+Pour reconstruire : `node construire.mjs` ou `python3 construire.py` (compatibilité avec l’ancien point d’entrée ; Node.js doit être disponible). Le dossier public est réservé au résultat généré : ne pas y stocker de fichiers sources personnels. Les futures illustrations devront être intégrées aux sources et copiées par le générateur.
 
-Pour lire la version locale, lancer `python3 -m http.server --directory public`. Le domaine du sitemap se règle dans `construire.py` et dans `public/robots.txt`.
+Pour tester : `python3 -m http.server 8000 --directory public`, puis ouvrir http://localhost:8000. La carte fonctionne sans service externe : zoom, déplacement, navigation au clavier et liens vers les fiches. Le zoom tactile utilise les boutons ; le déplacement est activé une fois agrandi. Les pages restent consultables sans JavaScript.
+
+## Ajouter du contenu
+
+Compléter les entrées dans le JSON, conserver les identifiants et renseigner les relations. Les champs non connus restent nuls ou explicitement à définir. Les classes et les lieux ont des pages propres. Les collections futures sont préparées mais leur rendu spécifique devra être ajouté lorsqu’elles seront documentées. Ne pas inventer de lore. Le domaine actuel est conservé dans le sitemap.
+
+Le site public sera remplacé uniquement après fusion de la branche et déploiement par Cloudflare Pages. Les proportions, formes des côtes, emplacements des villes et tracés de l’atlas sont des choix graphiques provisoires.
