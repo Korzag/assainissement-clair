@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "skills": [
     [
       "Athlétisme",
@@ -383,13 +383,18 @@
             "Attribuez vos six points de compétence. Trois points sont imposés par la classe, un dans chacune de ses compétences de départ ; les trois autres sont libres. Le maximum initial est de 2 dans une compétence.",
             "Calculez les points de vie, les points de mana si la classe en utilise, la défense, le bonus de maîtrise et les sauvegardes. Notez votre équipement et vos 10 couronnes.",
             "Choisissez un métier, un lien avec un autre personnage, un objectif personnel et une crainte. Ces éléments narratifs n'ajoutent pas de bonus automatique.",
-            "Les mages et prêtres choisissent deux tours de magie et trois sorts de rang I dans leur liste. Notez leurs coûts et leurs effets."
+            "Les mages et prêtres choisissent deux tours de magie et trois sorts de rang I dans leur liste. Notez leurs coûts et leurs effets.",
+            "Choisissez une seule capacité optionnelle parmi au moins trois propositions du niveau 1. Les acquis de classe explicitement obligatoires s'ajoutent à ce choix. Notez toutes les options retenues ; les autres ne sont pas acquises."
           ]
         },
         {
           "type": "note",
           "title": "Exemple de départ",
           "text": "Une voleuse d'Azar Phu Den choisit AGI +3, INT +2, CON +1, CHA +1, SAG 0, FOR −1. Elle place 1 point dans Discrétion, Crochetage et Escamotage, puis un second point en Discrétion et un point en Perception et Persuasion. Elle a 10 PV, DEF 14 en cuir (12 + AGI plafonné à +2), +5 pour attaquer avec l'épée courte et +5 en Discrétion. Ses trois autres compétences de classe sont comptées dans les six points, sans bonus caché."
+        },
+        {
+          "type": "p",
+          "text": "L’assistant de création permet de répartir les caractéristiques et les compétences, sélectionner les capacités et les sorts, choisir l’équipement porté et enregistrer une fiche exportable. L’assistant de montée de niveau reprend la fiche précédente sans effacer les acquis."
         }
       ]
     },
@@ -652,7 +657,7 @@
         },
         {
           "type": "p",
-          "text": "À chaque montée de niveau, outre les capacités ci-dessus, gagnez 2 points de compétence, augmentez vos PV et PM maximum selon les formules et mettez à jour la maîtrise. Aux niveaux 4, 8 et 12, augmentez une caractéristique. Les mages et prêtres apprennent un sort de base supplémentaire aux niveaux 2 à 5 ; ils en connaissent donc 3/4/5/6/7. Aux niveaux 6 à 15, ils gagnent les capacités de spécialisation et gardent leurs sorts de base. Le niveau d'un personnage ne diminue pas après une blessure. Les seize spécialisations complémentaires et les trente-deux spécialisations supérieures figurent dans les fiches et le chapitre 13."
+          "text": "À chaque montée de niveau, outre les acquis obligatoires et la capacité optionnelle choisie, gagnez 2 points de compétence, augmentez vos PV et PM maximum selon les formules et mettez à jour la maîtrise. Aux niveaux 4, 8 et 12, augmentez une caractéristique. Les mages et prêtres apprennent un sort de base supplémentaire aux niveaux 2 à 5 ; ils en connaissent donc 3/4/5/6/7. Aux niveaux 6 à 15, ils gagnent les capacités de spécialisation et gardent leurs sorts de base. Le niveau d'un personnage ne diminue pas après une blessure. Les seize spécialisations complémentaires et les trente-deux spécialisations supérieures figurent dans les fiches et le chapitre 13."
         }
       ]
     },
@@ -824,7 +829,7 @@
         },
         {
           "type": "p",
-          "text": "Les techniques magiques de spécialisation sont acquises automatiquement au niveau indiqué, coûtent de 1 à 5 PM et ne constituent pas de nouveaux rangs de sorts. Elles utilisent le DD magique et les règles habituelles de concentration, de portée et d'armures maîtrisées. Sauf indication, elles exigent une action, de la voix, des gestes et une main libre ; les techniques explicitement liées à une arme, un bouclier ou au chant ne demandent pas de main libre. Les pouvoirs passifs n'ont pas de coût implicite. Les techniques ne peuvent pas être remplacées comme des sorts de base."
+          "text": "Les techniques magiques de spécialisation sont acquises au niveau indiqué si vous les choisissez, sauf les acquis de classe explicitement obligatoires, coûtent de 1 à 5 PM et ne constituent pas de nouveaux rangs de sorts. Elles utilisent le DD magique et les règles habituelles de concentration, de portée et d'armures maîtrisées. Sauf indication, elles exigent une action, de la voix, des gestes et une main libre ; les techniques explicitement liées à une arme, un bouclier ou au chant ne demandent pas de main libre. Les pouvoirs passifs n'ont pas de coût implicite. Les techniques choisies ne peuvent pas être remplacées comme des sorts de base. Les techniques de soins profitent des bonus de classe applicables aux soins magiques, une fois par utilisation."
         },
         {
           "type": "p",
@@ -1191,90 +1196,103 @@
             [
               1,
               0,
-              "6 points de compétence, premières capacités"
+              "6 points de compétence, 1 choix de capacité + acquis obligatoires"
             ],
             [
               2,
               2,
-              "+2 points, nouvelle capacité ; +1 sort si lanceur"
+              "+2 points, 1 choix de capacité ; +1 sort si lanceur"
             ],
             [
               3,
               4,
-              "+2 points, maîtrise +3, rang II si lanceur"
+              "+2 points, maîtrise +3, rang II si lanceur ; 1 choix de capacité"
             ],
             [
               4,
               6,
-              "+2 points, +1 caractéristique (max. +4)"
+              "+2 points, +1 caractéristique (max. +4) ; 1 choix de capacité"
             ],
             [
               5,
               8,
-              "+2 points, maîtrise +4, rang III si lanceur, accès à une classe complémentaire"
+              "+2 points, maîtrise +4, rang III si lanceur, accès à une classe complémentaire ; 1 choix de capacité"
             ],
             [
               6,
               10,
-              "+2 points, maîtrise +4, capacité de spécialisation"
+              "+2 points, maîtrise +4, 1 choix de capacité complémentaire"
             ],
             [
               7,
               12,
-              "+2 points, maîtrise +4, capacité de spécialisation"
+              "+2 points, maîtrise +4, 1 choix de capacité complémentaire"
             ],
             [
               8,
               14,
-              "+2 points, maîtrise +5, capacité de spécialisation ; +1 caractéristique (max. +4)"
+              "+2 points, maîtrise +5, 1 choix de capacité complémentaire ; +1 caractéristique (max. +4)"
             ],
             [
               9,
               16,
-              "+2 points, maîtrise +5, capacité de spécialisation"
+              "+2 points, maîtrise +5, 1 choix de capacité complémentaire"
             ],
             [
               10,
               18,
-              "+2 points, maîtrise +5, capacité de spécialisation"
+              "+2 points, maîtrise +5, 1 choix de capacité complémentaire"
             ],
             [
               11,
               20,
-              "+2 points, maîtrise +6, capacité de spécialisation"
+              "+2 points, maîtrise +6, 1 choix de capacité complémentaire"
             ],
             [
               12,
               22,
-              "+2 points, maîtrise +6, capacité de spécialisation ; +1 caractéristique (max. +4) ; accès à une spécialisation supérieure"
+              "+2 points, maîtrise +6, 1 choix de capacité complémentaire ; +1 caractéristique (max. +4) ; accès à une spécialisation supérieure"
             ],
             [
               13,
               24,
-              "+2 points, maîtrise +6, capacité de spécialisation supérieure"
+              "+2 points, maîtrise +6, 1 choix de capacité supérieure"
             ],
             [
               14,
               26,
-              "+2 points, maîtrise +7, capacité de spécialisation supérieure"
+              "+2 points, maîtrise +7, 1 choix de capacité supérieure"
             ],
             [
               15,
               28,
-              "+2 points, maîtrise +7, capacité de spécialisation supérieure"
+              "+2 points, maîtrise +7, 1 choix de capacité supérieure"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Au niveau 6, choisissez une seule classe complémentaire parmi les quatre rattachées à votre classe principale. Aucun autre prérequis, alignement ni paiement n'est imposé. Le niveau du personnage reste le niveau total ; il ne revient pas à 1. Toutes les capacités, maîtrises, caractéristiques, sorts et compétences des niveaux 1 à 5 restent acquis. Le choix est définitif dans les règles de base (le MJ peut accepter une réorientation entre campagnes). Une seconde spécialisation, uniquement parmi les deux voies supérieures de la première, est choisie au niveau 13. Aucun multiclassage entre voies parallèles."
+          "text": "Au niveau 6, choisissez une seule classe complémentaire parmi les quatre rattachées à votre classe principale. Aucun autre prérequis, alignement ni paiement n'est imposé. Le niveau du personnage reste le niveau total ; il ne revient pas à 1. Les capacités effectivement choisies, les acquis obligatoires, maîtrises, caractéristiques, sorts et compétences des niveaux 1 à 5 restent acquis. Le choix est définitif dans les règles de base (le MJ peut accepter une réorientation entre campagnes). Une seconde spécialisation, uniquement parmi les deux voies supérieures de la première, est choisie au niveau 13. Aucun multiclassage entre voies parallèles."
+        },
+        {
+          "type": "note",
+          "title": "Choix exclusifs — version 0.4",
+          "text": "À chaque niveau (y compris les niveaux 1, 6 et 13), choisissez exactement une capacité optionnelle. Les trois alternatives indépendantes sont toujours disponibles ; une technique signature supplémentaire peut être proposée si ses prérequis sont satisfaits. Les acquis obligatoires sont séparés : accès aux rangs de magie, pouvoirs structurants des classes et signatures indispensables des spécialisations. Les capacités non retenues sont définitivement écartées à ce niveau dans les règles normales. Une amélioration verrouillée n’est pas acquise si son prérequis n’a pas été choisi."
+        },
+        {
+          "type": "p",
+          "text": "Les capacités alternatives de combat, de défense et de compétence ont leurs propres limites et coûts. Pour un même jet, une même attaque ou une même source de dégâts, appliquez au maximum une de ces capacités alternatives (catégories Combat, Magie, Soutien, Défense / mobilité ou Exploration / compétences). Les pouvoirs signatures, sorts et bonus habituels restent applicables dans les limites de leur texte. Une capacité ne donne pas une action ou une réaction supplémentaire sauf indication explicite. Tous les coûts, portées, dés et états utilisent les règles du manuel. L'outil ne joue pas les effets conditionnels à votre place : ils figurent dans la fiche."
+        },
+        {
+          "type": "p",
+          "text": "Personnages issus de la version 0.3 : reconstruisez leurs choix dans l'assistant avec l'accord du MJ. Les capacités auparavant automatiques qui deviennent optionnelles ne sont plus toutes acquises. Les anciennes fiches papier restent utilisables si le groupe choisit de conserver ses anciennes règles."
         },
         {
           "type": "specialty-summary"
         },
         {
           "type": "p",
-          "text": "Du niveau 6 au niveau 15, conservez le gain de PV de votre classe principale (minimum 1 PV par niveau), gagnez 2 points de compétence par niveau, et appliquez les plafonds du tableau général. Aux niveaux 8 et 12, augmentez une caractéristique de 1 (maximum +4). Une capacité de spécialisation est gagnée à chaque niveau de 6 à 15 : sept capacités complémentaires puis trois supérieures. Les compétences conseillées ne donnent pas de points gratuits."
+          "text": "Du niveau 6 au niveau 15, conservez le gain de PV de votre classe principale (minimum 1 PV par niveau), gagnez 2 points de compétence par niveau, et appliquez les plafonds du tableau général. Aux niveaux 8 et 12, augmentez une caractéristique de 1 (maximum +4). Une capacité optionnelle est choisie à chaque niveau de 1 à 15 : cinq de la classe principale, sept complémentaires puis trois supérieures. Les acquis obligatoires sont indiqués séparément. Les compétences conseillées ne donnent pas de points gratuits."
         },
         {
           "type": "p",
@@ -1287,14 +1305,14 @@
         {
           "type": "note",
           "title": "Exemple de passage au niveau 6",
-          "text": "Un guerrier de niveau 5 avec CON +2 et SAG +1 devient Paladin. Il conserve ses cinq capacités de guerrier, gagne 6 PV (4 + 2), 2 points de compétence (16 au total), 5 PM (4 + SAG) et Châtiment du serment. Sa maîtrise reste +4. Au niveau 7, il gagne 6 PV, 1 PM et Main bienveillante."
+          "text": "Un guerrier de niveau 5 avec CON +2 et SAG +1 devient Paladin. Il conserve ses cinq choix de guerrier et ses acquis obligatoires, gagne 6 PV (4 + 2), 2 points de compétence (16 au total), 5 PM (4 + SAG) et Châtiment du serment comme acquis de classe ; il choisit également une capacité optionnelle du niveau 6. Sa maîtrise reste +4. Au niveau 7, il gagne 6 PV, 1 PM et choisit, par exemple, Main bienveillante."
         },
         {
           "type": "advanced-summary"
         },
         {
           "type": "p",
-          "text": "Spécialisations supérieures : à partir du niveau 13, conservez toutes les capacités des niveaux 1 à 12, les maîtrises, les gains de PV de la classe principale et la progression de mana déjà acquise (+2 PM par niveau pour Mage et Prêtre, +1 pour Paladin, Chevalier noir et Barde). Les autres voies restent sans mana. Le niveau maximal est 15. Il n'y a pas de hausse de caractéristique après le niveau 12 dans cette version."
+          "text": "Spécialisations supérieures : à partir du niveau 13, conservez toutes les capacités effectivement acquises des niveaux 1 à 12, les maîtrises, les gains de PV de la classe principale et la progression de mana déjà acquise (+2 PM par niveau pour Mage et Prêtre, +1 pour Paladin, Chevalier noir et Barde). Les autres voies restent sans mana. Le niveau maximal est 15. Il n'y a pas de hausse de caractéristique après le niveau 12 dans cette version."
         },
         {
           "type": "p",
@@ -1307,7 +1325,7 @@
         {
           "type": "note",
           "title": "Exemple de passage au niveau 13",
-          "text": "Un Mage d'eau de niveau 12 choisit Mage de glace au niveau 13. Il conserve son grimoire et ses sept capacités de Mage d'eau, gagne 3 + CON PV (minimum 1), 2 PM, 2 points de compétence (30 au total), et Froid mordant. Sa maîtrise reste +6 ; le plafond de rang passe à 7."
+          "text": "Un Mage d'eau de niveau 12 choisit Mage de glace au niveau 13. Il conserve son grimoire et ses sept choix de Mage d'eau et ses acquis obligatoires, gagne 3 + CON PV (minimum 1), 2 PM, 2 points de compétence (30 au total), et choisit par exemple Froid mordant. Sa maîtrise reste +6 ; le plafond de rang passe à 7."
         }
       ]
     },
@@ -1454,8 +1472,8 @@
         },
         {
           "type": "note",
-          "title": "Version 0.3 — à tester",
-          "text": "Toutes les valeurs chiffrées, les noms de monnaie, les sorts et capacités constituent une première proposition de système. Les 16 spécialisations complémentaires et 32 supérieures sont définies jusqu'au niveau 15 ; leur équilibrage doit être testé. Les peuples jouables, les cultes détaillés, les objets magiques et le bestiaire définitif seront développés séparément. Les premières parties permettront d'ajuster l'équilibrage des classes et la difficulté."
+          "title": "Version 0.4 — à tester",
+          "text": "Toutes les valeurs chiffrées, les noms de monnaie, les sorts et capacités constituent une première proposition de système. Les 16 spécialisations complémentaires et 32 supérieures sont définies jusqu'au niveau 15. Les choix optionnels, leurs prérequis et leurs effets restent à éprouver en campagne. Les peuples jouables, les cultes détaillés, les objets magiques et le bestiaire définitif seront développés séparément. Les premières parties permettront d'ajuster l'équilibrage des classes et la difficulté."
         }
       ]
     }
