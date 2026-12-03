@@ -26,3 +26,7 @@ La carte est générée en SVG à partir des entrées géographiques : côtes (`
 ## Manuel de jeu — version 0.1
 
 Les règles, compétences, sorts et tableaux de référence sont dans `donnees/regles.json`. Les caractéristiques et capacités de classe sont dans `donnees/univers.json`. Le générateur produit la page `/regles/` et les fiches de classe à partir de ces données. Les valeurs sont une première proposition à éprouver en campagne.
+
+## Publication unifiée
+
+Le site inclut les sept baronnies, 57 fiches géographiques, le manuel de jeu et un atlas interactif grand format avec frontières politiques, noms des mers et zoom jusqu'à 8x. Les 80 fichiers WebP originaux préparés pour le site restent à importer dans public/assets/illustrations/. Les cartes et galeries affichent des visuels vectoriels temporaires générés localement ; lorsqu'un WebP correspondant existe, il est affiché automatiquement. Pour importer les illustrations, décompresser l'archive ARTHESYA_illustrations_site.zip et copier le dossier public/assets/illustrations dans le dépôt en conservant ses chemins. Le générateur préserve ce dossier.
