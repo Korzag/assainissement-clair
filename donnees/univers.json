@@ -1705,7 +1705,7 @@
       "competences": "Athlétisme, Intimidation et Perception : 1 point obligatoire dans chacune, puis 3 points libres.",
       "equipement": "Épée longue, bouclier, cotte de mailles légère (armure intermédiaire), paquetage et 10 couronnes.",
       "capacites": "Second souffle, Protection, Style de combat, Ténacité, Attaque supplémentaire.",
-      "progression": "Du niveau 1 au niveau 5, puis l'une des quatre classes complémentaires associées, du niveau 6 au niveau 12.",
+      "progression": "Niveaux 1 à 5 ; une spécialisation complémentaire aux niveaux 6 à 12, puis une spécialisation supérieure aux niveaux 13 à 15.",
       "forces": "PV élevés, toutes les armes et armures, protection du groupe.",
       "faiblesses": "Pas de mana ni de sorts de base ; dépend de son équipement.",
       "place": "Gardes, mercenaires, aventuriers, défenseurs des routes et des baronnies.",
@@ -1770,7 +1770,7 @@
       "competences": "Arcanes, Érudition et Investigation : 1 point obligatoire dans chacune, puis 3 points libres.",
       "equipement": "Bâton, dague, grimoire et focalisateur, vêtements ordinaires, paquetage et 10 couronnes.",
       "capacites": "Magie profane, Réserve arcanique, Sorts de rang II, Rituel d'étude, Sorts de rang III.",
-      "progression": "Du niveau 1 au niveau 5, puis l'une des quatre classes complémentaires associées, du niveau 6 au niveau 12.",
+      "progression": "Niveaux 1 à 5 ; une spécialisation complémentaire aux niveaux 6 à 12, puis une spécialisation supérieure aux niveaux 13 à 15.",
       "forces": "Sorts variés, actions à distance, solutions créatives.",
       "faiblesses": "Faibles PV, aucune armure maîtrisée, mana limité.",
       "place": "Chercheurs, étudiants de Ferenyl, mages itinérants ou praticiens indépendants.",
@@ -1835,7 +1835,7 @@
       "competences": "Discrétion, Crochetage et Escamotage : 1 point obligatoire dans chacune, puis 3 points libres.",
       "equipement": "Épée courte, dague, arc court et 20 flèches, armure de cuir, outils de crochetage, paquetage et 10 couronnes.",
       "capacites": "Frappe précise, Mobilité, Expertise, Esquive, Frappe précise améliorée.",
-      "progression": "Du niveau 1 au niveau 5, puis l'une des quatre classes complémentaires associées, du niveau 6 au niveau 12.",
+      "progression": "Niveaux 1 à 5 ; une spécialisation complémentaire aux niveaux 6 à 12, puis une spécialisation supérieure aux niveaux 13 à 15.",
       "forces": "Polyvalence, mobilité, forts dégâts lorsque les circonstances sont favorables.",
       "faiblesses": "Moins résistant qu'un guerrier, dépend des opportunités ; pas de mana ni de sorts de base.",
       "place": "Éclaireurs, enquêteurs, explorateurs, espions, contrebandiers ou artisans spécialisés.",
@@ -1900,7 +1900,7 @@
       "competences": "Religion, Médecine et Intuition : 1 point obligatoire dans chacune, puis 3 points libres.",
       "equipement": "Masse, bouclier, cotte de mailles légère (armure intermédiaire), symbole sacré, paquetage et 10 couronnes.",
       "capacites": "Magie sacrée, Veille protectrice, Sorts de rang II, Ferveur, Sorts de rang III.",
-      "progression": "Du niveau 1 au niveau 5, puis l'une des quatre classes complémentaires associées, du niveau 6 au niveau 12.",
+      "progression": "Niveaux 1 à 5 ; une spécialisation complémentaire aux niveaux 6 à 12, puis une spécialisation supérieure aux niveaux 13 à 15.",
       "forces": "Soins, protection, sauvegardes spirituelles, résistance correcte.",
       "faiblesses": "Réserves de mana limitées, dégâts physiques modérés.",
       "place": "Officiants, guérisseurs itinérants et gardiens de traditions ; les cultes d'Arthesya restent à définir.",
@@ -1992,7 +1992,7 @@
         "magic": {
           "type": "none"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Fureur · Assaut téméraire · Course sauvage · Fureur tenace · Coup ravageur · Instinct de survie · Fureur légendaire",
         "levels": [
           {
@@ -2037,6 +2037,10 @@
             "capacites": "Deux fureurs par repos court ou long ; le bonus de dégâts passe de +2 à +3.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "berserk",
+          "destructeur-lumiere"
         ]
       },
       {
@@ -2060,7 +2064,7 @@
           "base": 4,
           "growth": 1
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Châtiment du serment · Main bienveillante · Aura de courage · Rempart du serment · Châtiment supérieur · Garde sacrée · Champion du serment",
         "levels": [
           {
@@ -2105,6 +2109,10 @@
             "capacites": "Action, 3 PM, une fois par repos long, 1 minute, concentration ; résistance aux dégâts radiants et nécrotiques. Aura de courage passe à +2 pendant cet effet.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "chevalier-blanc",
+          "grand-croise"
         ]
       },
       {
@@ -2125,7 +2133,7 @@
         "magic": {
           "type": "none"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Arme favorite · Parade · Désarmement · Riposte · Fente précise · Polyvalence · Virtuose",
         "levels": [
           {
@@ -2170,6 +2178,10 @@
             "capacites": "Une fois par repos long, avec l'action Attaquer, faites trois attaques au lieu de deux. Une arbalète reste limitée à un tir/action. Parade et Riposte disposent chacune de deux utilisations par repos court ou long.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "assassin",
+          "forgerfer"
         ]
       },
       {
@@ -2193,7 +2205,7 @@
           "base": 4,
           "growth": 1
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Guerrier. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Lame d'ombre · Présence terrifiante · Armure de ténèbres · Moisson d'ombre · Lame vorace · Marque du crépuscule · Seigneur des ombres",
         "levels": [
           {
@@ -2238,6 +2250,10 @@
             "capacites": "Action, 3 PM, une fois par repos long, 1 minute, concentration ; résistance à la nécrose. Une fois par tour, une attaque de mêlée réussie ajoute 1d6 nécrotiques et vous rend 2 PV.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "destructeur-ame",
+          "maitre-des-morts"
         ]
       },
       {
@@ -2259,7 +2275,7 @@
           "type": "inherit",
           "attribute": "INT"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Lance de glace · Souffle aquatique · Rempart liquide · Sol gelé · Maîtrise des courants · Déferlante · Prison de cristal",
         "levels": [
           {
@@ -2304,6 +2320,10 @@
             "capacites": "Action, 4 PM, cible à 18 m ; sauvegarde FOR, 6d6 froid et entravée pendant 1 minute, concentration, en cas d'échec ; moitié sans état en cas de réussite. Nouvelle sauvegarde en fin de chaque tour.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "mage-glace",
+          "invocateur-eau"
         ]
       },
       {
@@ -2325,7 +2345,7 @@
           "type": "inherit",
           "attribute": "INT"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Trait incandescent · Affinité ardente · Flammes choisies · Mur de flammes · Braise persistante · Explosion solaire · Cœur du brasier",
         "levels": [
           {
@@ -2370,6 +2390,10 @@
             "capacites": "Une fois par repos long, un sort ou une technique de feu ignore la résistance au feu (pas l'immunité) de ses cibles et coûte 1 PM de moins, minimum 1.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "mage-magma",
+          "invocateur-feu"
         ]
       },
       {
@@ -2391,7 +2415,7 @@
           "type": "inherit",
           "attribute": "INT"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Rafale tranchante · Chute légère · Pas du vent · Chaîne d'éclairs · Courant ascendant · Cyclone · Maître des tempêtes",
         "levels": [
           {
@@ -2436,6 +2460,10 @@
             "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration ; vol à 9 m, résistance à la foudre ; une attaque magique réussie par tour peut repousser sa cible de 3 m si sa taille le permet.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "mage-foudre",
+          "invocateur-foudre"
         ]
       },
       {
@@ -2457,7 +2485,7 @@
           "type": "inherit",
           "attribute": "INT"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Mage. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Main du crépuscule · Écho des morts · Serviteur d'os · Drain vital · Serviteur renforcé · Voile funèbre · Gardien du seuil",
         "levels": [
           {
@@ -2502,6 +2530,10 @@
             "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration ; résistance à la nécrose et +2 DEF. Main du crépuscule rend 6 PV au lieu de 3.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "maitre-abominations",
+          "grand-mage-noir"
         ]
       },
       {
@@ -2522,7 +2554,7 @@
         "magic": {
           "type": "none"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Débrouillardise · Pied sûr · Improvisation · Éclaireur · Secours rapide · Frappe d'explorateur · Légende des chemins",
         "levels": [
           {
@@ -2567,6 +2599,10 @@
             "capacites": "Deux fois par repos long, après votre jet de compétence mais avant le résultat annoncé, ajoutez +4 au total. Ne se cumule pas avec lui-même.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "grand-capitaine",
+          "pisteur"
         ]
       },
       {
@@ -2590,7 +2626,7 @@
           "base": 4,
           "growth": 1
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Inspiration · Chant apaisant · Mot mordant · Éloquence · Inspiration supérieure · Chant de ralliement · Ballade héroïque",
         "levels": [
           {
@@ -2635,6 +2671,10 @@
             "capacites": "Action, 3 PM, une fois par repos long, 1 minute, concentration ; alliés conscients à 9 m qui vous entendent, +1 aux attaques et sauvegardes. Ne se cumule pas avec Bénédiction.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "acrobate",
+          "melo-sorcier"
         ]
       },
       {
@@ -2655,7 +2695,7 @@
         "magic": {
           "type": "none"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Compagnon animal · Lien instinctif · Attaque coordonnée · Soins du compagnon · Compagnon aguerri · Avertissement · Duo légendaire",
         "levels": [
           {
@@ -2700,6 +2740,10 @@
             "capacites": "Une fois par tour quand vous attaquez, renoncez à Frappe précise pour commander une attaque du compagnon lors de son tour immédiatement suivant. Pas de cumul avec Attaque coordonnée ce tour.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "maitre-des-betes",
+          "maitre-nature"
         ]
       },
       {
@@ -2720,7 +2764,7 @@
         "magic": {
           "type": "none"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Voleur. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Tir ajusté · Tir de couverture · Œil du tireur · Tir lointain · Précision mortelle · Repli tactique · Tir imparable",
         "levels": [
           {
@@ -2765,6 +2809,10 @@
             "capacites": "Une fois par repos long après avoir raté une attaque à distance, relancez le d20 (ou les deux dés en cas d'avantage/désavantage) et gardez le nouveau résultat. Si elle touche, ajoutez 4d6 dégâts de l'arme, en plus de Frappe précise si applicable.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "tireur-elite",
+          "tireur-blinde"
         ]
       },
       {
@@ -2786,7 +2834,7 @@
           "type": "inherit",
           "attribute": "SAG"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Arme lumineuse · Bouclier radieux · Assaut sacré · Lumière purificatrice · Arme consacrée · Rempart lumineux · Avatar de lumière",
         "levels": [
           {
@@ -2831,6 +2879,10 @@
             "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration ; résistance aux dégâts radiants et nécrotiques, +1d6 radiants à votre première attaque de mêlée réussie de chaque tour.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "invocateur-divinites",
+          "grand-juge"
         ]
       },
       {
@@ -2852,7 +2904,7 @@
           "type": "inherit",
           "attribute": "SAG"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Soins experts · Soin express · Veille vitale · Guérison profonde · Médecin de campagne · Purge complète · Miracle de vie",
         "levels": [
           {
@@ -2897,6 +2949,10 @@
             "capacites": "Action, 4 PM, une fois par repos long, 12 m ; jusqu'à 3 créatures vivantes visibles récupèrent 4d6 + SAG PV chacune (min. 1). Soins experts et Magie sacrée ne s'appliquent qu'à une cible chacun. Pas de résurrection.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "medical-warrior",
+          "ange"
         ]
       },
       {
@@ -2918,7 +2974,7 @@
           "type": "inherit",
           "attribute": "SAG"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Bénédiction majeure · Science des rites · Égide spirituelle · Exorcisme · Rituel de sanctification · Dissipation sacrée · Intercession suprême",
         "levels": [
           {
@@ -2963,6 +3019,10 @@
             "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration ; jusqu'à 4 alliés visibles à 12 m, vous compris, +2 DEF et +2 sauvegardes. Pas de cumul avec les bonus équivalents de Bénédiction majeure, Bénédiction ou Bouclier de foi ; seul le meilleur bonus par statistique.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "guerrier-soigneur",
+          "moine-elite"
         ]
       },
       {
@@ -2984,7 +3044,7 @@
           "type": "inherit",
           "attribute": "SAG"
         },
-        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre.",
+        "progression": "Du niveau 6 au niveau 12 après avoir atteint le niveau 5 de Prêtre. Deux voies supérieures sont ouvertes après le niveau 12.",
         "capacites": "Racines vivantes · Parole animale · Forme animale · Remède naturel · Forme sauvage supérieure · Orage de ronces · Gardien des saisons",
         "levels": [
           {
@@ -3029,11 +3089,15 @@
             "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration ; zone de rayon 6 m qui vous suit. Alliés conscients ignorent le terrain difficile naturel et récupèrent 3 PV au début de leur tour ; les hostiles dépensent 2 m par mètre parcouru. Ne se cumule pas avec un autre effet doublant ce coût.",
             "competences": "+2 points de compétence ; rang maximal 6 ; maîtrise +6 ; +1 à une caractéristique (maximum +4)."
           }
+        ],
+        "advancedClassIds": [
+          "shaman",
+          "vodoo"
         ]
       }
     ],
     "complementaryStartLevel": 6,
-    "maxLevel": 12,
+    "maxLevel": 15,
     "complementaryLevels": [
       6,
       7,
@@ -3056,7 +3120,10 @@
         5,
         5,
         6,
-        6
+        6,
+        6,
+        7,
+        7
       ],
       "skillCaps": [
         2,
@@ -3070,14 +3137,1436 @@
         5,
         6,
         6,
-        6
+        6,
+        7,
+        7,
+        7
       ],
       "attributeLevels": [
         4,
         8,
         12
       ]
-    }
+    },
+    "advancedUnlockLevel": 12,
+    "advancedStartLevel": 13,
+    "advancedLevels": [
+      13,
+      14,
+      15
+    ],
+    "advancedClasses": [
+      {
+        "id": "berserk",
+        "name": "Berserk",
+        "parentClassId": "barbare",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "barbare",
+        "description": "Combattant qui pousse sa fureur jusqu'à ses limites et transforme chaque blessure en détermination. Il demeure maître de ses choix, même au cœur de la bataille.",
+        "role": "Assaut prolongé, endurance.",
+        "caracteristiques": "FOR, CON",
+        "competences": "Athlétisme, Endurance, Intimidation",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Barbare. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts et ténacité pendant la fureur.",
+        "faiblesses": "Exposé en mêlée, dépend de la fureur.",
+        "place": "Champions des tournois, combattants des montagnes et terres sauvages.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Barbare. Du niveau 13 au niveau 15.",
+        "capacites": "Rage déchaînée · Refus de céder · Tempête berserk",
+        "levels": [
+          {
+            "title": "Rage déchaînée",
+            "capacites": "Pendant votre fureur, Coup ravageur ajoute 2d6 au lieu de 1d6. Une fois par tour après une attaque de mêlée réussie utilisant FOR, vous pouvez vous déplacer de 1,5 m sans provoquer d'attaque d'opportunité.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Refus de céder",
+            "capacites": "Une fois par repos long, pendant la fureur, utilisez votre réaction pour mettre fin à un état effrayé ou charmé qui vous affecte et récupérer 2d8 + CON PV (minimum 1).",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Tempête berserk",
+            "capacites": "Une fois par repos long, quand vous prenez l'action Attaquer pendant la fureur, faites trois attaques de mêlée utilisant FOR au lieu de deux. Le bonus de Coup ravageur ne s'applique qu'une fois.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "destructeur-lumiere",
+        "name": "Destructeur de lumière",
+        "parentClassId": "barbare",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "barbare",
+        "description": "Guerrier de rupture qui renverse les protections et affronte les puissances lumineuses par sa seule volonté. Sa discipline peut servir autant la contestation que la défense.",
+        "role": "Rupture des défenses, lutte contre les protections.",
+        "caracteristiques": "FOR, CON",
+        "competences": "Athlétisme, Intimidation, Religion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Barbare. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Résistance à la magie lumineuse et neutralisation de protections.",
+        "faiblesses": "Spécialité situationnelle ; pas de mana.",
+        "place": "Combattants opposés aux abus des pouvoirs sacrés, sans ordre imposé.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Barbare. Du niveau 13 au niveau 15.",
+        "capacites": "Briseur d'auras · Refus de l'éclat · Fracture sacrée",
+        "levels": [
+          {
+            "title": "Briseur d'auras",
+            "capacites": "Une fois par repos court ou long, après avoir touché une créature avec une arme de mêlée, annulez sur elle jusqu'au début de votre prochain tour un bonus de DEF conféré par un sort ou une technique magique. Ne met pas fin au sort pour les autres cibles.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Refus de l'éclat",
+            "capacites": "Pendant votre fureur, vous avez résistance aux dégâts radiants et avantage aux sauvegardes contre les effets d'aveuglement.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Fracture sacrée",
+            "capacites": "Une fois par repos long, après une attaque de mêlée réussie pendant la fureur, ajoutez 4d6 dégâts de l'arme. La cible fait une sauvegarde CON contre 10 + FOR + maîtrise ; en cas d'échec, sa concentration prend fin. Ce jet remplace le jet de concentration ordinaire causé par cette attaque.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "chevalier-blanc",
+        "name": "Chevalier blanc",
+        "parentClassId": "paladin",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "paladin",
+        "description": "Protecteur qui fait de la défense des autres sa mission première. Il privilégie la présence sur le terrain et le secours immédiat.",
+        "role": "Tank, escorte, secours.",
+        "caracteristiques": "FOR, SAG, CON",
+        "competences": "Religion, Athlétisme, Persuasion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Paladin. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Protection réactive des alliés.",
+        "faiblesses": "Mana et réaction limités.",
+        "place": "Gardes de Valdérive, escortes et défenseurs des populations.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "SAG",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Paladin. Du niveau 13 au niveau 15.",
+        "capacites": "Interposition blanche · Aura du refuge · Dernier rempart",
+        "levels": [
+          {
+            "title": "Interposition blanche",
+            "capacites": "Réaction, 2 PM, quand un allié visible à 3 m est touché par une attaque : réduisez ses dégâts de 3d6 + SAG (minimum 1). Cette technique remplace Rempart du serment pour cette attaque.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Aura du refuge",
+            "capacites": "Vous et vos alliés conscients à 3 m gagnez +1 DEF tant que vous êtes conscient. Ne se cumule pas avec les bonus de DEF de Garde sacrée ou Rempart lumineux ; retenez le meilleur.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Dernier rempart",
+            "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration. Vous et jusqu'à 2 alliés visibles à 6 m gagnez chacun 20 PV temporaires ; ils absorbent les dégâts avant les PV réels, ne se cumulent pas avec d'autres PV temporaires et disparaissent à la fin de l'effet.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "grand-croise",
+        "name": "Grand Croisé",
+        "parentClassId": "paladin",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "paladin",
+        "description": "Champion martial du serment qui rallie ses compagnons et engage les adversaires les plus redoutables. Son engagement ne suppose pas de religion officielle.",
+        "role": "Assaut sacré, ralliement.",
+        "caracteristiques": "FOR, SAG",
+        "competences": "Religion, Persuasion, Athlétisme",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Paladin. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts radiants et soutien offensif.",
+        "faiblesses": "Ressources magiques limitées.",
+        "place": "Chevaliers itinérants, défenseurs des communautés et champions de serments.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "SAG",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Paladin. Du niveau 13 au niveau 15.",
+        "capacites": "Châtiment du croisé · Cri de ralliement · Charge consacrée",
+        "levels": [
+          {
+            "title": "Châtiment du croisé",
+            "capacites": "Une fois par tour, Châtiment du serment peut coûter 3 PM pour ajouter 6d6 radiants au lieu de 2d6.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Cri de ralliement",
+            "capacites": "Action, 2 PM ; jusqu'à 3 alliés conscients qui vous entendent à 9 m peuvent immédiatement se déplacer de 3 m sans attaque d'opportunité. Une fois par repos court ou long.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Charge consacrée",
+            "capacites": "Une fois par repos long, 3 PM, lorsque vous prenez l'action Attaquer après avoir parcouru au moins 3 m volontairement vers un adversaire ce tour, votre première attaque de mêlée réussie ajoute 4d6 radiants. Ne se cumule pas avec Châtiment du serment sur la même attaque.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "assassin",
+        "name": "Assassin",
+        "parentClassId": "maitre-d-arme",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "maitre-d-arme",
+        "description": "Expert des attaques décisives, de la préparation et des failles adverses. Il doit sa technique à sa formation martiale, et non à la classe de Voleur.",
+        "role": "Infiltration, duel, neutralisation ciblée.",
+        "caracteristiques": "AGI, FOR, INT",
+        "competences": "Discrétion, Investigation, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Maître d’arme. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts concentrés sur une cible.",
+        "faiblesses": "Demande préparation et choix du moment.",
+        "place": "Espions, agents et duellistes ; aucune obligation criminelle.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Maître d’arme. Du niveau 13 au niveau 15.",
+        "capacites": "Lecture des failles · Frappe chirurgicale · Coup décisif",
+        "levels": [
+          {
+            "title": "Lecture des failles",
+            "capacites": "Après avoir observé une cible pendant au moins 1 minute sans être engagé au combat, vous obtenez avantage à votre première attaque contre elle dans l'heure. Une cible étudiée à la fois.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Frappe chirurgicale",
+            "capacites": "Une fois par tour, une attaque réussie avec votre famille favorite contre une cible qui ne vous voit pas ou qui est surprise ajoute 2d6 dégâts de l'arme, en plus de Fente précise.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Coup décisif",
+            "capacites": "Une fois par repos long, après avoir touché une cible avec avantage avec votre famille favorite, ajoutez 5d6 dégâts de l'arme. Aucun succès critique automatique ; les règles habituelles s'appliquent.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "forgerfer",
+        "name": "Forgerfer",
+        "parentClassId": "maitre-d-arme",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "maitre-d-arme",
+        "description": "Maître des armes et du métal, qui adapte ses outils et sait exploiter la solidité de son équipement.",
+        "role": "Combat durable, artisanat, défense.",
+        "caracteristiques": "FOR, CON, INT",
+        "competences": "Artisanat (forge), Athlétisme, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Maître d’arme. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Entretien des armes et protection robuste.",
+        "faiblesses": "Dépend de matériel et de préparation.",
+        "place": "Ateliers du Col, forges et écoles martiales.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Maître d’arme. Du niveau 13 au niveau 15.",
+        "capacites": "Œuvre du forgerfer · Armure ajustée · Acier invincible",
+        "levels": [
+          {
+            "title": "Œuvre du forgerfer",
+            "capacites": "Après un repos long avec des outils de forge, choisissez une arme ordinaire que vous maîtrisez : elle gagne +1 aux dégâts jusqu'à votre prochain repos long. Une seule arme préparée ; aucun cumul avec une autre préparation Forgerfer.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Armure ajustée",
+            "capacites": "Après un repos long avec des outils adaptés, votre armure maîtrisée gagne +1 DEF jusqu'au prochain repos long. Ne se cumule pas avec une seconde Armure ajustée.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Acier invincible",
+            "capacites": "Une fois par repos long, par une réaction quand une attaque vous touche alors que vous portez une armure maîtrisée, réduisez ses dégâts de 4d6 + CON (minimum 1). Vous ne pouvez pas utiliser Parade pour cette même attaque.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "destructeur-ame",
+        "name": "Destructeur d’âme",
+        "parentClassId": "chevalier-noir",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "chevalier-noir",
+        "description": "Guerrier des ombres qui cherche à briser la volonté adverse par la magie nécrotique. Le nom désigne son art, non la destruction irréversible des âmes.",
+        "role": "Dégâts ciblés, affaiblissement.",
+        "caracteristiques": "FOR, CHA, CON",
+        "competences": "Intimidation, Religion, Athlétisme",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Chevalier noir. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Puissance nécrotique et pression mentale.",
+        "faiblesses": "Immunités à la peur et à la nécrose.",
+        "place": "Traditions occultes et chevaliers isolés.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "CHA",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Chevalier noir. Du niveau 13 au niveau 15.",
+        "capacites": "Lame spectrale · Érosion de la volonté · Nuit de l'âme",
+        "levels": [
+          {
+            "title": "Lame spectrale",
+            "capacites": "Lame d'ombre peut coûter 3 PM pour ajouter 6d6 nécrotiques au lieu de 2d6.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Érosion de la volonté",
+            "capacites": "Une fois par repos court ou long, après une attaque réussie avec Lame d'ombre, la cible fait une sauvegarde SAG contre votre DD magique. Échec, −2 à sa prochaine sauvegarde avant la fin de son prochain tour.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Nuit de l'âme",
+            "capacites": "Action, 4 PM, une fois par repos long, cible visible à 12 m ; sauvegarde SAG, 8d6 nécrotiques et effrayée par vous jusqu'à la fin de son prochain tour en cas d'échec, moitié sans peur en cas de réussite. Ne détruit pas l'âme.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "maitre-des-morts",
+        "name": "Maître des morts",
+        "parentClassId": "chevalier-noir",
+        "baseClassIds": [
+          "guerrier"
+        ],
+        "tier": 3,
+        "emblem": "chevalier-noir",
+        "description": "Chevalier qui commande un gardien funéraire et utilise les énergies de la mort pour défendre sa position.",
+        "role": "Invocation, contrôle, mêlée.",
+        "caracteristiques": "CHA, FOR, CON",
+        "competences": "Religion, Intimidation, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Chevalier noir. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Présence supplémentaire et protection.",
+        "faiblesses": "Invocation dépendante de la concentration et de ses ordres.",
+        "place": "Traditions funéraires et gardiens de lieux oubliés.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "CHA",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Chevalier noir. Du niveau 13 au niveau 15.",
+        "capacites": "Garde funéraire · Commandement funèbre · Légion du seuil",
+        "levels": [
+          {
+            "title": "Garde funéraire",
+            "capacites": "Action, 3 PM, 1 minute, concentration. Invoquez un gardien spectral dans un espace libre à 3 m (DEF 16, 35 PV, vitesse 6 m, sauvegardes FOR +4, CON +4, autres +0). Attaque de mêlée d20 + CHA + maîtrise, 2d6 + CHA nécrotiques (min. 1). Il agit après vous selon les règles de serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Commandement funèbre",
+            "capacites": "Une fois par repos court ou long, après votre attaque de mêlée réussie, ordonnez à votre gardien une attaque à portée lors de son tour immédiatement suivant, sans dépenser d'autre action.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Légion du seuil",
+            "capacites": "Une fois par repos long, lorsque vous invoquez le gardien, augmentez le coût à 4 PM pour lui donner 50 PV maximum et 3d6 + CHA dégâts ; sa DEF devient 17. Aucun deuxième serviteur.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "mage-glace",
+        "name": "Mage de glace",
+        "parentClassId": "mage-eau",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-eau",
+        "description": "Arcaniste qui maîtrise les changements d'état de l'eau et crée des défenses cristallines.",
+        "role": "Contrôle, dégâts de froid, protection.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Nature, Survie",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage d’eau. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Immobilisation et protection.",
+        "faiblesses": "Adversaires résistants au froid.",
+        "place": "Ferenyl et expéditions vers les hauteurs.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage d’eau. Du niveau 13 au niveau 15.",
+        "capacites": "Froid mordant · Citadelle de glace · Hiver absolu",
+        "levels": [
+          {
+            "title": "Froid mordant",
+            "capacites": "Résistance au froid. Une fois par tour, lorsque vous infligez du froid par une technique, ajoutez 1d6 froid à une seule cible de celle-ci.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Citadelle de glace",
+            "capacites": "Action, 4 PM, à 18 m, 1 minute, concentration. Créez un mur de 9 m de long, 3 m de haut, 0,3 m d'épaisseur (DEF 15, 40 PV, vulnérable au feu). Ne peut apparaître dans un espace occupé.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Hiver absolu",
+            "capacites": "Action, 5 PM, une fois par repos long, rayon 4,5 m autour d'un point visible à 24 m. Sauvegarde CON, 9d6 froid et entravé jusqu'à la fin du prochain tour de la cible, moitié sans état en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "invocateur-eau",
+        "name": "Invocateur d’eau",
+        "parentClassId": "mage-eau",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-eau",
+        "description": "Mage qui donne forme aux courants et appelle une créature élémentaire temporaire.",
+        "role": "Invocation, protection, contrôle.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Nature, Survie",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage d’eau. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Serviteur mobile, protection des alliés.",
+        "faiblesses": "Concentration et ordres consomment des actions.",
+        "place": "Ferenyl, villes fluviales et ports.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage d’eau. Du niveau 13 au niveau 15.",
+        "capacites": "Élémentaire d'eau · Flux protecteur · Marée animée",
+        "levels": [
+          {
+            "title": "Élémentaire d'eau",
+            "capacites": "Action, 3 PM, 1 minute, concentration ; invoquez à 6 m un élémentaire (DEF 15, 35 PV, vitesse 6 m et nage 9 m, sauvegardes FOR +3, CON +4, autres +0). Attaque de mêlée d20 + INT + maîtrise, 2d6 + INT contondants (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Flux protecteur",
+            "capacites": "Réaction, 2 PM, si l'élémentaire conscient est à 3 m d'un allié visible touché par une attaque, réduisez les dégâts de 4d6. Une fois par repos court ou long.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Marée animée",
+            "capacites": "Une fois par repos long, l'invocation peut coûter 4 PM pour avoir 50 PV maximum, DEF 16 et 3d6 + INT dégâts. Sa première attaque réussie de chaque tour peut repousser de 1,5 m une cible de taille au plus une catégorie supérieure.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "mage-magma",
+        "name": "Mage de magma",
+        "parentClassId": "mage-feu",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-feu",
+        "description": "Arcaniste de la pierre en fusion, capable de façonner des obstacles brûlants.",
+        "role": "Dégâts de zone, contrôle du terrain.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Nature, Artisanat",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage de feu. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Zones dangereuses durables.",
+        "faiblesses": "Risque pour les alliés ; concentration.",
+        "place": "Ferenyl et régions minérales du Col.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage de feu. Du niveau 13 au niveau 15.",
+        "capacites": "Pierre ardente · Fissure de magma · Éruption",
+        "levels": [
+          {
+            "title": "Pierre ardente",
+            "capacites": "Action, 3 PM, 18 m ; attaque magique, 6d6 feu. Une cible touchée perd 3 m de déplacement jusqu'à la fin de son prochain tour.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Fissure de magma",
+            "capacites": "Action, 4 PM, ligne de 9 m sur 1,5 m à 18 m, 1 minute, concentration. Terrain difficile ; première entrée ou début du tour dans la zone, sauvegarde AGI, 4d6 feu ou moitié, une fois par tour.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Éruption",
+            "capacites": "Action, 5 PM, une fois par repos long, rayon 4,5 m autour d'un point visible à 24 m ; sauvegarde AGI, 10d6 feu et à terre, moitié et debout en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "invocateur-feu",
+        "name": "Invocateur de feu",
+        "parentClassId": "mage-feu",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-feu",
+        "description": "Mage qui anime les braises et appelle un élémentaire incandescent.",
+        "role": "Invocation, pression offensive.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Érudition, Nature",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage de feu. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Serviteur offensif résistant au feu.",
+        "faiblesses": "Concentration, cibles résistantes au feu.",
+        "place": "Ferenyl, ateliers de forge et voyageurs.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage de feu. Du niveau 13 au niveau 15.",
+        "capacites": "Élémentaire de feu · Ordre incandescent · Cœur élémentaire",
+        "levels": [
+          {
+            "title": "Élémentaire de feu",
+            "capacites": "Action, 3 PM, 1 minute, concentration, invocation à 6 m (DEF 15, 30 PV, vitesse 9 m, sauvegardes AGI +4, CON +3, autres +0, résistance au feu). Attaque de mêlée d20 + INT + maîtrise, 2d6 + INT feu (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Ordre incandescent",
+            "capacites": "Une fois par repos court ou long, après avoir lancé un sort ou une technique de feu, ordonnez à l'élémentaire une attaque à portée lors de son tour suivant sans autre action.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Cœur élémentaire",
+            "capacites": "Une fois par repos long, invocation pour 4 PM au lieu de 3 : DEF 16, 45 PV, attaque 3d6 + INT feu. Lorsqu'il touche, vous pouvez désigner un objet inflammable non porté à proximité de la cible qui s'allume, si le MJ le permet.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "mage-foudre",
+        "name": "Mage de la foudre",
+        "parentClassId": "mage-air",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-air",
+        "description": "Arcaniste spécialisé dans les décharges électriques et la vitesse des tempêtes.",
+        "role": "Dégâts, contrôle, mobilité.",
+        "caracteristiques": "INT, AGI",
+        "competences": "Arcanes, Acrobaties, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage de l’air. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts électriques concentrés et mobilité.",
+        "faiblesses": "Dépend des cibles et du placement.",
+        "place": "Ferenyl, navigateurs et explorateurs.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage de l’air. Du niveau 13 au niveau 15.",
+        "capacites": "Conducteur · Arc de tempête · Foudre souveraine",
+        "levels": [
+          {
+            "title": "Conducteur",
+            "capacites": "Résistance à la foudre. Une fois par tour, ajoutez 1d6 foudre à une seule cible d'une technique infligeant de la foudre.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Arc de tempête",
+            "capacites": "Action, 4 PM, jusqu'à 3 cibles visibles à 24 m ; sauvegarde AGI pour chacune, 6d6 foudre ou moitié.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Foudre souveraine",
+            "capacites": "Action, 5 PM, une fois par repos long, cible visible à 24 m ; sauvegarde CON, 10d6 foudre et étourdie jusqu'à la fin de son prochain tour en cas d'échec, moitié sans état en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "invocateur-foudre",
+        "name": "Invocateur de foudre",
+        "parentClassId": "mage-air",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "mage-air",
+        "description": "Mage qui donne corps à un esprit de tempête et coordonne ses déplacements avec lui.",
+        "role": "Invocation mobile, dégâts électriques.",
+        "caracteristiques": "INT, AGI",
+        "competences": "Arcanes, Perception, Acrobaties",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Mage de l’air. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Serviteur volant et rapide.",
+        "faiblesses": "Concentration, vulnérabilité du serviteur.",
+        "place": "Ferenyl et expéditions maritimes.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Mage de l’air. Du niveau 13 au niveau 15.",
+        "capacites": "Esprit d'orage · Relais électrique · Tempête incarnée",
+        "levels": [
+          {
+            "title": "Esprit d'orage",
+            "capacites": "Action, 3 PM, 1 minute, concentration, invocation à 6 m (DEF 15, 30 PV, vol 9 m, vitesse terrestre 6 m, sauvegardes AGI +5, CON +2, autres +0, résistance à la foudre). Attaque magique à 12 m d20 + INT + maîtrise, 2d6 + INT foudre (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Relais électrique",
+            "capacites": "Une fois par repos court ou long, après votre attaque magique réussie, ordonnez à l'esprit une attaque à portée lors de son tour immédiatement suivant, sans autre action.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Tempête incarnée",
+            "capacites": "Une fois par repos long, invocation pour 4 PM : DEF 16, 45 PV, vol 12 m, attaque 3d6 + INT foudre. Une cible touchée par sa première attaque réussie du tour perd 3 m de déplacement jusqu'à la fin de son prochain tour.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "maitre-abominations",
+        "name": "Maître des abominations",
+        "parentClassId": "necromant",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "necromant",
+        "description": "Nécromant qui perfectionne ses constructions d'os en créatures puissantes et temporaires. Leur apparence est convenue avec le MJ et les joueurs.",
+        "role": "Invocation, endurance, contrôle.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Religion, Investigation",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Nécromant. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Serviteur très robuste.",
+        "faiblesses": "Concentration et nécessité de lui donner des ordres.",
+        "place": "Chercheurs occultes et traditions expérimentales.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Nécromant. Du niveau 13 au niveau 15.",
+        "capacites": "Construction macabre · Ordre impératif · Abomination supérieure",
+        "levels": [
+          {
+            "title": "Construction macabre",
+            "capacites": "Action, 3 PM, 1 heure, concentration ; remplace Serviteur d'os par une construction issue de restes appropriés, à 3 m (DEF 16, 45 PV, vitesse 6 m, sauvegardes FOR +5, CON +4, autres +0). Attaque mêlée d20 + INT + maîtrise, 3d6 + INT contondants (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Ordre impératif",
+            "capacites": "Une fois par repos court ou long, après avoir utilisé votre action pour un sort ou une technique, ordonnez à la construction une attaque à portée lors de son tour immédiatement suivant, sans autre action.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Abomination supérieure",
+            "capacites": "Une fois par repos long, invocation pour 5 PM au lieu de 3 : DEF 17, 65 PV, attaque 4d6 + INT. Résistance aux dégâts contondants, perforants et tranchants des armes non magiques. Ne crée aucun serviteur supplémentaire.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "grand-mage-noir",
+        "name": "Grand mage noir",
+        "parentClassId": "necromant",
+        "baseClassIds": [
+          "mage"
+        ],
+        "tier": 3,
+        "emblem": "necromant",
+        "description": "Mage qui approfondit les forces nécrotiques et les liens entre vitalité et ombre sans dépendre principalement d'un serviteur.",
+        "role": "Dégâts nécrotiques, drain, protection.",
+        "caracteristiques": "INT, CON",
+        "competences": "Arcanes, Religion, Érudition",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Nécromant. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Puissance directe et récupération.",
+        "faiblesses": "Cibles immunisées à la nécrose.",
+        "place": "Traditions occultes et chercheurs indépendants.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "INT"
+        },
+        "progression": "Accessible après le niveau 12 de Nécromant. Du niveau 13 au niveau 15.",
+        "capacites": "Affinité du néant · Siphon d'essence · Voile du néant",
+        "levels": [
+          {
+            "title": "Affinité du néant",
+            "capacites": "Résistance aux dégâts nécrotiques. Une fois par tour, ajoutez 1d6 nécrotiques à une seule cible d'une technique nécrotique.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Siphon d'essence",
+            "capacites": "Action, 4 PM, cible visible à 18 m ; sauvegarde CON, 8d6 nécrotiques ou moitié. Récupérez la moitié des dégâts effectivement infligés, maximum 15 PV. N'affecte pas les objets.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Voile du néant",
+            "capacites": "Action, 5 PM, une fois par repos long, rayon 4,5 m autour d'un point visible à 24 m ; sauvegarde SAG, 9d6 nécrotiques et effrayé par vous jusqu'à la fin du prochain tour de la cible en cas d'échec, moitié sans peur en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "grand-capitaine",
+        "name": "Grand capitaine",
+        "parentClassId": "aventurier",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "aventurier",
+        "description": "Explorateur devenu meneur de groupe, capable de coordonner des expéditions et d'inspirer des décisions rapides.",
+        "role": "Commandement, logistique, soutien tactique.",
+        "caracteristiques": "CHA, SAG, AGI",
+        "competences": "Persuasion, Survie, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Aventurier. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Coordination du groupe et autonomie.",
+        "faiblesses": "Dépend d'alliés capables d'entendre ses ordres.",
+        "place": "Capitaines de navire, chefs de caravanes, meneurs d'expédition.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Aventurier. Du niveau 13 au niveau 15.",
+        "capacites": "Ordre de marche · Manœuvre coordonnée · Capitaine exemplaire",
+        "levels": [
+          {
+            "title": "Ordre de marche",
+            "capacites": "Après 10 minutes de préparation, jusqu'à 5 compagnons consentants obtiennent +2 à leur premier test de Survie ou Endurance lié à un voyage dans les 8 heures. Une fois par repos long.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Manœuvre coordonnée",
+            "capacites": "Une fois par repos court ou long, par une action, jusqu'à 2 alliés conscients à 9 m qui vous entendent peuvent utiliser leur réaction pour se déplacer de 3 m sans attaque d'opportunité et faire chacun une attaque d'arme à portée.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Capitaine exemplaire",
+            "capacites": "Une fois par repos long, sans action au début de votre tour, choisissez jusqu'à 4 autres alliés conscients à 9 m qui vous entendent. Chacun reçoit un d6 à ajouter à un jet d'attaque, de compétence ou de sauvegarde dans la minute suivante, avant le résultat annoncé. Pas de cumul avec Inspiration sur le même jet.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "pisteur",
+        "name": "Pisteur",
+        "parentClassId": "aventurier",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "aventurier",
+        "description": "Spécialiste des pistes, de l'orientation et des expéditions discrètes, habitué aux routes peu fréquentées.",
+        "role": "Exploration, détection, embuscade.",
+        "caracteristiques": "SAG, AGI, INT",
+        "competences": "Survie, Perception, Discrétion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Aventurier. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Repérage et déplacement en terrain sauvage.",
+        "faiblesses": "Peu d'avantages en combat frontal.",
+        "place": "Guides du Col, d'Erden et voyageurs.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Aventurier. Du niveau 13 au niveau 15.",
+        "capacites": "Traces invisibles · Guide silencieux · Embuscade du pisteur",
+        "levels": [
+          {
+            "title": "Traces invisibles",
+            "capacites": "Avantage aux tests de Survie pour retrouver une piste, même ancienne, lorsqu'il reste des indices matériels. Vous ne pouvez pas suivre une piste totalement inexistante.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Guide silencieux",
+            "capacites": "Pendant un déplacement hors combat, jusqu'à 5 alliés qui suivent vos indications gagnent +2 à leurs tests de Discrétion pour traverser un terrain naturel. Ne se cumule pas avec un second Guide silencieux.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Embuscade du pisteur",
+            "capacites": "Une fois par repos long, lorsque vous touchez une créature au premier round d'un combat avec une arme de finesse ou à distance et que Frappe précise s'applique, ajoutez 4d6 dégâts de l'arme en plus de cette capacité.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "acrobate",
+        "name": "Acrobate",
+        "parentClassId": "barde",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "barde",
+        "description": "Barde qui unit spectacle, agilité et maîtrise de l'espace. Ses prouesses sont aussi utiles sur scène qu'en exploration.",
+        "role": "Mobilité, esquive, soutien.",
+        "caracteristiques": "AGI, CHA",
+        "competences": "Acrobaties, Représentation, Discrétion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Barde. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Déplacements et défense réactive.",
+        "faiblesses": "Moins de puissance magique directe.",
+        "place": "Artistes des fêtes insulaires et troupes itinérantes.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "CHA",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Barde. Du niveau 13 au niveau 15.",
+        "capacites": "Pas aérien · Pirouette défensive · Numéro impossible",
+        "levels": [
+          {
+            "title": "Pas aérien",
+            "capacites": "+3 m de déplacement. Vous ignorez le coût supplémentaire du terrain difficile lié aux obstacles que vous pouvez franchir par une prouesse acrobatique ordinaire, selon le MJ.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Pirouette défensive",
+            "capacites": "Réaction, une fois par repos court ou long, lorsqu'une attaque vous touche : déplacez-vous jusqu'à 3 m sans attaque d'opportunité après la résolution et réduisez ses dégâts de 3d6. Ne se cumule pas avec Esquive pour cette attaque.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Numéro impossible",
+            "capacites": "Une fois par repos long, au début de votre tour sans action, jusqu'à la fin du tour vous gagnez 6 m de déplacement supplémentaire, vous pouvez courir sur des surfaces étroites si elles supportent votre poids et vos attaques de finesse ont avantage. Vous devez finir sur une surface stable.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "melo-sorcier",
+        "name": "Mélo sorcier",
+        "parentClassId": "barde",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "barde",
+        "description": "Barde qui transforme mélodies et résonances en phénomènes magiques. Son art mêle soutien et contrôle des esprits.",
+        "role": "Magie sonore, inspiration, affaiblissement.",
+        "caracteristiques": "CHA, AGI",
+        "competences": "Représentation, Arcanes, Persuasion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Barde. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Soutien puissant et effets sonores.",
+        "faiblesses": "Dépend de l'audition et du mana.",
+        "place": "Artistes de Ferenyl et des festivals d'Azar Phu Den.",
+        "magic": {
+          "type": "hybrid",
+          "attribute": "CHA",
+          "base": 4,
+          "growth": 1
+        },
+        "progression": "Accessible après le niveau 12 de Barde. Du niveau 13 au niveau 15.",
+        "capacites": "Harmonie supérieure · Accord dissonant · Symphonie des héros",
+        "levels": [
+          {
+            "title": "Harmonie supérieure",
+            "capacites": "Le dé d'Inspiration passe de d8 à d10. Les conditions et le coût restent inchangés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Accord dissonant",
+            "capacites": "Action, 3 PM, jusqu'à 3 créatures à 12 m qui vous entendent ; sauvegarde SAG, 5d6 psychiques et désavantage à leur prochaine attaque avant la fin de leur prochain tour, moitié sans malus en cas de réussite.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Symphonie des héros",
+            "capacites": "Action, 4 PM, une fois par repos long, 1 minute, concentration. Jusqu'à 4 alliés conscients à 9 m qui vous entendent gagnent +2 à leurs attaques et sauvegardes ; ne se cumule pas avec Ballade héroïque ou Bénédiction, seul le meilleur bonus s'applique.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "maitre-des-betes",
+        "name": "Maître des bêtes",
+        "parentClassId": "dresseur",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "dresseur",
+        "description": "Dresseur qui perfectionne le lien avec son compagnon et développe des techniques de combat à deux.",
+        "role": "Compagnon animal, assaut coordonné.",
+        "caracteristiques": "SAG, AGI",
+        "competences": "Nature, Survie, Perception",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Dresseur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Compagnon renforcé, coordination.",
+        "faiblesses": "Dépend d'un animal conscient.",
+        "place": "Guides des forêts, maîtres de ménageries et pisteurs.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Dresseur. Du niveau 13 au niveau 15.",
+        "capacites": "Compagnon supérieur · Lien indéfectible · Chasse parfaite",
+        "levels": [
+          {
+            "title": "Compagnon supérieur",
+            "capacites": "Votre compagnon gagne +15 PV maximum et +1 DEF (soit 16 après Compagnon aguerri) ; ses dégâts deviennent 3d6 + SAG.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Lien indéfectible",
+            "capacites": "Une fois par repos court ou long, si votre compagnon visible à 9 m tombe à 0 PV sans mourir, utilisez votre réaction pour le maintenir à 1 PV.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Chasse parfaite",
+            "capacites": "Une fois par repos long, lorsque vous prenez l'action Attaquer, vous pouvez conserver Frappe précise et ordonner au compagnon une attaque à portée lors de son tour suivant. Si son attaque touche, ajoutez 2d6 à ses dégâts. Ne se cumule pas avec Attaque coordonnée ou Duo légendaire ce tour.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "maitre-nature",
+        "name": "Maître de la nature",
+        "parentClassId": "dresseur",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "dresseur",
+        "description": "Dresseur qui approfondit les relations avec les milieux sauvages et les animaux sans recourir à une réserve de mana.",
+        "role": "Exploration, protection, secours.",
+        "caracteristiques": "SAG, AGI",
+        "competences": "Nature, Survie, Médecine",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Dresseur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Survie collective et soins du compagnon.",
+        "faiblesses": "Peu de dégâts supplémentaires, pas de magie.",
+        "place": "Forêts d'Erden, terres de Boisjoli.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Dresseur. Du niveau 13 au niveau 15.",
+        "capacites": "Connaissance du vivant · Refuge sauvage · Protecteur des espèces",
+        "levels": [
+          {
+            "title": "Connaissance du vivant",
+            "capacites": "+2 aux tests de Nature et de Survie portant sur les animaux, les plantes et les terrains naturels. Ne se cumule pas avec un autre effet identique.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Refuge sauvage",
+            "capacites": "Une fois par repos long, après 10 minutes dans un terrain naturel, vous pouvez préparer un refuge adapté à votre groupe. Les participants gagnent +2 à leur première sauvegarde contre un danger environnemental dans les 8 heures ; ce refuge ne crée pas de ressources impossibles.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Protecteur des espèces",
+            "capacites": "Une fois par repos long, action, utilisez une trousse de soins pour répartir 6d8 + SAG PV (minimum 1) entre vous, votre compagnon et jusqu'à 3 autres créatures vivantes à 3 m. Lancez les dés une seule fois ; ne dépassez pas les PV maximum.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "tireur-elite",
+        "name": "Tireur d’élite",
+        "parentClassId": "franc-tireur",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "franc-tireur",
+        "description": "Spécialiste des tirs décisifs, de la patience et de l'observation à grande distance.",
+        "role": "Précision, dégâts ciblés.",
+        "caracteristiques": "AGI, SAG",
+        "competences": "Perception, Discrétion, Survie",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Franc-tireur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts concentrés et portée.",
+        "faiblesses": "Peu efficace au contact, dépend de la visibilité.",
+        "place": "Éclaireurs, chasseurs et champions de tir.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Franc-tireur. Du niveau 13 au niveau 15.",
+        "capacites": "Visée parfaite · Frappe du guetteur · Flèche souveraine",
+        "levels": [
+          {
+            "title": "Visée parfaite",
+            "capacites": "Tir ajusté donne +3 à votre première attaque à distance au lieu de +2.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Frappe du guetteur",
+            "capacites": "Votre Frappe précise à distance passe de 3d6 à 4d6. Conditions habituelles inchangées.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Flèche souveraine",
+            "capacites": "Une fois par repos long, après une attaque à distance réussie, ajoutez 5d6 dégâts de l'arme. Ne se cumule pas avec le bonus de 4d6 de Tir imparable sur la même attaque.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "tireur-blinde",
+        "name": "Tireur blindé",
+        "parentClassId": "franc-tireur",
+        "baseClassIds": [
+          "voleur"
+        ],
+        "tier": 3,
+        "emblem": "franc-tireur",
+        "description": "Tireur capable de tenir une position sous la pression et de protéger ses alliés sans renoncer à son arme de tir.",
+        "role": "Défense, couverture, tir soutenu.",
+        "caracteristiques": "AGI, CON, SAG",
+        "competences": "Perception, Endurance, Athlétisme",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Franc-tireur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Résistance accrue et tir en situation difficile.",
+        "faiblesses": "Moins mobile ; dépend de ses armes et munitions.",
+        "place": "Gardes de places fortes, escortes et défenseurs des routes.",
+        "magic": {
+          "type": "none"
+        },
+        "progression": "Accessible après le niveau 12 de Franc-tireur. Du niveau 13 au niveau 15.",
+        "capacites": "Tir protégé · Position retranchée · Barrage défensif",
+        "levels": [
+          {
+            "title": "Tir protégé",
+            "capacites": "Vous maîtrisez les armures intermédiaires. Les attaques d'arme à distance ne subissent plus de désavantage du seul fait d'un ennemi hostile conscient à 1,5 m. Les autres causes de désavantage restent applicables.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Position retranchée",
+            "capacites": "Si vous n'avez effectué aucun déplacement pendant votre tour, vous pouvez gagner +2 DEF jusqu'au début de votre prochain tour, sans action ; cesse immédiatement si vous vous déplacez volontairement ou êtes déplacé. Ne se cumule pas avec un autre bonus de Position retranchée.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Barrage défensif",
+            "capacites": "Une fois par repos long, par une action, effectuez deux attaques à distance contre deux cibles différentes à portée. Une arbalète reste limitée à un tir ; Frappe précise s'applique au plus une fois. Toute cible touchée a désavantage à sa prochaine attaque avant la fin de son prochain tour.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "invocateur-divinites",
+        "name": "Invocateur des divinités",
+        "parentClassId": "combattant-lumiere",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "combattant-lumiere",
+        "description": "Combattant qui invoque une manifestation temporaire de puissance sacrée. L'identité des divinités et des traditions reste à définir dans le lore.",
+        "role": "Invocation sacrée, protection.",
+        "caracteristiques": "SAG, FOR, CON",
+        "competences": "Religion, Médecine, Intuition",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Combattant de lumière. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Gardien lumineux et soutien défensif.",
+        "faiblesses": "Concentration et coût en mana.",
+        "place": "Sanctuaires et traditions spirituelles à définir.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Combattant de lumière. Du niveau 13 au niveau 15.",
+        "capacites": "Émissaire lumineux · Intercession de l'émissaire · Manifestation majeure",
+        "levels": [
+          {
+            "title": "Émissaire lumineux",
+            "capacites": "Action, 3 PM, 1 minute, concentration, manifestation à 6 m (DEF 16, 35 PV, vitesse 6 m, sauvegardes CON +4, SAG +4, autres +0, résistance aux radiants). Attaque de mêlée d20 + SAG + maîtrise, 2d6 + SAG radiants (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Intercession de l'émissaire",
+            "capacites": "Réaction, 2 PM, une fois par repos court ou long ; si l'émissaire conscient est à 3 m d'un allié visible touché par une attaque, réduisez les dégâts de 4d6.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Manifestation majeure",
+            "capacites": "Une fois par repos long, invocation pour 5 PM au lieu de 3 : DEF 17, 55 PV, attaque 3d6 + SAG radiants. Il gagne une vitesse de vol de 6 m. Il ne s'agit pas de la divinité elle-même.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "grand-juge",
+        "name": "Grand juge",
+        "parentClassId": "combattant-lumiere",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "combattant-lumiere",
+        "description": "Combattant de lumière qui met l'accent sur le discernement, la protection des innocents et la neutralisation des menaces.",
+        "role": "Mêlée sacrée, contrôle, médiation.",
+        "caracteristiques": "SAG, FOR, CON",
+        "competences": "Religion, Intuition, Persuasion",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Combattant de lumière. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Dégâts et contrôle ciblés.",
+        "faiblesses": "Coûts en mana ; ses pouvoirs n'établissent pas une vérité absolue.",
+        "place": "Médiateurs et défenseurs de communautés ; aucune magistrature imposée.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Combattant de lumière. Du niveau 13 au niveau 15.",
+        "capacites": "Verdict lumineux · Discernement · Sentence de lumière",
+        "levels": [
+          {
+            "title": "Verdict lumineux",
+            "capacites": "Arme lumineuse peut coûter 3 PM pour ajouter 6d6 radiants au lieu de 2d6.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Discernement",
+            "capacites": "+2 aux tests d'Intuition lors d'un échange de paroles. Une fois par repos court ou long, relancez un test d'Intuition raté ; gardez le nouveau résultat. Ne révèle pas magiquement la vérité.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Sentence de lumière",
+            "capacites": "Action, 5 PM, une fois par repos long, cible visible à 12 m ; sauvegarde SAG, 9d6 radiants et étourdi jusqu'à la fin du prochain tour de la cible en cas d'échec, moitié sans état en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "medical-warrior",
+        "name": "Medical warrior",
+        "parentClassId": "soigneur",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "soigneur",
+        "description": "Soigneur de terrain qui combine intervention médicale et combat pour secourir les blessés au milieu du danger.",
+        "role": "Soins de combat, mêlée, protection.",
+        "caracteristiques": "SAG, CON, FOR",
+        "competences": "Médecine, Athlétisme, Endurance",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Soigneur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Soins rapides sans abandonner le combat.",
+        "faiblesses": "Mana et matériel de soin limités.",
+        "place": "Médecins de campagne et escortes.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Soigneur. Du niveau 13 au niveau 15.",
+        "capacites": "Médecin armé · Évacuation · Urgence héroïque",
+        "levels": [
+          {
+            "title": "Médecin armé",
+            "capacites": "Vous maîtrisez l'épée longue et l'armure lourde. Une fois par tour lorsque vous touchez avec une arme de mêlée, dépensez 1 PM pour rendre 1d8 + SAG PV (minimum 1) à un allié vivant visible à 3 m, sans action ni main libre. Les bonus de soins s'appliquent.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Évacuation",
+            "capacites": "Une fois par repos court ou long, action, choisissez un allié consentant au contact, conscient ou inconscient. Déplacez-vous avec lui de 6 m vers un espace libre sans attaque d'opportunité pour vous deux, si vous pouvez physiquement le porter ou le soutenir.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Urgence héroïque",
+            "capacites": "Une fois par repos long, réaction, 4 PM, lorsqu'un allié visible à 9 m tombe à 0 PV sans mourir, rendez-lui 4d8 + SAG PV (minimum 1), puis il gagne +2 DEF jusqu'au début de son prochain tour. Ne se cumule pas avec Veille vitale sur le même déclencheur.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "ange",
+        "name": "Ange",
+        "parentClassId": "soigneur",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "soigneur",
+        "description": "Soigneur dont la magie manifeste une figure protectrice et des ailes lumineuses. Cette spécialisation n'est pas un nouveau peuple ni un statut divin.",
+        "role": "Guérison, protection, secours aérien.",
+        "caracteristiques": "SAG, CON",
+        "competences": "Médecine, Religion, Intuition",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Soigneur. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Soins collectifs et mobilité.",
+        "faiblesses": "Concentration et forte dépense de mana.",
+        "place": "Guérisseurs et traditions spirituelles à définir.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Soigneur. Du niveau 13 au niveau 15.",
+        "capacites": "Ailes de grâce · Grâce salvatrice · Miracle angélique",
+        "levels": [
+          {
+            "title": "Ailes de grâce",
+            "capacites": "Action, 2 PM, 10 minutes, concentration ; vous gagnez une vitesse de vol de 9 m. Si le pouvoir cesse en l'air, vous chutez sauf protection.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Grâce salvatrice",
+            "capacites": "Action, 4 PM, jusqu'à 3 alliés vivants visibles à 12 m ; chacun récupère 3d8 + SAG PV (minimum 1). Les bonus de Magie sacrée et Soins experts ne s'appliquent qu'à une cible chacun.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Miracle angélique",
+            "capacites": "Action, 5 PM, une fois par repos long, jusqu'à 4 créatures vivantes visibles à 12 m : chacune récupère 5d6 + SAG PV (minimum 1) et peut mettre fin à un état effrayé ou charmé. Les bonus de soins s'appliquent à une cible chacun. Pas de résurrection.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "guerrier-soigneur",
+        "name": "Guerrier soigneur",
+        "parentClassId": "grand-pretre",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "grand-pretre",
+        "description": "Grand prêtre qui applique ses bénédictions au combat et protège les blessés par une présence martiale.",
+        "role": "Mêlée, soins, protection.",
+        "caracteristiques": "SAG, FOR, CON",
+        "competences": "Religion, Médecine, Athlétisme",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Grand prêtre. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Combat et soutien à proximité.",
+        "faiblesses": "Doit rester au contact ; dépend du mana.",
+        "place": "Défenseurs de sanctuaires et de communautés.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Grand prêtre. Du niveau 13 au niveau 15.",
+        "capacites": "Discipline martiale · Parole réparatrice · Cercle du protecteur",
+        "levels": [
+          {
+            "title": "Discipline martiale",
+            "capacites": "Vous maîtrisez l'épée longue et l'armure lourde. Lorsque vous prenez l'action Attaquer, faites deux attaques d'arme de mêlée au lieu d'une. Pas de cumul avec Attaque supplémentaire.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Parole réparatrice",
+            "capacites": "Une fois par tour après une attaque de mêlée réussie, dépensez 1 PM pour rendre 1d8 + SAG PV (minimum 1) à un allié vivant visible à 3 m, sans action ni main libre. Magie sacrée s'applique.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Cercle du protecteur",
+            "capacites": "Action, 5 PM, une fois par repos long, 1 minute, concentration ; vous et les alliés conscients à 3 m de vous gagnez résistance aux dégâts radiants et nécrotiques. Au début de son tour dans la zone, chaque allié vivant ayant au moins 1 PV récupère 4 PV.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "moine-elite",
+        "name": "Moine d’élite",
+        "parentClassId": "grand-pretre",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "grand-pretre",
+        "description": "Pratiquant spirituel qui développe sa maîtrise du corps, son équilibre et sa mobilité au lieu de dépendre d'une armure.",
+        "role": "Mobilité, défense personnelle, mêlée.",
+        "caracteristiques": "SAG, AGI, CON",
+        "competences": "Acrobaties, Religion, Endurance",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Grand prêtre. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Combat sans armes et défense mobile.",
+        "faiblesses": "Sans armure ni bouclier pour ses meilleures techniques.",
+        "place": "Communautés contemplatives et voyageurs spirituels.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Grand prêtre. Du niveau 13 au niveau 15.",
+        "capacites": "Corps discipliné · Esprit inébranlable · Paume du silence",
+        "levels": [
+          {
+            "title": "Corps discipliné",
+            "capacites": "Sans armure ni bouclier, DEF = 10 + AGI + SAG, vitesse +3 m, et vous maîtrisez les attaques à mains nues (d20 + AGI + maîtrise, 1d8 + AGI contondants, minimum 1). Avec l'action Attaquer, faites deux de ces attaques. Les bonus d'armure ne s'appliquent pas.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Esprit inébranlable",
+            "capacites": "Réaction, 2 PM, une fois par repos court ou long, après avoir raté une sauvegarde : relancez-la et gardez le nouveau résultat.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Paume du silence",
+            "capacites": "Une fois par repos long, après avoir touché à mains nues, dépensez 4 PM sans action supplémentaire pour ajouter 4d6 radiants ; la cible fait une sauvegarde CON contre votre DD magique, échec : étourdie jusqu'à la fin de son prochain tour.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "shaman",
+        "name": "Shaman",
+        "parentClassId": "druide",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "druide",
+        "description": "Druide qui dialogue avec les forces naturelles et appelle des esprits temporaires. Ses rites et croyances ne définissent pas une culture réelle ou un peuple particulier.",
+        "role": "Invocation, soutien, protection.",
+        "caracteristiques": "SAG, CON",
+        "competences": "Nature, Religion, Survie",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Druide. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Esprit protecteur et maîtrise des milieux naturels.",
+        "faiblesses": "Concentration et dépendance aux ordres.",
+        "place": "Traditions naturelles d'Arthesya, notamment à Erden et Boisjoli.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Druide. Du niveau 13 au niveau 15.",
+        "capacites": "Esprit tutélaire · Totem de vigueur · Esprit primordial",
+        "levels": [
+          {
+            "title": "Esprit tutélaire",
+            "capacites": "Action, 3 PM, 1 minute, concentration, esprit invoqué à 6 m (DEF 15, 35 PV, vitesse 9 m, sauvegardes SAG +4, CON +3, autres +0). Attaque de mêlée d20 + SAG + maîtrise, 2d6 + SAG contondants (min. 1). Règles des serviteurs avancés.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Totem de vigueur",
+            "capacites": "Action, 3 PM, placez un totem dans un espace libre à 6 m (DEF 12, 10 PV), 1 minute, sans concentration. Alliés conscients à 3 m gagnent +1 aux sauvegardes. Une seule fois par repos court ou long, un seul totem ; cesse à 0 PV.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Esprit primordial",
+            "capacites": "Une fois par repos long, invocation pour 5 PM au lieu de 3 : DEF 17, 55 PV, attaque 3d6 + SAG. L'esprit et les alliés conscients à 3 m de lui ignorent le terrain difficile naturel.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      },
+      {
+        "id": "vodoo",
+        "name": "Vodoo",
+        "parentClassId": "druide",
+        "baseClassIds": [
+          "pretre"
+        ],
+        "tier": 3,
+        "emblem": "druide",
+        "description": "Druide qui pratique une magie fictive de liens symboliques, de talismans et de protection. Dans Arthesya, cet art est distinct de toute tradition religieuse réelle.",
+        "role": "Contrôle symbolique, protection, affaiblissement.",
+        "caracteristiques": "SAG, CON",
+        "competences": "Religion, Nature, Intuition",
+        "equipement": "Conserve les maîtrises et équipements autorisés de Druide. Les éventuelles nouvelles maîtrises sont précisées dans les capacités.",
+        "forces": "Contrôle ciblé et protection réactive.",
+        "faiblesses": "Dépend de la concentration et des sauvegardes.",
+        "place": "Traditions fictives à préciser, sans culte ni peuple imposé.",
+        "magic": {
+          "type": "inherit",
+          "attribute": "SAG"
+        },
+        "progression": "Accessible après le niveau 12 de Druide. Du niveau 13 au niveau 15.",
+        "capacites": "Lien symbolique · Talisman protecteur · Cercle des liens",
+        "levels": [
+          {
+            "title": "Lien symbolique",
+            "capacites": "Action, 3 PM, cible visible à 12 m ; sauvegarde SAG. Échec : pendant 1 minute, concentration, la cible subit −2 aux attaques contre vous. Nouvelle sauvegarde en fin de chacun de ses tours.",
+            "level": 13,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +6."
+          },
+          {
+            "title": "Talisman protecteur",
+            "capacites": "Réaction, 2 PM, une fois par repos court ou long, lorsqu'un allié visible à 9 m rate une sauvegarde, ajoutez +3 à son résultat, ce qui peut la faire réussir.",
+            "level": 14,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          },
+          {
+            "title": "Cercle des liens",
+            "capacites": "Action, 5 PM, une fois par repos long, jusqu'à 3 cibles visibles à 18 m ; sauvegarde SAG, 6d6 psychiques et immobilisé jusqu'à la fin du prochain tour de la cible en cas d'échec, moitié sans état en cas de réussite.",
+            "level": 15,
+            "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
+          }
+        ]
+      }
+    ]
   },
   "atlas": {
     "width": 1600,
