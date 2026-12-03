@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - public/assets/ARTHESYA_illustrations_site.zip
+      - 'public/assets/illustrations-v5/*.zip'
+      - donnees/univers.json
       - importer-illustrations.py
       - .github/workflows/illustrations-arthesya.yml
 permissions:
@@ -28,6 +30,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Illustrations déjà installées."
           else
-            git commit -m "Installer les 80 illustrations originales d'ARTHESYA"
+            git commit -m "Installer les illustrations originales d'ARTHESYA"
             git push origin HEAD:main
           fi

@@ -1,42 +1,56 @@
-"""Extract only the 80 expected WebP illustrations from the committed ZIP."""
+"""Verify and install the original and V5 WebP illustrations."""
 from pathlib import Path
 from zipfile import ZipFile
 import json
 import re
-import sys
-import hashlib
 
 ROOT = Path(__file__).resolve().parent
-ARCHIVE = ROOT / "public/assets/ARTHESYA_illustrations_site.zip"
 OUT = ROOT / "public/assets/illustrations"
 PREFIX = "public/assets/illustrations/"
 world = json.loads((ROOT / "donnees/univers.json").read_text(encoding="utf-8"))
 expected = {"carte-monde.webp", "carte-baronnies.webp"}
 for g in world["geography"]:
     expected.update(g.get("gallery", []))
-if not ARCHIVE.exists():
-    if all((OUT / path).is_file() for path in expected):
-        print("Illustrations already installed.")
-        sys.exit(0)
-    raise SystemExit("Missing archive and illustrations")
-with ZipFile(ARCHIVE) as z:
-    bad = z.testzip()
-    if bad:
-        raise SystemExit("Invalid ZIP checksum: " + bad)
-    validated = {}
-    for rel in sorted(expected):
-        if not re.fullmatch(r"(?:lieux/)?[a-z0-9-]+\.webp", rel):
-            raise SystemExit("Unsafe path: " + rel)
-        info = z.getinfo(PREFIX + rel)
-        if info.file_size > 8 * 1024 * 1024:
-            raise SystemExit("Image too large: " + rel)
-        content = z.read(info)
-        if content[:4] != b"RIFF" or content[8:12] != b"WEBP":
-            raise SystemExit("Not a WebP image: " + rel)
-        validated[rel] = content
-    for rel, content in validated.items():
-        dest = OUT / rel
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        if not dest.exists() or dest.read_bytes() != content:
-            dest.write_bytes(content)
-print(f"Installed {len(validated)} original illustrations.")
+system = world["classSystem"]
+for c in world["classes"] + system["complementaryClasses"] + system["advancedClasses"]:
+    if c.get("illustration"):
+        assert c["illustration"].startswith("/assets/illustrations/")
+        expected.add(c["illustration"].removeprefix("/assets/illustrations/"))
+safe = re.compile(r"(?:(?:classes|scenes|details|lieux|pnj)/)?[a-z0-9-]+\.webp")
+assert all(safe.fullmatch(rel) for rel in expected), "Unsafe path"
+archives = [ROOT / "public/assets/ARTHESYA_illustrations_site.zip"] + sorted((ROOT / "public/assets/illustrations-v5").glob("*.zip"))
+validated = {}
+for path in archives:
+    if not path.is_file():
+        continue
+    with ZipFile(path) as z:
+        bad = z.testzip()
+        if bad:
+            raise SystemExit("Invalid ZIP checksum: " + bad)
+        for info in z.infolist():
+            if not info.filename.startswith(PREFIX):
+                continue
+            rel = info.filename.removeprefix(PREFIX)
+            if rel not in expected:
+                continue
+            if info.file_size > 8 * 1024 * 1024:
+                raise SystemExit("Image too large: " + rel)
+            data = z.read(info)
+            if data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+                raise SystemExit("Not a WebP image: " + rel)
+            validated[rel] = data
+for rel in expected:
+    if rel not in validated:
+        p = OUT / rel
+        if not p.is_file():
+            raise SystemExit("Missing image: " + rel)
+        data = p.read_bytes()
+        if data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+            raise SystemExit("Invalid existing image: " + rel)
+        validated[rel] = data
+for rel, data in validated.items():
+    p = OUT / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if not p.exists() or p.read_bytes() != data:
+        p.write_bytes(data)
+print(f"{len(expected)} illustrations referenced by the site verified and installed.")
