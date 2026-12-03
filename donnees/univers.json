@@ -13,7 +13,7 @@
       "name": "Le grand royaume",
       "kind": "Royaume",
       "direction": "Centre",
-      "description": "Le grand royaume continental s’étend entre la mer occidentale et les Monts Infinis. Sa capitale, Valdérive, se trouve au nord-ouest, près des sources de deux grands fleuves. Quatorze villes sont indiquées sur la carte ; les frontières des provinces restent à définir.",
+      "description": "Le grand royaume continental s’étend entre la mer occidentale et les Monts Infinis. Sa capitale, Valdérive, se trouve au nord-ouest, près des sources de deux grands fleuves. Le royaume comprend sept baronnies, quatorze villes continentales, deux villes de l’Île des Mages et quatre villes d’Azar Phu Den.",
       "path": "M1600 270 C1555 253 1537 269 1490 250 C1448 232 1418 270 1380 249 C1353 230 1300 267 1262 246 C1227 225 1201 251 1173 252 C1130 250 1112 237 1077 250 C1050 260 1034 284 1006 271 C978 252 952 263 934 251 C899 228 881 247 851 253 C821 267 806 240 772 250 C744 256 723 234 694 243 C668 250 652 274 634 263 C607 247 590 269 573 252 C545 228 536 247 521 262 C504 277 494 253 478 267 C461 281 449 266 434 288 C420 307 400 304 385 292 C365 282 346 301 337 319 C327 338 300 325 286 348 C277 367 298 379 315 376 C338 365 348 379 342 397 C333 417 351 424 338 443 C326 458 303 443 301 468 C299 491 328 495 331 512 C332 537 308 543 320 564 C340 586 307 592 327 614 C345 627 345 643 341 660 C338 680 362 683 363 701 C360 719 384 729 378 753 C375 777 405 789 426 782 C452 772 462 804 487 796 C509 786 526 808 546 805 C575 800 590 825 615 820 C646 815 657 839 682 825 C705 812 728 853 752 837 C770 825 784 836 802 826 C822 811 840 826 859 819 C883 807 903 832 925 822 C945 813 965 839 994 828 C1020 818 1025 838 1050 825 C1083 811 1094 839 1114 829 C1144 816 1171 852 1195 840 C1222 824 1241 847 1260 831 C1288 810 1301 839 1331 831 C1368 815 1383 842 1420 824 C1452 808 1480 833 1510 821 C1548 808 1572 834 1600 818 Z",
       "label": [
         770,
@@ -29,10 +29,14 @@
         "ville-royaume-1"
       ],
       "gallery": [
-        "lieux/royaume.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/royaume.webp",
+        "details/royaume.webp",
+        "lieux/royaume.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -52,10 +56,14 @@
         "gobelins"
       ],
       "gallery": [
-        "lieux/terres-inconnues.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/terres-inconnues.webp",
+        "details/terres-inconnues.webp",
+        "lieux/terres-inconnues.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -141,10 +149,14 @@
       ],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/monts-infinis.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/monts-infinis.webp",
+        "details/monts-infinis.webp",
+        "lieux/monts-infinis.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -167,10 +179,14 @@
       ],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/passage-nord.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/passage-nord.webp",
+        "details/passage-nord.webp",
+        "lieux/passage-nord.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -192,10 +208,14 @@
       ],
       "baronnie": "baronnie-ferenyl",
       "gallery": [
-        "lieux/ile-des-mages.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/ile-des-mages.webp",
+        "details/ile-des-mages.webp",
+        "lieux/ile-des-mages.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -219,10 +239,14 @@
       ],
       "baronnie": "baronnie-ferenyl",
       "gallery": [
-        "lieux/ville-mages-1.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/ville-mages-1.webp",
+        "details/ville-mages-1.webp",
+        "lieux/ville-mages-1.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -246,10 +270,14 @@
       ],
       "baronnie": "baronnie-ferenyl",
       "gallery": [
-        "lieux/ville-mages-2.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/ville-mages-2.webp",
+        "details/ville-mages-2.webp",
+        "lieux/ville-mages-2.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -273,10 +301,14 @@
       ],
       "baronnie": "baronnie-ferenyl",
       "gallery": [
-        "lieux/academie.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/academie.webp",
+        "details/academie.webp",
+        "lieux/academie.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -284,7 +316,7 @@
       "name": "L’archipel des neuf îles",
       "kind": "Archipel",
       "direction": "Ouest",
-      "description": "Neuf petites îles se trouvent à l’ouest du continent. Leurs noms, leurs habitants, leurs particularités et leurs histoires seront définis progressivement.",
+      "description": "Neuf îles au large du continent, formant la baronnie d’Azar Phu Den. Quatre villes principales sont désormais documentées : Karnor, Vaeluna, Port-des-Brisants et Aro’Mai. Les autres noms et particularités insulaires restent ouverts.",
       "label": [
         159,
         235
@@ -298,14 +330,22 @@
         "ile-6",
         "ile-7",
         "ile-8",
-        "ile-9"
+        "ile-9",
+        "ville-archipel-karnor",
+        "ville-archipel-vaeluna",
+        "ville-archipel-brisants",
+        "ville-archipel-aromai"
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/archipel.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/archipel.webp",
+        "details/archipel.webp",
+        "lieux/archipel.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -313,9 +353,11 @@
       "name": "Île 1",
       "kind": "Île — nom à définir",
       "direction": "Archipel de l’ouest",
-      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir. Elle accueille la ville de Karnor.",
       "parent": "archipel",
-      "related": [],
+      "related": [
+        "ville-archipel-karnor"
+      ],
       "island": [
         120,
         315,
@@ -328,10 +370,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-1.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-1.webp",
+        "details/ile-1.webp",
+        "lieux/ile-1.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -354,10 +400,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-2.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-2.webp",
+        "details/ile-2.webp",
+        "lieux/ile-2.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -380,10 +430,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-3.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-3.webp",
+        "details/ile-3.webp",
+        "lieux/ile-3.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -391,9 +445,11 @@
       "name": "Île 4",
       "kind": "Île — nom à définir",
       "direction": "Archipel de l’ouest",
-      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir. Elle accueille la ville de Vaeluna.",
       "parent": "archipel",
-      "related": [],
+      "related": [
+        "ville-archipel-vaeluna"
+      ],
       "island": [
         165,
         470,
@@ -406,10 +462,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-4.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-4.webp",
+        "details/ile-4.webp",
+        "lieux/ile-4.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -432,10 +492,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-5.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-5.webp",
+        "details/ile-5.webp",
+        "lieux/ile-5.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -458,10 +522,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-6.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-6.webp",
+        "details/ile-6.webp",
+        "lieux/ile-6.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -469,9 +537,11 @@
       "name": "Île 7",
       "kind": "Île — nom à définir",
       "direction": "Archipel de l’ouest",
-      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir. Elle accueille la ville de Port-des-Brisants.",
       "parent": "archipel",
-      "related": [],
+      "related": [
+        "ville-archipel-brisants"
+      ],
       "island": [
         159,
         647,
@@ -484,10 +554,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-7.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-7.webp",
+        "details/ile-7.webp",
+        "lieux/ile-7.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -510,10 +584,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-8.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-8.webp",
+        "details/ile-8.webp",
+        "lieux/ile-8.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -521,9 +599,11 @@
       "name": "Île 9",
       "kind": "Île — nom à définir",
       "direction": "Archipel de l’ouest",
-      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "description": "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir. Elle accueille la ville de Aro’Mai.",
       "parent": "archipel",
-      "related": [],
+      "related": [
+        "ville-archipel-aromai"
+      ],
       "island": [
         98,
         770,
@@ -536,10 +616,14 @@
       ],
       "baronnie": "baronnie-azar-phu-den",
       "gallery": [
-        "lieux/ile-9.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/ile-9.webp",
+        "details/ile-9.webp",
+        "lieux/ile-9.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -556,10 +640,14 @@
         "royaume"
       ],
       "gallery": [
-        "lieux/ocean.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/ocean.webp",
+        "details/ocean.webp",
+        "lieux/ocean.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -585,10 +673,14 @@
       ],
       "baronnie": "baronnie-valderive",
       "gallery": [
-        "lieux/ville-royaume-1.webp",
-        "valderive-2.webp",
-        "valderive-3.webp",
-        "valderive-4.webp"
+        "scenes/ville-royaume-1.webp",
+        "details/ville-royaume-1.webp",
+        "lieux/ville-royaume-1.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -611,10 +703,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-2.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-2.webp",
+        "details/ville-royaume-2.webp",
+        "lieux/ville-royaume-2.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -637,10 +733,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-3.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-3.webp",
+        "details/ville-royaume-3.webp",
+        "lieux/ville-royaume-3.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -663,10 +763,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-4.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-4.webp",
+        "details/ville-royaume-4.webp",
+        "lieux/ville-royaume-4.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -689,10 +793,14 @@
       "related": [],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/ville-royaume-5.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/ville-royaume-5.webp",
+        "details/ville-royaume-5.webp",
+        "lieux/ville-royaume-5.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -715,10 +823,14 @@
       "related": [],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/ville-royaume-6.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/ville-royaume-6.webp",
+        "details/ville-royaume-6.webp",
+        "lieux/ville-royaume-6.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -741,10 +853,14 @@
       "related": [],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/ville-royaume-7.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/ville-royaume-7.webp",
+        "details/ville-royaume-7.webp",
+        "lieux/ville-royaume-7.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -767,10 +883,14 @@
       "related": [],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/ville-royaume-8.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/ville-royaume-8.webp",
+        "details/ville-royaume-8.webp",
+        "lieux/ville-royaume-8.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -793,10 +913,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-9.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-9.webp",
+        "details/ville-royaume-9.webp",
+        "lieux/ville-royaume-9.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -819,10 +943,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-10.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-10.webp",
+        "details/ville-royaume-10.webp",
+        "lieux/ville-royaume-10.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -845,10 +973,14 @@
       "related": [],
       "baronnie": "baronnie-erden",
       "gallery": [
-        "lieux/ville-royaume-11.webp",
-        "erden-2.webp",
-        "erden-3.webp",
-        "erden-4.webp"
+        "scenes/ville-royaume-11.webp",
+        "details/ville-royaume-11.webp",
+        "lieux/ville-royaume-11.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -871,10 +1003,14 @@
       "related": [],
       "baronnie": "baronnie-erden",
       "gallery": [
-        "lieux/ville-royaume-12.webp",
-        "erden-2.webp",
-        "erden-3.webp",
-        "erden-4.webp"
+        "scenes/ville-royaume-12.webp",
+        "details/ville-royaume-12.webp",
+        "lieux/ville-royaume-12.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -897,10 +1033,14 @@
       "related": [],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ville-royaume-13.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ville-royaume-13.webp",
+        "details/ville-royaume-13.webp",
+        "lieux/ville-royaume-13.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -923,10 +1063,14 @@
       "related": [],
       "baronnie": "baronnie-boisjoli",
       "gallery": [
-        "lieux/ville-royaume-14.webp",
-        "boisjoli-2.webp",
-        "boisjoli-3.webp",
-        "boisjoli-4.webp"
+        "scenes/ville-royaume-14.webp",
+        "details/ville-royaume-14.webp",
+        "lieux/ville-royaume-14.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -947,10 +1091,14 @@
       ],
       "angle": -20,
       "gallery": [
-        "lieux/aureance.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/aureance.webp",
+        "details/aureance.webp",
+        "lieux/aureance.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -973,10 +1121,14 @@
       ],
       "angle": 19,
       "gallery": [
-        "lieux/selorne.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/selorne.webp",
+        "details/selorne.webp",
+        "lieux/selorne.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1007,10 +1159,14 @@
       ],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/bois-de-lorne.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/bois-de-lorne.webp",
+        "details/bois-de-lorne.webp",
+        "lieux/bois-de-lorne.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1041,10 +1197,14 @@
       ],
       "baronnie": "baronnie-erden",
       "gallery": [
-        "lieux/foret-des-cornes.webp",
-        "erden-2.webp",
-        "erden-3.webp",
-        "erden-4.webp"
+        "scenes/foret-des-cornes.webp",
+        "details/foret-des-cornes.webp",
+        "lieux/foret-des-cornes.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1081,10 +1241,14 @@
       ],
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/sylve-noire.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/sylve-noire.webp",
+        "details/sylve-noire.webp",
+        "lieux/sylve-noire.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1109,10 +1273,14 @@
       ],
       "baronnie": "baronnie-ferenyl",
       "gallery": [
-        "lieux/bois-des-voiles.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/bois-des-voiles.webp",
+        "details/bois-des-voiles.webp",
+        "lieux/bois-des-voiles.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1143,10 +1311,14 @@
       ],
       "baronnie": "baronnie-boisjoli",
       "gallery": [
-        "lieux/foret-de-ronce.webp",
-        "boisjoli-2.webp",
-        "boisjoli-3.webp",
-        "boisjoli-4.webp"
+        "scenes/foret-de-ronce.webp",
+        "details/foret-de-ronce.webp",
+        "lieux/foret-de-ronce.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1187,10 +1359,14 @@
       ],
       "baronnie": "baronnie-valderive",
       "gallery": [
-        "lieux/hauteurs-de-valderive.webp",
-        "valderive-2.webp",
-        "valderive-3.webp",
-        "valderive-4.webp"
+        "scenes/hauteurs-de-valderive.webp",
+        "details/hauteurs-de-valderive.webp",
+        "lieux/hauteurs-de-valderive.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -1229,10 +1405,14 @@
       ],
       "baronnie": "baronnie-erden",
       "gallery": [
-        "lieux/collines-fauves.webp",
-        "erden-2.webp",
-        "erden-3.webp",
-        "erden-4.webp"
+        "scenes/collines-fauves.webp",
+        "details/collines-fauves.webp",
+        "lieux/collines-fauves.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1250,10 +1430,14 @@
       ],
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/lac-miroir.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/lac-miroir.webp",
+        "details/lac-miroir.webp",
+        "lieux/lac-miroir.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1276,10 +1460,14 @@
       ],
       "baronnie": "baronnie-boisjoli",
       "gallery": [
-        "lieux/marais-gris.webp",
-        "boisjoli-2.webp",
-        "boisjoli-3.webp",
-        "boisjoli-4.webp"
+        "scenes/marais-gris.webp",
+        "details/marais-gris.webp",
+        "lieux/marais-gris.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1303,10 +1491,14 @@
       "symbol": "fort",
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/fort-veille.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/fort-veille.webp",
+        "details/fort-veille.webp",
+        "lieux/fort-veille.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1328,10 +1520,14 @@
       "symbol": "ruin",
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/ruines-erynd.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/ruines-erynd.webp",
+        "details/ruines-erynd.webp",
+        "lieux/ruines-erynd.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -1353,10 +1549,14 @@
       "symbol": "temple",
       "baronnie": "baronnie-furul",
       "gallery": [
-        "lieux/sanctuaire-aube.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/sanctuaire-aube.webp",
+        "details/sanctuaire-aube.webp",
+        "lieux/sanctuaire-aube.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1378,10 +1578,14 @@
       "symbol": "cave",
       "baronnie": "baronnie-col",
       "gallery": [
-        "lieux/gouffre-oubli.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/gouffre-oubli.webp",
+        "details/gouffre-oubli.webp",
+        "lieux/gouffre-oubli.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique"
       ]
     },
     {
@@ -1396,10 +1600,14 @@
       ],
       "related": [],
       "gallery": [
-        "lieux/mer-occident.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/mer-occident.webp",
+        "details/mer-occident.webp",
+        "lieux/mer-occident.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1414,10 +1622,14 @@
       ],
       "related": [],
       "gallery": [
-        "lieux/mer-boreale.webp",
-        "furul-1.webp",
-        "furul-4.webp",
-        "col-1.webp"
+        "scenes/mer-boreale.webp",
+        "details/mer-boreale.webp",
+        "lieux/mer-boreale.webp"
+      ],
+      "galleryCaptions": [
+        "Détail pictural de l’atlas",
+        "Détail de l’illustration",
+        "Repère géographique"
       ]
     },
     {
@@ -1449,10 +1661,14 @@
         "bois-des-voiles"
       ],
       "gallery": [
-        "ferenyl-1.webp",
-        "ferenyl-2.webp",
-        "ferenyl-3.webp",
-        "ferenyl-4.webp"
+        "scenes/baronnie-ferenyl-1.webp",
+        "scenes/baronnie-ferenyl-2.webp",
+        "scenes/baronnie-ferenyl-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1492,10 +1708,14 @@
         "sylve-noire"
       ],
       "gallery": [
-        "col-1.webp",
-        "col-2.webp",
-        "col-3.webp",
-        "col-4.webp"
+        "scenes/baronnie-col-1.webp",
+        "scenes/baronnie-col-2.webp",
+        "scenes/baronnie-col-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1516,7 +1736,11 @@
         "ile-6",
         "ile-7",
         "ile-8",
-        "ile-9"
+        "ile-9",
+        "ville-archipel-karnor",
+        "ville-archipel-vaeluna",
+        "ville-archipel-brisants",
+        "ville-archipel-aromai"
       ],
       "label": [
         155,
@@ -1534,13 +1758,21 @@
         "ile-6",
         "ile-7",
         "ile-8",
-        "ile-9"
+        "ile-9",
+        "ville-archipel-karnor",
+        "ville-archipel-vaeluna",
+        "ville-archipel-brisants",
+        "ville-archipel-aromai"
       ],
       "gallery": [
-        "azar-phu-den-1.webp",
-        "azar-phu-den-2.webp",
-        "azar-phu-den-3.webp",
-        "azar-phu-den-4.webp"
+        "scenes/baronnie-azar-phu-den-1.webp",
+        "scenes/baronnie-azar-phu-den-2.webp",
+        "scenes/baronnie-azar-phu-den-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1566,10 +1798,14 @@
         "hauteurs-de-valderive"
       ],
       "gallery": [
-        "valderive-1.webp",
-        "valderive-2.webp",
-        "valderive-3.webp",
-        "valderive-4.webp"
+        "scenes/baronnie-valderive-1.webp",
+        "scenes/baronnie-valderive-2.webp",
+        "scenes/baronnie-valderive-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1599,10 +1835,14 @@
         "collines-fauves"
       ],
       "gallery": [
-        "erden-1.webp",
-        "erden-2.webp",
-        "erden-3.webp",
-        "erden-4.webp"
+        "scenes/baronnie-erden-1.webp",
+        "scenes/baronnie-erden-2.webp",
+        "scenes/baronnie-erden-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1630,10 +1870,14 @@
         "marais-gris"
       ],
       "gallery": [
-        "boisjoli-1.webp",
-        "boisjoli-2.webp",
-        "boisjoli-3.webp",
-        "boisjoli-4.webp"
+        "scenes/baronnie-boisjoli-1.webp",
+        "scenes/baronnie-boisjoli-2.webp",
+        "scenes/baronnie-boisjoli-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
       ]
     },
     {
@@ -1675,10 +1919,174 @@
         "sanctuaire-aube"
       ],
       "gallery": [
-        "furul-1.webp",
-        "furul-2.webp",
-        "furul-3.webp",
-        "furul-4.webp"
+        "scenes/baronnie-furul-1.webp",
+        "scenes/baronnie-furul-2.webp",
+        "scenes/baronnie-furul-3.webp"
+      ],
+      "galleryCaptions": [
+        "Paysage de la baronnie",
+        "Architecture et vie locale",
+        "Autre vue d’ambiance"
+      ]
+    },
+    {
+      "id": "ville-archipel-karnor",
+      "name": "Karnor",
+      "parent": "ile-1",
+      "direction": "Île 1 — nord de l’archipel",
+      "point": [
+        120,
+        307
+      ],
+      "label": [
+        120,
+        280
+      ],
+      "description": "Cité des tournois et des compétitions d’Azar Phu Den, bâtie autour d’arènes ouvertes sur la mer.",
+      "npc": {
+        "id": "hinare",
+        "name": "Hinaré",
+        "role": "Organisatrice des jeux et championne insulaire",
+        "description": "Elle cherche des concurrents dignes de confiance pour une compétition qui menace de dégénérer en querelle entre équipages."
+      },
+      "kind": "Ville",
+      "baronnie": "baronnie-azar-phu-den",
+      "related": [
+        "archipel",
+        "baronnie-azar-phu-den"
+      ],
+      "islandCity": true,
+      "gallery": [
+        "scenes/ville-archipel-karnor.webp",
+        "details/ville-archipel-karnor.webp",
+        "lieux/ville-archipel-karnor.webp",
+        "pnj/hinare.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique",
+        "Hinaré — personnage proposé pour une campagne"
+      ]
+    },
+    {
+      "id": "ville-archipel-vaeluna",
+      "name": "Vaeluna",
+      "parent": "ile-4",
+      "direction": "Île 4 — cœur de l’archipel",
+      "point": [
+        165,
+        462
+      ],
+      "label": [
+        165,
+        441
+      ],
+      "description": "Port de lagon connu pour ses nuits de musique, ses festivités sur l’eau et ses régates.",
+      "npc": {
+        "id": "vaia",
+        "name": "Vaïa",
+        "role": "Navigatrice et organisatrice de traversées",
+        "description": "Elle connaît les chenaux du lagon et recrute une escorte pour une régate dont un équipage a modifié secrètement le parcours."
+      },
+      "kind": "Ville",
+      "baronnie": "baronnie-azar-phu-den",
+      "related": [
+        "archipel",
+        "baronnie-azar-phu-den"
+      ],
+      "islandCity": true,
+      "gallery": [
+        "scenes/ville-archipel-vaeluna.webp",
+        "details/ville-archipel-vaeluna.webp",
+        "lieux/ville-archipel-vaeluna.webp",
+        "pnj/vaia.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique",
+        "Vaïa — personnage proposé pour une campagne"
+      ]
+    },
+    {
+      "id": "ville-archipel-brisants",
+      "name": "Port-des-Brisants",
+      "parent": "ile-7",
+      "direction": "Île 7 — sud-ouest de l’archipel",
+      "point": [
+        159,
+        638
+      ],
+      "label": [
+        159,
+        610
+      ],
+      "description": "Port de criques et de hauts-fonds, fréquenté par des marins indépendants, des corsaires et des pirates.",
+      "npc": {
+        "id": "mirea",
+        "name": "Miréa",
+        "role": "Capitaine d’un équipage indépendant",
+        "description": "Elle cherche des partenaires pour récupérer une cargaison contestée, sans promettre que sa version des faits est la seule exacte."
+      },
+      "kind": "Ville",
+      "baronnie": "baronnie-azar-phu-den",
+      "related": [
+        "archipel",
+        "baronnie-azar-phu-den"
+      ],
+      "islandCity": true,
+      "gallery": [
+        "scenes/ville-archipel-brisants.webp",
+        "details/ville-archipel-brisants.webp",
+        "lieux/ville-archipel-brisants.webp",
+        "pnj/mirea.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Autre vue d’ambiance",
+        "Repère géographique",
+        "Miréa — personnage proposé pour une campagne"
+      ]
+    },
+    {
+      "id": "ville-archipel-aromai",
+      "name": "Aro’Mai",
+      "parent": "ile-9",
+      "direction": "Île 9 — extrémité méridionale de l’archipel",
+      "point": [
+        98,
+        762
+      ],
+      "label": [
+        98,
+        735
+      ],
+      "description": "Petite cité insulaire entre végétation luxuriante, cascades et criques, point de départ d’explorations dans l’intérieur de l’île.",
+      "npc": {
+        "id": "talani",
+        "name": "Talani",
+        "role": "Guide des criques et connaisseuse des traditions locales",
+        "description": "Elle propose de conduire les aventuriers jusqu'à une cascade peu fréquentée où un ancien chemin semble avoir reparu."
+      },
+      "kind": "Ville",
+      "baronnie": "baronnie-azar-phu-den",
+      "related": [
+        "archipel",
+        "baronnie-azar-phu-den"
+      ],
+      "islandCity": true,
+      "gallery": [
+        "scenes/ville-archipel-aromai.webp",
+        "details/ville-archipel-aromai.webp",
+        "lieux/ville-archipel-aromai.webp",
+        "pnj/talani.webp"
+      ],
+      "galleryCaptions": [
+        "Vue d’ambiance du lieu",
+        "Détail de l’illustration",
+        "Repère géographique",
+        "Talani — personnage proposé pour une campagne"
       ]
     }
   ],
@@ -1698,7 +2106,7 @@
       "id": "guerrier",
       "name": "Guerrier",
       "slot": 1,
-      "illustration": null,
+      "illustration": "/assets/illustrations/classes/guerrier.webp",
       "description": "Combattant de première ligne, capable de protéger ses alliés et de tenir face à plusieurs adversaires.",
       "role": "Protection, dégâts au corps à corps, endurance.",
       "caracteristiques": "FOR +3, CON +2, AGI +1, SAG +1, CHA 0, INT −1 (répartition conseillée).",
@@ -1763,7 +2171,7 @@
       "id": "mage",
       "name": "Mage",
       "slot": 2,
-      "illustration": null,
+      "illustration": "/assets/illustrations/classes/mage.webp",
       "description": "Érudit des arcanes, capable d'altérer le monde par des sorts offensifs, défensifs et utilitaires.",
       "role": "Magie, contrôle, exploration, connaissance.",
       "caracteristiques": "INT +3, AGI +2, CON +1, SAG +1, CHA 0, FOR −1 (répartition conseillée).",
@@ -1828,7 +2236,7 @@
       "id": "voleur",
       "name": "Voleur",
       "slot": 3,
-      "illustration": null,
+      "illustration": "/assets/illustrations/classes/voleur.webp",
       "description": "Spécialiste de la discrétion, de l'agilité et des attaques opportunistes. Il ne se limite pas aux activités criminelles.",
       "role": "Infiltration, exploration, pièges, précision.",
       "caracteristiques": "AGI +3, INT +2, CHA +1, CON +1, SAG 0, FOR −1 (répartition conseillée).",
@@ -1893,7 +2301,7 @@
       "id": "pretre",
       "name": "Prêtre",
       "slot": 4,
-      "illustration": null,
+      "illustration": "/assets/illustrations/classes/pretre.webp",
       "description": "Dépositaire d'une tradition spirituelle, capable de soigner, de protéger et de canaliser une puissance sacrée.",
       "role": "Soins, soutien, protection, médiation.",
       "caracteristiques": "SAG +3, CON +2, CHA +1, FOR +1, AGI 0, INT −1 (répartition conseillée).",
@@ -2041,7 +2449,8 @@
         "advancedClassIds": [
           "berserk",
           "destructeur-lumiere"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/barbare.webp"
       },
       {
         "id": "paladin",
@@ -2113,7 +2522,8 @@
         "advancedClassIds": [
           "chevalier-blanc",
           "grand-croise"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/paladin.webp"
       },
       {
         "id": "maitre-d-arme",
@@ -2182,7 +2592,8 @@
         "advancedClassIds": [
           "assassin",
           "forgerfer"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/maitre-d-arme.webp"
       },
       {
         "id": "chevalier-noir",
@@ -2254,7 +2665,8 @@
         "advancedClassIds": [
           "destructeur-ame",
           "maitre-des-morts"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/chevalier-noir.webp"
       },
       {
         "id": "mage-eau",
@@ -2324,7 +2736,8 @@
         "advancedClassIds": [
           "mage-glace",
           "invocateur-eau"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-eau.webp"
       },
       {
         "id": "mage-feu",
@@ -2394,7 +2807,8 @@
         "advancedClassIds": [
           "mage-magma",
           "invocateur-feu"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-feu.webp"
       },
       {
         "id": "mage-air",
@@ -2464,7 +2878,8 @@
         "advancedClassIds": [
           "mage-foudre",
           "invocateur-foudre"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-air.webp"
       },
       {
         "id": "necromant",
@@ -2534,7 +2949,8 @@
         "advancedClassIds": [
           "maitre-abominations",
           "grand-mage-noir"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/necromant.webp"
       },
       {
         "id": "aventurier",
@@ -2603,7 +3019,8 @@
         "advancedClassIds": [
           "grand-capitaine",
           "pisteur"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/aventurier.webp"
       },
       {
         "id": "barde",
@@ -2675,7 +3092,8 @@
         "advancedClassIds": [
           "acrobate",
           "melo-sorcier"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/barde.webp"
       },
       {
         "id": "dresseur",
@@ -2744,7 +3162,8 @@
         "advancedClassIds": [
           "maitre-des-betes",
           "maitre-nature"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/dresseur.webp"
       },
       {
         "id": "franc-tireur",
@@ -2813,7 +3232,8 @@
         "advancedClassIds": [
           "tireur-elite",
           "tireur-blinde"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/franc-tireur.webp"
       },
       {
         "id": "combattant-lumiere",
@@ -2883,7 +3303,8 @@
         "advancedClassIds": [
           "invocateur-divinites",
           "grand-juge"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/combattant-lumiere.webp"
       },
       {
         "id": "soigneur",
@@ -2953,7 +3374,8 @@
         "advancedClassIds": [
           "medical-warrior",
           "ange"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/soigneur.webp"
       },
       {
         "id": "grand-pretre",
@@ -3023,7 +3445,8 @@
         "advancedClassIds": [
           "guerrier-soigneur",
           "moine-elite"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/grand-pretre.webp"
       },
       {
         "id": "druide",
@@ -3093,7 +3516,8 @@
         "advancedClassIds": [
           "shaman",
           "vodoo"
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/druide.webp"
       }
     ],
     "complementaryStartLevel": 6,
@@ -3197,7 +3621,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/berserk.webp"
       },
       {
         "id": "destructeur-lumiere",
@@ -3240,7 +3665,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/destructeur-lumiere.webp"
       },
       {
         "id": "chevalier-blanc",
@@ -3286,7 +3712,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/chevalier-blanc.webp"
       },
       {
         "id": "grand-croise",
@@ -3332,7 +3759,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/grand-croise.webp"
       },
       {
         "id": "assassin",
@@ -3375,7 +3803,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/assassin.webp"
       },
       {
         "id": "forgerfer",
@@ -3418,7 +3847,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/forgerfer.webp"
       },
       {
         "id": "destructeur-ame",
@@ -3464,7 +3894,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/destructeur-ame.webp"
       },
       {
         "id": "maitre-des-morts",
@@ -3510,7 +3941,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/maitre-des-morts.webp"
       },
       {
         "id": "mage-glace",
@@ -3554,7 +3986,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-glace.webp"
       },
       {
         "id": "invocateur-eau",
@@ -3598,7 +4031,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/invocateur-eau.webp"
       },
       {
         "id": "mage-magma",
@@ -3642,7 +4076,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-magma.webp"
       },
       {
         "id": "invocateur-feu",
@@ -3686,7 +4121,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/invocateur-feu.webp"
       },
       {
         "id": "mage-foudre",
@@ -3730,7 +4166,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/mage-foudre.webp"
       },
       {
         "id": "invocateur-foudre",
@@ -3774,7 +4211,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/invocateur-foudre.webp"
       },
       {
         "id": "maitre-abominations",
@@ -3818,7 +4256,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/maitre-abominations.webp"
       },
       {
         "id": "grand-mage-noir",
@@ -3862,7 +4301,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/grand-mage-noir.webp"
       },
       {
         "id": "grand-capitaine",
@@ -3905,7 +4345,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/grand-capitaine.webp"
       },
       {
         "id": "pisteur",
@@ -3948,7 +4389,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/pisteur.webp"
       },
       {
         "id": "acrobate",
@@ -3994,7 +4436,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/acrobate.webp"
       },
       {
         "id": "melo-sorcier",
@@ -4040,7 +4483,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/melo-sorcier.webp"
       },
       {
         "id": "maitre-des-betes",
@@ -4083,7 +4527,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/maitre-des-betes.webp"
       },
       {
         "id": "maitre-nature",
@@ -4126,7 +4571,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/maitre-nature.webp"
       },
       {
         "id": "tireur-elite",
@@ -4169,7 +4615,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/tireur-elite.webp"
       },
       {
         "id": "tireur-blinde",
@@ -4212,7 +4659,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/tireur-blinde.webp"
       },
       {
         "id": "invocateur-divinites",
@@ -4256,7 +4704,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/invocateur-divinites.webp"
       },
       {
         "id": "grand-juge",
@@ -4300,7 +4749,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/grand-juge.webp"
       },
       {
         "id": "medical-warrior",
@@ -4344,7 +4794,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/medical-warrior.webp"
       },
       {
         "id": "ange",
@@ -4388,7 +4839,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/ange.webp"
       },
       {
         "id": "guerrier-soigneur",
@@ -4432,7 +4884,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/guerrier-soigneur.webp"
       },
       {
         "id": "moine-elite",
@@ -4476,7 +4929,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/moine-elite.webp"
       },
       {
         "id": "shaman",
@@ -4520,7 +4974,8 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/shaman.webp"
       },
       {
         "id": "vodoo",
@@ -4564,14 +5019,15 @@
             "level": 15,
             "competences": "+2 points de compétence ; rang maximal 7 ; maîtrise +7."
           }
-        ]
+        ],
+        "illustration": "/assets/illustrations/classes/vodoo.webp"
       }
     ]
   },
   "atlas": {
     "width": 1600,
     "height": 1000,
-    "edition": 4,
+    "edition": 5,
     "tributaries": [
       "M580 380 C588 404 560 429 568 461",
       "M684 484 C680 519 650 531 679 562",
@@ -5123,6 +5579,60 @@
           288,
           66
         ]
+      },
+      "islandCityMarkers": {
+        "physical": {
+          "ville-archipel-karnor": [
+            83,
+            327,
+            117,
+            308
+          ],
+          "ville-archipel-vaeluna": [
+            47,
+            375,
+            93,
+            364
+          ],
+          "ville-archipel-brisants": [
+            159,
+            486,
+            184,
+            505
+          ],
+          "ville-archipel-aromai": [
+            89,
+            524,
+            105,
+            545
+          ]
+        },
+        "political": {
+          "ville-archipel-karnor": [
+            48,
+            292,
+            61,
+            274
+          ],
+          "ville-archipel-vaeluna": [
+            210,
+            302,
+            212,
+            280
+          ],
+          "ville-archipel-brisants": [
+            209,
+            460,
+            213,
+            481
+          ],
+          "ville-archipel-aromai": [
+            88,
+            502,
+            105,
+            522
+          ]
+        }
       }
     }
   },
@@ -5189,7 +5699,11 @@
         "ile-6",
         "ile-7",
         "ile-8",
-        "ile-9"
+        "ile-9",
+        "ville-archipel-karnor",
+        "ville-archipel-vaeluna",
+        "ville-archipel-brisants",
+        "ville-archipel-aromai"
       ],
       "label": [
         155,

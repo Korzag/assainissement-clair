@@ -38,3 +38,7 @@ Les quatre classes principales conservent les niveaux 1 à 5. Seize spécialisat
 ## Spécialisations supérieures — version 0.3
 
 Le personnage choisit sa classe principale aux niveaux 1 à 5, une des quatre spécialisations complémentaires aux niveaux 6 à 12 et une des deux spécialisations supérieures aux niveaux 13 à 15. Les 32 voies finales et leurs 96 capacités figurent dans `classSystem.advancedClasses` ; le rattachement est `parentClassId`. Le générateur produit les 52 fiches et l'arborescence interactive. Le manuel et la fiche imprimable couvrent les 15 niveaux. Les chiffres restent à éprouver en campagne.
+
+## Édition V5 — illustrations et archipel
+
+Les 52 classes disposent de portraits individuels, issus de planches recadrées. Les 61 fiches géographiques utilisent des galeries sans fichier partagé entre lieux, mêlant vues d’ambiance, détails et repères géographiques. Quatre villes et quatre personnages proposés sont ajoutés à Azar Phu Den, avec marqueurs superposés aux deux cartes illustrées. Les nouveaux fichiers sont conservés dans les douze archives `public/assets/illustrations-v5/`. `python3 importer-illustrations.py` vérifie puis installe les images attendues ; le navigateur peut lire directement les archives de secours.
