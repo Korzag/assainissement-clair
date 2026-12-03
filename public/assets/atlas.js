@@ -19,7 +19,15 @@
  viewport.addEventListener("keydown",ev=>{if(ev.target!==viewport)return;const d=70/scale;const keys={ArrowLeft:[-d,0],ArrowRight:[d,0],ArrowUp:[0,-d],ArrowDown:[0,d]};if(keys[ev.key]){ev.preventDefault();x+=keys[ev.key][0];y+=keys[ev.key][1];render();}else if(ev.key==="+"||ev.key==="="){ev.preventDefault();zoom(1.45);}else if(ev.key==="-"){ev.preventDefault();zoom(1/1.45);}});
  const name=document.getElementById("place-name"),description=document.getElementById("place-description"),link=document.getElementById("place-link");
  for(const a of svg.querySelectorAll(".map-link")){const show=()=>{name.textContent=a.dataset.name;description.textContent=a.dataset.description;link.href=a.getAttribute("href");link.textContent="Ouvrir la fiche →";};a.addEventListener("pointerenter",show);a.addEventListener("focus",show);a.addEventListener("pointerdown",show);}
- const toggle=document.getElementById("toggle-baronnies");if(toggle)toggle.addEventListener("click",()=>{const active=svg.classList.toggle("show-baronnies");toggle.setAttribute("aria-pressed",String(active));});
+ const status=document.getElementById("atlas-status");
+ const ready=new Set();
+ function updateStatus(){if(!status)return;const mode=svg.classList.contains("show-baronnies")?"political":"physical";status.textContent=ready.has(mode)?(mode==="political"?"Carte illustrée des baronnies":"Carte illustrée du monde"):"Atlas vectoriel de référence";}
+ const toggle=document.getElementById("toggle-baronnies");
+ if(toggle)toggle.addEventListener("click",()=>{const active=svg.classList.toggle("show-baronnies");toggle.setAttribute("aria-pressed",String(active));updateStatus();});
+ for(const mode of ["physical","political"]){
+  const pic=document.getElementById("image-"+mode);
+  if(pic&&window.ArthesyaImages)window.ArthesyaImages.load(pic.dataset.original).then(src=>{pic.setAttribute("href",src);ready.add(mode);svg.classList.add("ready-"+mode);updateStatus();}).catch(updateStatus);
+ }
  const full=document.getElementById("atlas-fullscreen");if(full)full.addEventListener("click",async()=>{const atlas=viewport.closest(".atlas");if(document.fullscreenElement){await document.exitFullscreen?.();return;}if(atlas.requestFullscreen){try{await atlas.requestFullscreen();return;}catch{}}atlas.classList.toggle("atlas-expanded");});
  render();
 })();
