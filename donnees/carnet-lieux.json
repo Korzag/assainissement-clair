@@ -1685,5 +1685,121 @@
       "Un indice découvert sur place renvoie vers un autre lieu du royaume."
     ],
     "template": true
+  },
+  "ville-archipel-karnor": {
+    "lines": [
+      "Les toits de Karnor apparaissent autour d'une baie dont les gradins naturels invitent au rassemblement.",
+      "Les pierres chaudes des places et les voiles colorées des embarcations donnent à la cité un aspect festif.",
+      "Une grande arène ouverte sert aux défis d'adresse, aux luttes et aux épreuves collectives.",
+      "Les compétitions attirent des équipages venus de plusieurs îles et parfois du continent.",
+      "Les concurrents ne se mesurent pas uniquement par la force : l'équilibre, la stratégie et l'endurance comptent aussi.",
+      "Les ateliers fabriquent des trophées, des protections de cuir et des objets destinés aux jeux.",
+      "Les auberges louent leurs cours aux équipes qui souhaitent s'entraîner ensemble.",
+      "Les pêcheurs continuent leurs activités à l'écart de la foule, même les jours de grandes fêtes.",
+      "Le prestige d'une victoire peut être converti en invitation, recommandation ou engagement de travail.",
+      "Les paris et les contestations de résultats alimentent les intrigues de la cité.",
+      "L'honneur des participants est souvent plus important que la valeur d'un prix matériel.",
+      "Les habitants respectent ceux qui savent reconnaître une défaite sans renoncer à leur dignité.",
+      "Les petits marchés offrent des fruits, des épices, des textiles et des provisions pour les navires.",
+      "Les musiciens accompagnent les rassemblements mais les règles des compétitions restent prises au sérieux.",
+      "La nuit, les lanternes éclairent les discussions entre concurrents et organisateurs.",
+      "Une rumeur de tricherie peut opposer deux équipages qui commercent pourtant ensemble.",
+      "Les aventuriers peuvent y rencontrer un commanditaire ou gagner une réputation sans livrer bataille.",
+      "La cité offre un cadre naturel pour des épreuves de groupe, des rivalités et des enquêtes.",
+      "Le maître du jeu peut préparer une compétition dont l'objectif caché dépasse le classement.",
+      "Karnor constitue une première étape vivante pour découvrir les coutumes d'Azar Phu Den."
+    ],
+    "hooks": [
+      "Un trophée disparaît avant la finale et deux équipes s'accusent.",
+      "Un arbitre demande aux héros de vérifier une épreuve qui semble truquée.",
+      "Hinaré cherche une équipe capable de relever un défi inhabituel sans mettre les concurrents en danger."
+    ]
+  },
+  "ville-archipel-vaeluna": {
+    "lines": [
+      "Vaeluna s'étend sur les rives d'un lagon que les embarcations traversent entre des pontons de bois.",
+      "Les maisons s'ouvrent sur l'eau et les places ombragées accueillent les marchés dès le matin.",
+      "Les lagons peu profonds imposent aux visiteurs de faire confiance aux pilotes locaux.",
+      "Les couleurs des tissus, des fleurs et des voiles contrastent avec la lumière turquoise.",
+      "Les musiciens et danseurs préparent des spectacles qui peuvent réunir plusieurs communautés insulaires.",
+      "Les fêtes nocturnes se prolongent sur les quais lorsque les lanternes se reflètent dans l'eau.",
+      "Les compétitions de navigation demandent autant de coordination que de connaissance des courants.",
+      "Les ateliers fabriquent des instruments de musique et des équipements de navigation légère.",
+      "Les pêcheurs et cultivateurs échangent leurs produits à l'écart des grandes manifestations.",
+      "Les visiteurs peuvent trouver un hébergement auprès des familles ou dans les petites auberges.",
+      "Les récits chantés transmettent des souvenirs sans constituer toujours des témoignages fiables.",
+      "Les relations entre équipages se nouent autour des départs, retours et célébrations.",
+      "Les alliances commerciales restent fragiles lorsque le prestige des familles entre en jeu.",
+      "Les habitants prennent au sérieux les promesses faites au moment d'une fête publique.",
+      "Les pilotes guident les étrangers entre les récifs et les passages dangereux.",
+      "Les fêtes attirent aussi les pickpockets, les négociateurs et les amateurs de défis.",
+      "Un groupe peut débarquer pour une régate et être engagé dans une intrigue inattendue.",
+      "Les enquêtes gagnent à confronter la mémoire des témoins à leurs intérêts personnels.",
+      "Le maître du jeu peut faire de la musique et des marées des éléments essentiels de l'ambiance.",
+      "Vaeluna est un lieu de campagne lumineux où la joie et la tension peuvent coexister."
+    ],
+    "hooks": [
+      "Une chanson traditionnelle contient soudain un couplet que personne ne reconnaît.",
+      "Une régate doit partir malgré la disparition d'une balise du lagon.",
+      "Vaïa demande au groupe de retrouver un carnet de navigation avant la prochaine fête."
+    ]
+  },
+  "ville-archipel-brisants": {
+    "lines": [
+      "Port-des-Brisants se serre contre une crique dont les falaises dissimulent les approches.",
+      "La mer frappe les rochers au large tandis que des embarcations légères gagnent les quais abrités.",
+      "Les maisons de bois et de pierre dominent des passerelles, des ateliers et des dépôts.",
+      "Les habitants connaissent les hauts-fonds et savent où attendre une marée favorable.",
+      "Les capitaines viennent pour réparer leur matériel et échanger des renseignements sur les routes maritimes.",
+      "Les tavernes accueillent des négociants honnêtes autant que des équipages dont les activités sont contestées.",
+      "Les droits de passage, les prises en mer et la propriété d'une cargaison font l'objet de disputes régulières.",
+      "Les pilotes locaux exigent une rémunération pour guider les navires dans les passes étroites.",
+      "Les marins respectent les compagnons qui tiennent leurs engagements en mer.",
+      "Les ateliers travaillent le bois, les cordages, les voiles et les ferrures.",
+      "Les marchés offrent aussi des biens apportés par des navires qui ne publient pas toujours leur itinéraire.",
+      "Les aventures de mer se racontent volontiers au comptoir, parfois avec des détails exagérés.",
+      "Le port est traversé par les intérêts contradictoires des équipages, des marchands et de la couronne.",
+      "Un visiteur peut être accueilli chaleureusement sans savoir quel accord tacite il vient de conclure.",
+      "Les criques voisines offrent des points de rendez-vous que les cartes ordinaires ne détaillent pas.",
+      "Les intempéries et les mauvaises décisions d'un capitaine peuvent isoler la cité.",
+      "Les personnages peuvent servir d'escorte, d'enquêteurs, de négociateurs ou de sauveteurs.",
+      "Une mission maritime doit prévoir plusieurs solutions, pas uniquement un abordage.",
+      "Le maître du jeu peut construire des dilemmes autour d'une dette, d'un contrat ou de la liberté d'un équipage.",
+      "Port-des-Brisants mêle l'enthousiasme des départs à l'incertitude d'un monde de marins libres."
+    ],
+    "hooks": [
+      "Deux capitaines possèdent des titres de propriété sur la même cargaison.",
+      "Un navire revient avec des voiles déchirées et un message caché.",
+      "Miréa demande une médiation discrète avant qu'une dette ne divise son équipage."
+    ]
+  },
+  "ville-archipel-aromai": {
+    "lines": [
+      "Aro’Mai se développe entre un rivage abrité et les pentes couvertes de végétation de son île.",
+      "Les cascades et les ruisseaux donnent aux chemins une fraîcheur bienvenue.",
+      "Les maisons sont dispersées autour des jardins, des petits embarcadères et des chemins ombragés.",
+      "La ville est moins fréquentée par les grands équipages que les ports de tournois et de négoce.",
+      "Les habitants savent exploiter les fruits, les fibres végétales et les ressources du rivage.",
+      "Les artisans transmettent des techniques de fabrication adaptées à la vie insulaire.",
+      "Les guides accompagnent ceux qui souhaitent quitter les sentiers familiers.",
+      "La luxuriance du paysage peut rendre les distances trompeuses pour les voyageurs du continent.",
+      "Les petites fêtes rassemblent les communautés sans l'agitation constante des grandes cités.",
+      "Les pêcheurs connaissent des passages que les cartes marines ne signalent pas.",
+      "Les habitants prennent soin des sources d'eau douce et évitent de les gaspiller.",
+      "Les étrangers sont invités à respecter les usages de chaque lieu avant d'en explorer les alentours.",
+      "Les histoires des anciens évoquent des chemins perdus, des rencontres et des objets oubliés.",
+      "Le maître du jeu reste libre de décider quelles histoires reflètent un événement réel.",
+      "La pluie transforme certains sentiers en ruisseaux et peut retarder une expédition.",
+      "Les grottes, falaises et clairières donnent à l'île un fort potentiel d'exploration.",
+      "Les aventuriers peuvent être recrutés pour retrouver un guide, une embarcation ou un objet égaré.",
+      "Les énigmes s'appuient naturellement sur des repères topographiques et des témoignages locaux.",
+      "La cité est un bon refuge pour reprendre des forces entre deux traversées difficiles.",
+      "Aro’Mai offre une campagne plus contemplative où chaque découverte peut ouvrir un nouveau chemin."
+    ],
+    "hooks": [
+      "Une cascade révèle l'entrée d'un ancien passage après une pluie inhabituelle.",
+      "Un guide disparaît alors que son embarcation est restée amarrée.",
+      "Talani veut comparer deux récits portant sur un même sentier oublié."
+    ]
   }
 }
