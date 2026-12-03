@@ -1071,180 +1071,240 @@
       "name": "Guerrier",
       "slot": 1,
       "illustration": null,
-      "description": null,
-      "role": null,
-      "caracteristiques": null,
-      "competences": null,
-      "equipement": null,
-      "capacites": null,
+      "description": "Combattant de première ligne, capable de protéger ses alliés et de tenir face à plusieurs adversaires.",
+      "role": "Protection, dégâts au corps à corps, endurance.",
+      "caracteristiques": "FOR +3, CON +2, AGI +1, SAG +1, CHA 0, INT −1 (répartition conseillée).",
+      "competences": "Athlétisme, Intimidation et Perception : 1 point obligatoire dans chacune, puis 3 points libres.",
+      "equipement": "Épée longue, bouclier, cotte de mailles légère (armure intermédiaire), paquetage et 10 couronnes.",
+      "capacites": "Second souffle, Protection, Style de combat, Ténacité, Attaque supplémentaire.",
       "progression": "Du niveau 1 au niveau 5. À partir du niveau 5 atteint, accès possible aux classes complémentaires associées.",
-      "forces": null,
-      "faiblesses": null,
-      "place": null,
+      "forces": "PV élevés, toutes les armes et armures, protection du groupe.",
+      "faiblesses": "Pas de mana ni de sorts de base ; dépend de son équipement.",
+      "place": "Gardes, mercenaires, aventuriers, défenseurs des routes et des baronnies.",
       "emblem": "sword",
       "levels": [
         {
           "level": 1,
-          "capacites": null,
-          "competences": null
+          "capacites": "Second souffle : par une action, récupérez 1d6 + votre niveau PV, une fois entre deux repos courts ou longs.",
+          "competences": "6 points (3 imposés + 3 libres), rang maximal 2, maîtrise +2."
         },
         {
           "level": 2,
-          "capacites": null,
-          "competences": null
+          "capacites": "Protection : par une réaction, lorsque vous voyez un allié situé à 1,5 m de vous subir des dégâts d'une attaque, réduisez ces dégâts de 1d6 (minimum 0).",
+          "competences": "+2 points de compétence ; rang maximal 2 ; maîtrise +2."
         },
         {
           "level": 3,
-          "capacites": null,
-          "competences": null
+          "capacites": "Style de combat : choisissez définitivement Duel (+1 aux dégâts des attaques de mêlée avec une seule arme à une main, bouclier autorisé), Arme lourde (+1 aux dégâts avec une arme de mêlée à deux mains) ou Défense (+1 DEF quand vous portez une armure maîtrisée).",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3."
         },
         {
           "level": 4,
-          "capacites": null,
-          "competences": null
+          "capacites": "Ténacité : une fois par repos long, relancez un jet de sauvegarde raté ; conservez le nouveau résultat.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. +1 à une caractéristique (max. +4)."
         },
         {
           "level": 5,
-          "capacites": null,
-          "competences": null
+          "capacites": "Attaque supplémentaire : lorsque vous choisissez l'action Attaquer, effectuez deux attaques d'arme au lieu d'une. Vous pouvez choisir deux cibles ; l'arbalète reste limitée à un tir par action.",
+          "competences": "+2 points de compétence ; rang maximal 4 ; maîtrise +4."
         }
       ],
-      "complementaryClassIds": []
+      "complementaryClassIds": [],
+      "stats": {
+        "hp": 12,
+        "growth": 4,
+        "mana": 0,
+        "manaAttr": null,
+        "save": "FOR, CON",
+        "weapons": "Toutes",
+        "armor": "Toutes, bouclier",
+        "mandatory": [
+          "Athlétisme",
+          "Intimidation",
+          "Perception"
+        ],
+        "suggested": "+3 FOR, +2 CON, +1 AGI, +1 SAG, 0 CHA, −1 INT"
+      }
     },
     {
       "id": "mage",
       "name": "Mage",
       "slot": 2,
       "illustration": null,
-      "description": null,
-      "role": null,
-      "caracteristiques": null,
-      "competences": null,
-      "equipement": null,
-      "capacites": null,
+      "description": "Érudit des arcanes, capable d'altérer le monde par des sorts offensifs, défensifs et utilitaires.",
+      "role": "Magie, contrôle, exploration, connaissance.",
+      "caracteristiques": "INT +3, AGI +2, CON +1, SAG +1, CHA 0, FOR −1 (répartition conseillée).",
+      "competences": "Arcanes, Érudition et Investigation : 1 point obligatoire dans chacune, puis 3 points libres.",
+      "equipement": "Bâton, dague, grimoire et focalisateur, vêtements ordinaires, paquetage et 10 couronnes.",
+      "capacites": "Magie profane, Réserve arcanique, Sorts de rang II, Rituel d'étude, Sorts de rang III.",
       "progression": "Du niveau 1 au niveau 5. À partir du niveau 5 atteint, accès possible aux classes complémentaires associées.",
-      "forces": null,
-      "faiblesses": null,
-      "place": null,
+      "forces": "Sorts variés, actions à distance, solutions créatives.",
+      "faiblesses": "Faibles PV, aucune armure maîtrisée, mana limité.",
+      "place": "Chercheurs, étudiants de Ferenyl, mages itinérants ou praticiens indépendants.",
       "emblem": "wand",
       "levels": [
         {
           "level": 1,
-          "capacites": null,
-          "competences": null
+          "capacites": "Magie profane : connaissez 2 tours de magie et 3 sorts de rang I de la liste du mage. Utilisez INT pour les sorts.",
+          "competences": "6 points (3 imposés + 3 libres), rang maximal 2, maîtrise +2."
         },
         {
           "level": 2,
-          "capacites": null,
-          "competences": null
+          "capacites": "Réserve arcanique : par une action, récupérez 2 PM sans dépasser votre maximum, une fois par repos long.",
+          "competences": "+2 points de compétence ; rang maximal 2 ; maîtrise +2. Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 3,
-          "capacites": null,
-          "competences": null
+          "capacites": "Accès aux sorts de rang II : le nouveau sort appris peut être de rang I ou II.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 4,
-          "capacites": null,
-          "competences": null
+          "capacites": "Rituel d'étude : après 10 minutes d'examen sans interruption d'un objet ou phénomène magique, vous obtenez +2 au prochain jet d'Arcanes qui le concerne. Ce bonus ne se cumule pas avec lui-même.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. +1 à une caractéristique (max. +4). Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 5,
-          "capacites": null,
-          "competences": null
+          "capacites": "Accès aux sorts de rang III ; Trait d'étincelles inflige désormais 2d6 au lieu de 1d6 si vous connaissez ce tour.",
+          "competences": "+2 points de compétence ; rang maximal 4 ; maîtrise +4. Apprenez un nouveau sort de rang accessible."
         }
       ],
-      "complementaryClassIds": []
+      "complementaryClassIds": [],
+      "stats": {
+        "hp": 7,
+        "growth": 3,
+        "mana": 6,
+        "manaAttr": "INT",
+        "save": "INT, SAG",
+        "weapons": "Bâton, dague, fronde",
+        "armor": "Aucune",
+        "mandatory": [
+          "Arcanes",
+          "Érudition",
+          "Investigation"
+        ],
+        "suggested": "+3 INT, +2 AGI, +1 CON, +1 SAG, 0 CHA, −1 FOR"
+      }
     },
     {
       "id": "voleur",
       "name": "Voleur",
       "slot": 3,
       "illustration": null,
-      "description": null,
-      "role": null,
-      "caracteristiques": null,
-      "competences": null,
-      "equipement": null,
-      "capacites": null,
+      "description": "Spécialiste de la discrétion, de l'agilité et des attaques opportunistes. Il ne se limite pas aux activités criminelles.",
+      "role": "Infiltration, exploration, pièges, précision.",
+      "caracteristiques": "AGI +3, INT +2, CHA +1, CON +1, SAG 0, FOR −1 (répartition conseillée).",
+      "competences": "Discrétion, Crochetage et Escamotage : 1 point obligatoire dans chacune, puis 3 points libres.",
+      "equipement": "Épée courte, dague, arc court et 20 flèches, armure de cuir, outils de crochetage, paquetage et 10 couronnes.",
+      "capacites": "Frappe précise, Mobilité, Expertise, Esquive, Frappe précise améliorée.",
       "progression": "Du niveau 1 au niveau 5. À partir du niveau 5 atteint, accès possible aux classes complémentaires associées.",
-      "forces": null,
-      "faiblesses": null,
-      "place": null,
+      "forces": "Polyvalence, mobilité, forts dégâts lorsque les circonstances sont favorables.",
+      "faiblesses": "Moins résistant qu'un guerrier, dépend des opportunités ; pas de mana ni de sorts de base.",
+      "place": "Éclaireurs, enquêteurs, explorateurs, espions, contrebandiers ou artisans spécialisés.",
       "emblem": "dagger",
       "levels": [
         {
           "level": 1,
-          "capacites": null,
-          "competences": null
+          "capacites": "Frappe précise : une fois pendant votre tour, ajoutez 1d6 aux dégâts d'une attaque réussie avec une arme de finesse ou à distance si vous avez l'avantage, ou si un allié conscient est à 1,5 m de la cible. Aucun bonus si vous attaquez avec désavantage.",
+          "competences": "6 points (3 imposés + 3 libres), rang maximal 2, maîtrise +2."
         },
         {
           "level": 2,
-          "capacites": null,
-          "competences": null
+          "capacites": "Mobilité : une fois pendant votre tour, sans dépenser votre action, choisissez soit de gagner 3 m de déplacement, soit de vous désengager jusqu'à la fin du tour.",
+          "competences": "+2 points de compétence ; rang maximal 2 ; maîtrise +2."
         },
         {
           "level": 3,
-          "capacites": null,
-          "competences": null
+          "capacites": "Expertise : choisissez deux compétences où vous avez déjà au moins 1 rang. Ajoutez +1 à leurs jets, en plus de leur rang, sans dépenser de point supplémentaire.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3."
         },
         {
           "level": 4,
-          "capacites": null,
-          "competences": null
+          "capacites": "Esquive : par une réaction, divisez par deux les dégâts d'une attaque réussie que vous voyez vous atteindre (arrondis à l'inférieur).",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. +1 à une caractéristique (max. +4)."
         },
         {
           "level": 5,
-          "capacites": null,
-          "competences": null
+          "capacites": "Frappe précise améliorée : votre bonus de Frappe précise passe de 1d6 à 2d6.",
+          "competences": "+2 points de compétence ; rang maximal 4 ; maîtrise +4."
         }
       ],
-      "complementaryClassIds": []
+      "complementaryClassIds": [],
+      "stats": {
+        "hp": 9,
+        "growth": 3,
+        "mana": 0,
+        "manaAttr": null,
+        "save": "AGI, INT",
+        "weapons": "Dague, épée courte, rapière, arc court, arbalète légère, fronde",
+        "armor": "Légère",
+        "mandatory": [
+          "Discrétion",
+          "Crochetage",
+          "Escamotage"
+        ],
+        "suggested": "+3 AGI, +2 INT, +1 CHA, +1 CON, 0 SAG, −1 FOR"
+      }
     },
     {
       "id": "pretre",
       "name": "Prêtre",
       "slot": 4,
       "illustration": null,
-      "description": null,
-      "role": null,
-      "caracteristiques": null,
-      "competences": null,
-      "equipement": null,
-      "capacites": null,
+      "description": "Dépositaire d'une tradition spirituelle, capable de soigner, de protéger et de canaliser une puissance sacrée.",
+      "role": "Soins, soutien, protection, médiation.",
+      "caracteristiques": "SAG +3, CON +2, CHA +1, FOR +1, AGI 0, INT −1 (répartition conseillée).",
+      "competences": "Religion, Médecine et Intuition : 1 point obligatoire dans chacune, puis 3 points libres.",
+      "equipement": "Masse, bouclier, cotte de mailles légère (armure intermédiaire), symbole sacré, paquetage et 10 couronnes.",
+      "capacites": "Magie sacrée, Veille protectrice, Sorts de rang II, Ferveur, Sorts de rang III.",
       "progression": "Du niveau 1 au niveau 5. À partir du niveau 5 atteint, accès possible aux classes complémentaires associées.",
-      "forces": null,
-      "faiblesses": null,
-      "place": null,
+      "forces": "Soins, protection, sauvegardes spirituelles, résistance correcte.",
+      "faiblesses": "Réserves de mana limitées, dégâts physiques modérés.",
+      "place": "Officiants, guérisseurs itinérants et gardiens de traditions ; les cultes d'Arthesya restent à définir.",
       "emblem": "priest",
       "levels": [
         {
           "level": 1,
-          "capacites": null,
-          "competences": null
+          "capacites": "Magie sacrée : connaissez 2 tours de magie et 3 sorts de rang I de la liste du prêtre. Utilisez SAG. Une fois par lancement d'un sort de soins, ajoutez 1 PV aux soins reçus par une de ses cibles.",
+          "competences": "6 points (3 imposés + 3 libres), rang maximal 2, maîtrise +2."
         },
         {
           "level": 2,
-          "capacites": null,
-          "competences": null
+          "capacites": "Veille protectrice : par une réaction, réduisez de 1d6 les dégâts d'une attaque subie par un allié visible à 6 m, une fois entre deux repos courts ou longs.",
+          "competences": "+2 points de compétence ; rang maximal 2 ; maîtrise +2. Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 3,
-          "capacites": null,
-          "competences": null
+          "capacites": "Accès aux sorts de rang II : le nouveau sort appris peut être de rang I ou II.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 4,
-          "capacites": null,
-          "competences": null
+          "capacites": "Ferveur : une fois par repos long, relancez un jet de sauvegarde contre la peur ou le charme, même si vous venez de le rater ; conservez le nouveau résultat.",
+          "competences": "+2 points de compétence ; rang maximal 3 ; maîtrise +3. +1 à une caractéristique (max. +4). Apprenez un nouveau sort de rang accessible."
         },
         {
           "level": 5,
-          "capacites": null,
-          "competences": null
+          "capacites": "Accès aux sorts de rang III ; Rayon sacré inflige désormais 2d6 au lieu de 1d6 si vous connaissez ce tour.",
+          "competences": "+2 points de compétence ; rang maximal 4 ; maîtrise +4. Apprenez un nouveau sort de rang accessible."
         }
       ],
-      "complementaryClassIds": []
+      "complementaryClassIds": [],
+      "stats": {
+        "hp": 10,
+        "growth": 4,
+        "mana": 5,
+        "manaAttr": "SAG",
+        "save": "SAG, CHA",
+        "weapons": "Masse, marteau, bâton, dague, fronde, arbalète légère",
+        "armor": "Légère, intermédiaire, bouclier",
+        "mandatory": [
+          "Religion",
+          "Médecine",
+          "Intuition"
+        ],
+        "suggested": "+3 SAG, +2 CON, +1 CHA, +1 FOR, 0 AGI, −1 INT"
+      }
     }
   ],
   "collections": {

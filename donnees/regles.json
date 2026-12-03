@@ -1,0 +1,1297 @@
+{
+  "version": "0.1",
+  "skills": [
+    [
+      "Athlétisme",
+      "FOR",
+      "Escalader, nager, soulever, lutter."
+    ],
+    [
+      "Acrobaties",
+      "AGI",
+      "Garder l'équilibre, atterrir, se faufiler."
+    ],
+    [
+      "Discrétion",
+      "AGI",
+      "Se cacher et se déplacer sans être remarqué."
+    ],
+    [
+      "Crochetage",
+      "AGI",
+      "Ouvrir des serrures ou désamorcer un mécanisme avec les outils adaptés."
+    ],
+    [
+      "Escamotage",
+      "AGI",
+      "Manipuler discrètement un objet, subtiliser."
+    ],
+    [
+      "Endurance",
+      "CON",
+      "Supporter un effort prolongé, le froid ou la privation."
+    ],
+    [
+      "Arcanes",
+      "INT",
+      "Comprendre les sorts, les phénomènes et objets magiques."
+    ],
+    [
+      "Érudition",
+      "INT",
+      "Histoire, langues, institutions, savoirs théoriques."
+    ],
+    [
+      "Investigation",
+      "INT",
+      "Recouper des indices, rechercher méthodiquement."
+    ],
+    [
+      "Nature",
+      "INT",
+      "Identifier plantes, animaux, minéraux et phénomènes naturels."
+    ],
+    [
+      "Artisanat",
+      "INT",
+      "Fabriquer, réparer ou expertiser un objet dans un métier choisi."
+    ],
+    [
+      "Perception",
+      "SAG",
+      "Repérer un bruit, une présence ou un détail caché."
+    ],
+    [
+      "Survie",
+      "SAG",
+      "Suivre des traces, s'orienter, trouver un abri."
+    ],
+    [
+      "Médecine",
+      "SAG",
+      "Diagnostiquer, soigner, stabiliser."
+    ],
+    [
+      "Intuition",
+      "SAG",
+      "Lire les intentions, déceler une incohérence."
+    ],
+    [
+      "Religion",
+      "SAG",
+      "Comprendre les rites, les symboles et traditions spirituelles."
+    ],
+    [
+      "Persuasion",
+      "CHA",
+      "Convaincre, négocier, apaiser."
+    ],
+    [
+      "Tromperie",
+      "CHA",
+      "Mentir, se déguiser ou détourner l'attention."
+    ],
+    [
+      "Intimidation",
+      "CHA",
+      "Imposer le respect, menacer ou impressionner."
+    ],
+    [
+      "Représentation",
+      "CHA",
+      "Jouer, chanter, captiver une assemblée."
+    ]
+  ],
+  "spells": {
+    "mage": [
+      [
+        0,
+        "Trait d'étincelles",
+        "18 m",
+        "Instantané",
+        "Attaque magique : 1d6 dégâts de feu (2d6 au niveau 5)."
+      ],
+      [
+        0,
+        "Main légère",
+        "9 m",
+        "1 minute, concentration",
+        "Déplace un objet non tenu de 2 kg maximum, sans attaque ni activation d'un mécanisme complexe."
+      ],
+      [
+        0,
+        "Lueur",
+        "Contact",
+        "1 heure",
+        "Illumine un objet : lumière vive à 6 m, faible jusqu'à 12 m. Une seule Lueur active par lanceur."
+      ],
+      [
+        0,
+        "Mirage sonore",
+        "12 m",
+        "1 round",
+        "Produit un bruit bref à un endroit visible. Ne cause aucun dégât ; Investigation contre le DD du sort pour reconnaître le leurre."
+      ],
+      [
+        1,
+        "Flèche de givre",
+        "18 m",
+        "Instantané",
+        "Attaque magique : 2d6 dégâts de froid ; déplacement de la cible réduit de 3 m jusqu'à la fin de son prochain tour (minimum 0)."
+      ],
+      [
+        1,
+        "Voile protecteur",
+        "Soi",
+        "1 round",
+        "Réaction lorsque vous êtes touché : +3 DEF contre cette attaque et jusqu'au début de votre prochain tour. Si le nouveau total dépasse le jet, l'attaque rate."
+      ],
+      [
+        1,
+        "Sommeil léger",
+        "12 m",
+        "1 minute, concentration",
+        "Une créature : sauvegarde SAG. En cas d'échec, elle s'endort ; les dégâts ou une action d'un allié la réveillent. Inefficace sur une créature qui ne dort pas."
+      ],
+      [
+        1,
+        "Onde de choc",
+        "Cône de 4,5 m",
+        "Instantané",
+        "Chaque créature dans la zone : sauvegarde CON. Échec : 2d6 dégâts et repoussée de 3 m ; réussite : moitié des dégâts, pas de déplacement."
+      ],
+      [
+        1,
+        "Lecture des traces",
+        "Contact",
+        "10 minutes",
+        "Détecte la présence d'une magie active sur un objet ou dans une zone de 3 m ; n'en révèle pas automatiquement la nature."
+      ],
+      [
+        1,
+        "Pas de brume",
+        "Soi",
+        "Instantané",
+        "Téléportez-vous jusqu'à 6 m vers un emplacement libre visible. Ne déclenche pas d'attaque d'opportunité."
+      ],
+      [
+        2,
+        "Entraves de glace",
+        "18 m",
+        "1 minute, concentration",
+        "Une cible : sauvegarde AGI. Échec : immobilisée ; elle peut répéter la sauvegarde à la fin de chacun de ses tours."
+      ],
+      [
+        2,
+        "Flamme en arc",
+        "12 m",
+        "Instantané",
+        "Choisissez un point visible : rayon de 3 m. Chaque créature dans la zone fait une sauvegarde AGI ; 4d6 feu, moitié en cas de réussite."
+      ],
+      [
+        2,
+        "Voile d'invisibilité",
+        "Contact",
+        "10 minutes, concentration",
+        "Une créature consentante devient invisible. L'effet prend fin si elle attaque, inflige des dégâts ou lance un sort offensif."
+      ],
+      [
+        2,
+        "Dissipation",
+        "12 m",
+        "Instantané",
+        "Met fin à un sort actif de rang I ou II visible. Pour un effet de rang III : d20 + INT + maîtrise contre DD 16. Ne détruit pas les objets magiques."
+      ],
+      [
+        3,
+        "Tempête de braises",
+        "18 m",
+        "Instantané",
+        "Rayon de 4,5 m autour d'un point visible. Sauvegarde AGI : 6d6 dégâts de feu, moitié en cas de réussite. Alliés compris."
+      ],
+      [
+        3,
+        "Mur de givre",
+        "12 m",
+        "1 minute, concentration",
+        "Crée un mur de 6 m de long, 3 m de haut, 0,3 m d'épaisseur. DEF 12, 20 PV, vulnérable au feu. Ne peut pas apparaître dans l'espace d'une créature."
+      ],
+      [
+        3,
+        "Saut arcanique",
+        "Soi",
+        "Instantané",
+        "Téléportez-vous avec une créature consentante à votre contact vers deux emplacements libres visibles situés à 18 m maximum."
+      ]
+    ],
+    "pretre": [
+      [
+        0,
+        "Rayon sacré",
+        "12 m",
+        "Instantané",
+        "Attaque magique : 1d6 dégâts radiants (2d6 au niveau 5)."
+      ],
+      [
+        0,
+        "Parole de réconfort",
+        "6 m",
+        "1 minute, concentration",
+        "Une cible consentante gagne +1 à son prochain jet de compétence non offensif, puis le sort prend fin."
+      ],
+      [
+        0,
+        "Veille lumineuse",
+        "Contact",
+        "1 heure",
+        "Crée une lumière sur un objet : vive à 6 m, faible jusqu'à 12 m. Une seule Veille lumineuse active par lanceur."
+      ],
+      [
+        0,
+        "Main secourable",
+        "Contact",
+        "Instantané",
+        "Stabilise un personnage à 0 PV sans lui rendre de PV."
+      ],
+      [
+        1,
+        "Soin des blessures",
+        "Contact",
+        "Instantané",
+        "Une créature récupère 1d8 + SAG PV (minimum 1), plus le bonus de Magie sacrée si applicable."
+      ],
+      [
+        1,
+        "Bénédiction",
+        "9 m",
+        "1 minute, concentration",
+        "Jusqu'à 2 alliés visibles : +1 à leurs jets d'attaque et de sauvegarde. Ne se cumule pas avec une autre Bénédiction."
+      ],
+      [
+        1,
+        "Bouclier de foi",
+        "9 m",
+        "1 minute, concentration",
+        "Une cible consentante gagne +2 DEF. Ne se cumule pas avec un autre Bouclier de foi."
+      ],
+      [
+        1,
+        "Lance lumineuse",
+        "18 m",
+        "Instantané",
+        "Attaque magique : 2d6 dégâts radiants."
+      ],
+      [
+        1,
+        "Apaisement",
+        "6 m",
+        "Instantané",
+        "Met fin à un effet de peur ou de charme affectant une créature consentante s'il provient d'un sort de rang I ou inférieur."
+      ],
+      [
+        1,
+        "Purification",
+        "Contact",
+        "Instantané",
+        "Rend jusqu'à 3 litres d'eau ou 3 rations ordinaires consommables en neutralisant les souillures et poisons non magiques."
+      ],
+      [
+        2,
+        "Soin à distance",
+        "12 m",
+        "Instantané",
+        "Une créature visible récupère 2d8 + SAG PV (minimum 1), plus le bonus de Magie sacrée si applicable."
+      ],
+      [
+        2,
+        "Cercle de protection",
+        "Rayon de 3 m autour de soi",
+        "1 minute, concentration",
+        "Le lanceur et ses alliés dans la zone gagnent +2 à leurs sauvegardes contre les sorts. La zone suit le lanceur."
+      ],
+      [
+        2,
+        "Entrave sacrée",
+        "12 m",
+        "1 minute, concentration",
+        "Une cible : sauvegarde SAG. Échec : immobilisée, nouvelle sauvegarde à la fin de chacun de ses tours."
+      ],
+      [
+        2,
+        "Restauration",
+        "Contact",
+        "Instantané",
+        "Met fin à un état empoisonné, aveuglé, effrayé ou charmé causé par un effet non magique ou un sort de rang II ou inférieur."
+      ],
+      [
+        3,
+        "Soin collectif",
+        "9 m",
+        "Instantané",
+        "Choisissez jusqu'à 3 créatures visibles ; chacune récupère 2d6 + SAG PV (minimum 1). Le bonus de Magie sacrée ne s'applique qu'à une cible."
+      ],
+      [
+        3,
+        "Sanctuaire rayonnant",
+        "Rayon de 3 m autour d'un point à 12 m",
+        "Instantané",
+        "Toute créature hostile dans la zone fait une sauvegarde CON : 5d6 dégâts radiants, moitié en cas de réussite."
+      ],
+      [
+        3,
+        "Retour à l'aube",
+        "Contact",
+        "Instantané",
+        "Une créature vivante à 0 PV récupère 3d8 + SAG PV (minimum 1). Ne ressuscite pas les morts."
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "principes",
+      "title": "1. Les principes du jeu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Arthesya est un jeu de rôle médiéval fantastique pour un maître du jeu (MJ) et, idéalement, 3 à 5 joueurs. Chaque joueur incarne un personnage ; le MJ décrit le monde, interprète ses habitants et arbitre les conséquences des choix. La règle sert à faire avancer l'histoire, pas à remplacer l'imagination."
+        },
+        {
+          "type": "p",
+          "text": "Matériel : une fiche par personnage, des dés à 4, 6, 8, 10, 12 et 20 faces (d4, d6, d8, d10, d12, d20), du papier et un crayon. Un d20 suffit pour la plupart des décisions. « 2d6 + 3 » signifie lancer deux dés à six faces et ajouter 3."
+        },
+        {
+          "type": "note",
+          "title": "La règle universelle",
+          "text": "Pour toute action incertaine : lancez 1d20, ajoutez la caractéristique et le bonus approprié. Si le résultat atteint ou dépasse la difficulté fixée par le MJ, l'action réussit. Un succès ne permet jamais une action matériellement impossible."
+        },
+        {
+          "type": "p",
+          "text": "Le MJ ne demande un jet que si l'issue est incertaine et si l'échec a une conséquence intéressante. Marcher sur une route normale, discuter librement ou ouvrir une porte non verrouillée ne nécessitent pas de jet. Le système est une proposition originale inspirée des jeux au d20 ; il n'est pas compatible automatiquement avec les fiches et sorts de D&D."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "title": "2. Créer un personnage",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Choisissez son nom, son apparence, son origine (une baronnie ou un lieu du monde) et une raison de partir à l'aventure.",
+            "Choisissez une des quatre classes principales : Guerrier, Mage, Voleur ou Prêtre. Tous commencent au niveau 1. Les peuples et cultes jouables restent à définir ; aucun bonus de peuple n'est appliqué dans cette version.",
+            "Répartissez les six modificateurs +3, +2, +1, +1, 0, −1 entre les six caractéristiques. Chaque valeur est utilisée une seule fois. La répartition conseillée de la classe est facultative.",
+            "Attribuez vos six points de compétence. Trois points sont imposés par la classe, un dans chacune de ses compétences de départ ; les trois autres sont libres. Le maximum initial est de 2 dans une compétence.",
+            "Calculez les points de vie, les points de mana si la classe en utilise, la défense, le bonus de maîtrise et les sauvegardes. Notez votre équipement et vos 10 couronnes.",
+            "Choisissez un métier, un lien avec un autre personnage, un objectif personnel et une crainte. Ces éléments narratifs n'ajoutent pas de bonus automatique.",
+            "Les mages et prêtres choisissent deux tours de magie et trois sorts de rang I dans leur liste. Notez leurs coûts et leurs effets."
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Exemple de départ",
+          "text": "Une voleuse d'Azar Phu Den choisit AGI +3, INT +2, CON +1, CHA +1, SAG 0, FOR −1. Elle place 1 point dans Discrétion, Crochetage et Escamotage, puis un second point en Discrétion et un point en Perception et Persuasion. Elle a 10 PV, DEF 14 en cuir (12 + AGI plafonné à +2), +5 pour attaquer avec l'épée courte et +5 en Discrétion. Ses trois autres compétences de classe sont comptées dans les six points, sans bonus caché."
+        }
+      ]
+    },
+    {
+      "id": "caracteristiques",
+      "title": "3. Les six caractéristiques",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractéristique",
+            "Abrév.",
+            "Utilisation"
+          ],
+          "rows": [
+            [
+              "Force",
+              "FOR",
+              "Puissance physique, lutte, armes lourdes."
+            ],
+            [
+              "Agilité",
+              "AGI",
+              "Adresse, initiative, défense, armes de finesse ou de tir."
+            ],
+            [
+              "Constitution",
+              "CON",
+              "Résistance physique, points de vie, concentration."
+            ],
+            [
+              "Intelligence",
+              "INT",
+              "Logique, savoirs, magie profane."
+            ],
+            [
+              "Sagesse",
+              "SAG",
+              "Perception, intuition, médecine, magie sacrée."
+            ],
+            [
+              "Charisme",
+              "CHA",
+              "Influence, assurance et présence."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les valeurs sont directement des modificateurs, et non des scores sur 20. Ainsi une Force de +3 signifie ajouter 3 au dé. Au niveau 4, augmentez une caractéristique de 1, sans dépasser +4. Les effets temporaires de jeu ne changent pas la répartition permanente."
+        }
+      ]
+    },
+    {
+      "id": "competences",
+      "title": "4. Les compétences et leurs points",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un rang vaut exactement +1 au jet de compétence. Une compétence non entraînée vaut 0. Le rang s'ajoute à la caractéristique liée ; le bonus de maîtrise des attaques et sauvegardes ne s'ajoute jamais aux compétences."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niveau",
+            "Points totaux disponibles",
+            "Rang maximal",
+            "Maîtrise"
+          ],
+          "rows": [
+            [
+              1,
+              6,
+              2,
+              "+2"
+            ],
+            [
+              2,
+              8,
+              2,
+              "+2"
+            ],
+            [
+              3,
+              10,
+              3,
+              "+3"
+            ],
+            [
+              4,
+              12,
+              3,
+              "+3"
+            ],
+            [
+              5,
+              14,
+              4,
+              "+4"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "À chaque niveau gagné, attribuez deux nouveaux points. Vous pouvez économiser des points non dépensés. Un rang ne peut dépasser le plafond actuel. Artisanat suppose un métier choisi à l'achat du premier rang ; une seconde spécialité peut être achetée séparément au même coût. Le MJ peut exceptionnellement employer une autre caractéristique si l'approche du joueur le justifie, par exemple Intimidation avec FOR plutôt que CHA."
+        },
+        {
+          "type": "skills"
+        },
+        {
+          "type": "note",
+          "title": "Exemple",
+          "text": "Un guerrier de FOR +3 et Athlétisme rang 2 tente d'escalader une paroi (DD 15). Il lance 12 + 3 + 2 = 17 : réussite. Un autre personnage peut tenter l'escalade sans rang : il ne reçoit simplement aucun bonus de compétence."
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "5. Résoudre les actions",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Difficulté",
+            "DD",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "Très facile",
+              5,
+              "Repérer un passage visible malgré une faible pénombre."
+            ],
+            [
+              "Facile",
+              10,
+              "Trouver une piste fraîche sur un sol meuble."
+            ],
+            [
+              "Normale",
+              12,
+              "Réparer une roue avec le bon matériel."
+            ],
+            [
+              "Difficile",
+              15,
+              "Convaincre un garde méfiant ou crocheter une bonne serrure."
+            ],
+            [
+              "Très difficile",
+              18,
+              "Suivre des traces effacées ou escalader un mur lisse avec des prises rares."
+            ],
+            [
+              "Exceptionnelle",
+              22,
+              "Comprendre un mécanisme ancien sans documentation."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le MJ annonce normalement le DD ou les enjeux avant le jet. Un test de compétence utilise d20 + caractéristique + rang. Si aucune compétence ne s'applique, utilisez seulement d20 + caractéristique. Un résultat égal au DD suffit. Un 1 ou un 20 naturel n'est pas un échec ou un succès automatique hors jet d'attaque."
+        },
+        {
+          "type": "p",
+          "text": "Avantage : lancez 2d20 et gardez le plus élevé. Désavantage : gardez le plus faible. Plusieurs avantages ou désavantages ne donnent jamais plus de deux dés ; s'il y a les deux, ils s'annulent totalement. Le MJ peut plutôt donner un bonus ou malus de situation de +2 ou −2 pour une circonstance modérée. Les bonus de situation identiques ne s'additionnent pas ; les bonus explicites de sorts et capacités s'appliquent selon leur texte, sans cumuler deux exemplaires du même effet."
+        },
+        {
+          "type": "p",
+          "text": "Action opposée : chaque participant lance son test pertinent ; le plus haut gagne. En cas d'égalité, la situation ne change pas (le défenseur l'emporte s'il en existe un). Exemple : Discrétion contre Perception, Athlétisme contre Athlétisme ou Acrobaties. Hors confrontation directe, la Perception passive vaut 10 + SAG + rang de Perception."
+        },
+        {
+          "type": "p",
+          "text": "Aider : un allié en mesure de contribuer utilise son action ou le temps nécessaire pour donner l'avantage à un personnage. Pour une action collective où chacun est exposé, faites lancer tous les participants ; le groupe réussit si au moins la moitié réussit. Ne répétez pas indéfiniment un jet raté sans nouvelle approche, coût ou changement de circonstances."
+        },
+        {
+          "type": "p",
+          "text": "Le MJ peut accorder un succès partiel : le personnage atteint son objectif à un coût annoncé (temps, bruit, matériel, exposition), ou un échec fait avancer l'enquête avec une complication. Un indice essentiel n'est pas définitivement bloqué par un seul mauvais jet."
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "6. Les quatre classes principales",
+      "blocks": [
+        {
+          "type": "class-summary"
+        },
+        {
+          "type": "p",
+          "text": "PV maximum : valeur de départ + CON, puis valeur de croissance + CON pour chaque niveau suivant (minimum 1 PV pour chaque tranche). Recalculez toutes les tranches si la CON permanente change. PM maximum pour un lanceur : base + caractéristique magique + 2 × (niveau − 1), minimum 1. Les autres classes n'ont pas de PM. Une attaque d'arme maîtrisée ou un sort utilise le bonus de maîtrise, de +2 à +4 suivant le niveau."
+        },
+        {
+          "type": "p",
+          "text": "Les sauvegardes sont des réactions de résistance : d20 + caractéristique indiquée par l'effet, plus la maîtrise seulement si cette caractéristique figure dans les sauvegardes maîtrisées de la classe. Elles n'utilisent pas les rangs de compétence."
+        },
+        {
+          "type": "class-progression"
+        },
+        {
+          "type": "p",
+          "text": "À chaque montée de niveau, outre les capacités ci-dessus, gagnez 2 points de compétence, augmentez vos PV et PM maximum selon les formules et mettez à jour la maîtrise. Au niveau 4, augmentez une caractéristique. Les mages et prêtres apprennent un sort supplémentaire à chaque niveau après le premier, d'un rang déjà accessible ; ils en connaissent donc 3/4/5/6/7 aux niveaux 1 à 5. Le niveau d'un personnage ne diminue pas après une blessure. Les spécialisations restent à définir."
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "title": "7. Les combats",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Initiative : chaque participant lance 1d20 + AGI. Du plus haut au plus bas ; en cas d'égalité, meilleure AGI, puis choix du MJ ou relance. Gardez cet ordre pour le combat. Un round représente environ 6 secondes.",
+            "À votre tour : un déplacement de 6 m, fractionnable avant et après l'action, et une action. Vous pouvez parler brièvement et effectuer une manipulation simple (dégainer une arme ou ouvrir une porte non verrouillée). Les capacités de classe peuvent donner des exceptions. Il n'existe pas d'action bonus générale.",
+            "Actions : attaquer, lancer un sort, courir (+6 m de déplacement), se désengager (pas d'attaque d'opportunité ce tour), esquiver (désavantage aux attaques visibles contre vous jusqu'au début de votre prochain tour), aider, se cacher, utiliser un objet, tenter une manœuvre ou préparer une action.",
+            "Une réaction au maximum entre deux débuts de vos tours. Une attaque d'opportunité consiste en une attaque de mêlée contre une créature qui quitte volontairement votre portée de 1,5 m sans se désengager ; utilisez votre réaction. Le déplacement forcé et la téléportation ne la déclenchent pas.",
+            "Préparer : choisissez une action et un déclencheur observable ; si le déclencheur survient avant votre prochain tour, utilisez votre réaction pour l'exécuter. Ne préparez pas de sort ; lancez-le normalement pendant votre tour.",
+            "Surprise : une créature qui n'a pas détecté la menace commence sans action ni déplacement à son premier tour et sans réaction jusqu'à sa fin. Le MJ décide selon les circonstances et les jets de Discrétion/Perception."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Attaque de mêlée : d20 + FOR + maîtrise si l'arme est maîtrisée. Une arme de finesse permet de choisir AGI à la place de FOR. Attaque à distance : d20 + AGI + maîtrise si maîtrisée. Une arme de jet de finesse permet FOR ou AGI. Pour toucher, le total doit atteindre la DEF de la cible. Une arme non maîtrisée ne bénéficie pas du bonus de maîtrise."
+        },
+        {
+          "type": "p",
+          "text": "Dégâts d'arme : dé indiqué dans le tableau des armes + la même caractéristique que celle de l'attaque, minimum 1 si l'attaque touche. Les sorts indiquent leurs propres dégâts ; n'ajoutez pas la caractéristique sauf indication. Un 20 naturel à l'attaque touche automatiquement et double tous les dés de dégâts de cette attaque (y compris Frappe précise), sans doubler les bonus fixes. Un 1 naturel manque automatiquement."
+        },
+        {
+          "type": "p",
+          "text": "Une attaque à distance faite avec un ennemi conscient et hostile à 1,5 m ou dans la portée longue subit le désavantage. Au-delà de la portée maximale, impossible de toucher. La portée de mêlée est de 1,5 m sauf indication. Une grille est facultative : une case représente 1,5 m. Le terrain difficile coûte deux mètres de déplacement pour un mètre parcouru."
+        },
+        {
+          "type": "p",
+          "text": "Un abri partiel donne +2 DEF et +2 aux sauvegardes d'AGI contre un effet venant de l'autre côté ; un abri total empêche une attaque ou un sort direct. Les zones de sort peuvent toutefois atteindre une cible si l'effet peut contourner l'abri selon le MJ. Une attaque contre une cible non visible subit le désavantage si sa position est connue ; la visibilité réciproque peut annuler les avantages et désavantages."
+        },
+        {
+          "type": "note",
+          "title": "Exemple de combat",
+          "text": "Un guerrier de niveau 1, FOR +3 et maîtrise +2, attaque à l'épée longue un adversaire de DEF 13. Il obtient 9 : 9 + 3 + 2 = 14, il touche. Avec 5 au d8, les dégâts valent 8. Sur un 20 naturel, il aurait lancé 2d8 + 3."
+        },
+        {
+          "type": "p",
+          "text": "Manœuvres : pour bousculer ou agripper une cible à portée (au maximum une catégorie de taille au-dessus), dépensez une action et opposez Athlétisme à Athlétisme ou Acrobaties au choix du défenseur. Si vous gagnez, repoussez-la de 1,5 m ou mettez-la à terre (bousculade), ou immobilisez-la (agrippement). Elle peut utiliser une action pour se libérer par le même test opposé. L'agrippement exige une main libre et prend fin si vous êtes séparés ou inconscients."
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "title": "8. Défense, blessures et états",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Protection",
+            "DEF",
+            "Contraintes"
+          ],
+          "rows": [
+            [
+              "Sans armure",
+              "10 + AGI",
+              "Aucune."
+            ],
+            [
+              "Cuir (légère)",
+              "12 + AGI (max. +2)",
+              "Aucune."
+            ],
+            [
+              "Cotte de mailles légère (intermédiaire)",
+              "14 + AGI (max. +1)",
+              "Aucune."
+            ],
+            [
+              "Armure lourde",
+              "16",
+              "Désavantage aux tests de Discrétion."
+            ],
+            [
+              "Bouclier",
+              "+2 DEF",
+              "Occupe une main ; un seul bouclier actif."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les modificateurs négatifs d'AGI s'appliquent aux défenses calculées avec AGI. Un bouclier s'ajoute à l'armure. Porter une armure ou un bouclier non maîtrisé impose le désavantage aux attaques et tests de FOR ou AGI, et empêche de lancer des sorts. Pour un sort, il faut une main libre pour les gestes ; tenir le focalisateur dans cette main est autorisé. Enfiler ou retirer un bouclier prend une action ; une armure prend 1 minute (légère), 5 minutes (intermédiaire) ou 10 minutes (lourde)."
+        },
+        {
+          "type": "p",
+          "text": "Les PV diminuent du montant des dégâts, sans passer en dessous de 0 ; les soins ne dépassent jamais les PV maximum. Résistance à un type de dégâts : divisez ces dégâts par deux, arrondis à l'inférieur. Vulnérabilité : doublez-les. Si les deux s'appliquent au même type, annulez-les. L'immunité annule les dégâts du type concerné. N'additionnez pas deux résistances identiques."
+        },
+        {
+          "type": "p",
+          "text": "À 0 PV, un personnage tombe inconscient. Au début de chacun de ses tours, il lance un d20 sans bonus : 10 ou plus = un succès, moins de 10 = un échec. Trois succès le stabilisent ; trois échecs entraînent sa mort. Les résultats s'accumulent jusqu'à stabilisation, guérison ou mort. Subir des dégâts à 0 PV ajoute un échec. Un allié peut le stabiliser par une action et un test de Médecine DD 10 (ou Main secourable). Un personnage stabilisé demeure inconscient à 0 PV et reprend 1 PV après 1 heure sans dégâts. Un soin qui lui rend des PV le réveille et remet les compteurs à zéro. De nouveaux dégâts à 0 PV après stabilisation relancent le processus avec un échec. Les créatures ordinaires sont généralement hors combat à 0 PV ; le MJ décide pour les personnages importants."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "État",
+            "Effet"
+          ],
+          "rows": [
+            [
+              "À terre",
+              "Pour se relever, dépensez 3 m. Vos attaques ont désavantage. Les attaques de mêlée à 1,5 m contre vous ont avantage ; autres attaques contre vous, désavantage."
+            ],
+            [
+              "Immobilisé",
+              "Déplacement nul. Les actions et attaques restent possibles."
+            ],
+            [
+              "Entravé",
+              "Déplacement nul ; vos attaques ont désavantage, attaques contre vous avec avantage, sauvegardes d'AGI avec désavantage."
+            ],
+            [
+              "Aveuglé",
+              "Tests qui exigent la vue impossibles ; vos attaques avec désavantage, attaques contre vous avec avantage."
+            ],
+            [
+              "Invisible",
+              "Vous n'êtes pas visible à l'œil nu ; vos attaques ont avantage et celles contre vous désavantage, sauf si l'adversaire vous voit par un moyen adapté."
+            ],
+            [
+              "Empoisonné",
+              "Désavantage aux attaques et tests de compétence."
+            ],
+            [
+              "Effrayé",
+              "Désavantage aux attaques et tests tant que la source est perceptible ; impossible de s'en rapprocher volontairement."
+            ],
+            [
+              "Charmé",
+              "Impossible d'attaquer volontairement le charmeur ; il a avantage aux tests sociaux dirigés contre vous. Ce n'est pas un contrôle absolu."
+            ],
+            [
+              "Étourdi",
+              "Pas d'action, déplacement ni réaction ; échec automatique aux sauvegardes FOR et AGI ; attaques contre vous avec avantage."
+            ],
+            [
+              "Inconscient / endormi",
+              "À terre, incapable d'agir, parler ou réagir ; échec automatique aux sauvegardes FOR/AGI ; attaques contre vous avec avantage."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Un état dure selon l'effet qui l'a causé. Si une durée n'est pas donnée, le MJ l'annonce avant la résolution. Un jet de sauvegarde répété ne s'applique que lorsque le texte le prévoit."
+        }
+      ]
+    },
+    {
+      "id": "magie",
+      "title": "9. La magie et le mana",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le mage emploie la magie profane (INT), le prêtre la magie sacrée (SAG). Les sorts sont classés en tours de magie (0 PM), rang I (1 PM, niveau 1), rang II (2 PM, niveau 3) et rang III (3 PM, niveau 5). Il n'y a pas d'emplacements de sorts : un sort connu est lançable tant que vous avez assez de mana. Pas de mana négatif, pas de lancement à un rang supérieur dans cette version."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Choisissez un sort connu et une cible ou zone autorisée à portée. Le lanceur doit pouvoir parler, faire ses gestes avec une main libre et utiliser son focalisateur (grimoire, baguette, bâton, symbole sacré selon classe ; le grimoire peut rester rangé). Le MJ vérifie les obstacles et la visibilité.",
+            "Dépensez le coût en PM dès le lancement, même en cas d'échec. Le lancement prend une action sauf indication contraire (Voile protecteur utilise une réaction).",
+            "Si le sort indique Attaque magique, lancez d20 + INT ou SAG + maîtrise contre DEF. Les critiques suivent les règles d'attaque. Si le sort demande une sauvegarde, chaque cible effectue son jet contre DD magique = 10 + caractéristique magique + maîtrise du lanceur. Sinon, l'effet s'applique tel qu'écrit.",
+            "Calculez les dégâts ou l'effet d'après la fiche du sort. Un sort ne reçoit aucun bonus de dégâts implicite. La moitié des dégâts s'arrondit à l'inférieur.",
+            "Un sort à concentration occupe l'attention du lanceur. Un seul effet de concentration à la fois : en lancer un nouveau met fin à l'ancien. Lorsque le lanceur subit des dégâts, il fait une sauvegarde CON DD 10 pour chaque source de dégâts ; un échec met fin à la concentration. Être inconscient ou étourdi y met également fin. Le lanceur peut interrompre sa concentration volontairement sans action."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Une zone affecte toutes les créatures concernées, alliés inclus sauf mention contraire. Le point d'origine doit être accessible et visible, sauf indication. Une durée de 1 round prend fin au début du prochain tour du lanceur, sauf précision ; 1 minute = 10 rounds. Hors combat, le MJ gère le temps normalement. Une cible consentante peut accepter un effet bénéfique sans sauvegarde. Le sort dépensé ne peut pas être récupéré en cours d'incantation."
+        },
+        {
+          "type": "note",
+          "title": "Exemple",
+          "text": "Au niveau 3, un mage avec INT +3 et maîtrise +3 possède 13 PM (6 + 3 + 4). Son DD magique est 16. Il lance Flamme en arc (rang II, 2 PM) ; il lui reste 11 PM. Il obtient 14 dégâts aux 4d6. Une cible qui réussit sa sauvegarde AGI subit 7 dégâts ; une autre qui échoue subit 14."
+        },
+        {
+          "type": "p",
+          "text": "Les effets, portées, coûts et durées ci-dessous constituent la liste de base. Les sorts appris peuvent être remplacés par un autre sort de rang accessible lors d'une montée de niveau (un remplacement maximum par niveau, en plus du nouveau sort). Les sorts qui restaurent les PV ne soignent pas une créature morte ; la résurrection et la création d'objets magiques ne sont pas encore définies."
+        },
+        {
+          "type": "spellbook"
+        }
+      ]
+    },
+    {
+      "id": "equipement",
+      "title": "10. Les armes et l'équipement",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les prix sont des valeurs de référence, susceptibles de varier selon la région, la qualité ou la rareté. Une arme à deux mains exige deux mains au moment de l'attaque ; une arme polyvalente peut être utilisée à une main ou à deux. Finesse permet FOR ou AGI. Les projectiles utilisent AGI. La portée indiquée est normale/maximale en mètres ; une arme de jet peut servir en mêlée."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Arme",
+            "Dégâts",
+            "Propriétés",
+            "Prix"
+          ],
+          "rows": [
+            [
+              "Dague",
+              "1d4 perforants",
+              "Finesse, jet 6/18 m",
+              "2 CO"
+            ],
+            [
+              "Épée courte",
+              "1d6 perforants",
+              "Finesse, une main",
+              "6 CO"
+            ],
+            [
+              "Rapière",
+              "1d8 perforants",
+              "Finesse, une main",
+              "12 CO"
+            ],
+            [
+              "Épée longue",
+              "1d8 tranchants",
+              "Polyvalente : 1d10 à deux mains",
+              "10 CO"
+            ],
+            [
+              "Hache de guerre",
+              "1d8 tranchants",
+              "Polyvalente : 1d10 à deux mains",
+              "10 CO"
+            ],
+            [
+              "Épée à deux mains",
+              "2d6 tranchants",
+              "Deux mains",
+              "20 CO"
+            ],
+            [
+              "Masse",
+              "1d6 contondants",
+              "Une main",
+              "5 CO"
+            ],
+            [
+              "Marteau",
+              "1d8 contondants",
+              "Polyvalent : 1d10 à deux mains",
+              "10 CO"
+            ],
+            [
+              "Bâton",
+              "1d6 contondants",
+              "Polyvalent : 1d8 à deux mains",
+              "5 SA"
+            ],
+            [
+              "Fronde",
+              "1d4 contondants",
+              "Tir 9/27 m",
+              "2 SA"
+            ],
+            [
+              "Arc court",
+              "1d6 perforants",
+              "Deux mains, tir 24/72 m",
+              "12 CO"
+            ],
+            [
+              "Arc long",
+              "1d8 perforants",
+              "Deux mains, tir 45/135 m",
+              "25 CO"
+            ],
+            [
+              "Arbalète légère",
+              "1d8 perforants",
+              "Deux mains, tir 24/72 m, 1 tir/action",
+              "18 CO"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Protection / objet",
+            "Prix"
+          ],
+          "rows": [
+            [
+              "Armure de cuir",
+              "8 CO"
+            ],
+            [
+              "Cotte de mailles légère",
+              "25 CO"
+            ],
+            [
+              "Armure lourde",
+              "60 CO"
+            ],
+            [
+              "Bouclier",
+              "5 CO"
+            ],
+            [
+              "20 flèches, carreaux ou billes",
+              "1 CO"
+            ],
+            [
+              "Outils de crochetage",
+              "5 CO"
+            ],
+            [
+              "Focalisateur ou symbole sacré",
+              "3 CO"
+            ],
+            [
+              "Grimoire vierge",
+              "5 CO"
+            ],
+            [
+              "Corde 15 m",
+              "1 CO"
+            ],
+            [
+              "Torche (1 h)",
+              "2 SC"
+            ],
+            [
+              "Lanterne",
+              "5 SA"
+            ],
+            [
+              "Huile pour 6 h",
+              "2 SA"
+            ],
+            [
+              "Trousse de soins, 5 utilisations",
+              "2 CO"
+            ],
+            [
+              "Potion de soins (2d4 + 2 PV)",
+              "15 CO"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le paquetage de départ comprend sac, couverture, gourde, corde de 15 m, deux torches et cinq rations. Ajoutez l'équipement spécifique de classe et 10 CO ; ces objets sont fournis, ils ne sont pas déduits des 10 CO. Un test de Crochetage requiert des outils adaptés. La trousse de soins permet notamment de tenter une stabilisation dans des conditions normales. Utiliser une potion ou en administrer une à une créature à portée prend une action. Chaque projectile tiré est consommé ; le MJ peut simplifier le suivi des munitions ordinaires en dehors des expéditions."
+        },
+        {
+          "type": "p",
+          "text": "Charge (option) : chaque objet encombrant ou ensemble courant occupe un emplacement (armure 2, grande arme 2, paquetage 3). Capacité = 12 + 2 × FOR emplacements, minimum 6. Au-delà, déplacement réduit de 3 m (minimum 1,5 m) et désavantage à Athlétisme et Acrobaties ; impossible de porter plus du double de cette capacité. Le MJ décide des objets particulièrement lourds ou volumineux."
+        }
+      ]
+    },
+    {
+      "id": "monnaie",
+      "title": "11. Monnaie, commerce et récompenses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le royaume utilise trois pièces : la couronne d'or (CO), le sol d'argent (SA) et le sou de cuivre (SC). 1 CO = 10 SA = 100 SC ; 1 SA = 10 SC. Les pièces peuvent être échangées chez des marchands ou changeurs selon les circonstances locales."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Bien ou service",
+            "Prix indicatif"
+          ],
+          "rows": [
+            [
+              "Pain ou boisson simple",
+              "2 SC"
+            ],
+            [
+              "Repas ordinaire",
+              "5 SC"
+            ],
+            [
+              "Ration de voyage (1 jour)",
+              "2 SA"
+            ],
+            [
+              "Lit en dortoir",
+              "2 SA"
+            ],
+            [
+              "Chambre d'auberge simple (1 nuit)",
+              "5 SA"
+            ],
+            [
+              "Journée de travail ordinaire",
+              "3 SA"
+            ],
+            [
+              "Journée de travail qualifié",
+              "8 SA"
+            ],
+            [
+              "Messager local",
+              "5 SA"
+            ],
+            [
+              "Transport fluvial (une journée)",
+              "1 CO"
+            ],
+            [
+              "Traversée entre continent et île",
+              "3 à 8 CO"
+            ],
+            [
+              "Cheval de selle",
+              "40 CO"
+            ],
+            [
+              "Monture de bât",
+              "20 CO"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Une négociation peut demander Persuasion ou Tromperie ; le MJ choisit l'opposition et la disposition du vendeur. Une réduction de 10 à 20 % est déjà notable. La disponibilité compte autant que le prix : certains objets se trouvent surtout à Valdérive, Ferenyl ou dans les ateliers du Col. Revendre un équipement ordinaire rapporte généralement la moitié du prix neuf. Les objets précieux et rares s'évaluent séparément."
+        },
+        {
+          "type": "p",
+          "text": "Récompenses conseillées pour tout le groupe : 4 à 12 CO pour une petite mission, 15 à 35 CO pour une aventure avec risques, 40 à 80 CO pour un objectif majeur. Divisez le trésor entre les personnages selon leur accord. Les contacts, l'accès à une bibliothèque, une faveur, une traversée ou un logement peuvent avoir plus de valeur que de l'or. Ces prix et récompenses sont des bases à ajuster aux campagnes."
+        },
+        {
+          "type": "note",
+          "title": "Exemple de monnaie",
+          "text": "Un repas à 5 SC et une chambre à 5 SA coûtent ensemble 55 SC, soit 5 SA et 5 SC. En payant avec une couronne, on reçoit 4 SA et 5 SC de monnaie."
+        }
+      ]
+    },
+    {
+      "id": "voyage",
+      "title": "12. Voyage, repos et vie quotidienne",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Mode de déplacement",
+            "Distance indicative par jour"
+          ],
+          "rows": [
+            [
+              "À pied, bonne route",
+              "24 km"
+            ],
+            [
+              "À pied, terrain difficile",
+              "12 km"
+            ],
+            [
+              "À cheval, route",
+              "40 km"
+            ],
+            [
+              "Montagne, marais, forêt dense",
+              "6 à 12 km"
+            ],
+            [
+              "Navire",
+              "Variable selon vents, route et embarcation"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ces distances supposent environ 8 heures de déplacement et des conditions normales. L'échelle définitive de la carte n'étant pas établie, le MJ choisit les distances réelles entre les villes avant la campagne. Chaque journée normale consomme une ration et de l'eau. Survie peut permettre de s'orienter ou de trouver des ressources ; utilisez une difficulté adaptée au terrain. Si l'eau, la nourriture, le sommeil ou l'abri manquent, le MJ peut imposer une sauvegarde CON DD 12 : en cas d'échec, un niveau de fatigue (maximum 3)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Fatigue",
+            "Effet cumulatif"
+          ],
+          "rows": [
+            [
+              "1",
+              "Désavantage aux tests de compétence."
+            ],
+            [
+              "2",
+              "Déplacement réduit de moitié (arrondi au multiple de 1,5 m inférieur, minimum 1,5 m)."
+            ],
+            [
+              "3",
+              "Désavantage aux attaques et sauvegardes en plus."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Un repos court dure au moins 30 minutes sans effort important. Chaque personnage récupère max(1, niveau + CON) PV, et chaque lanceur 2 PM dans la limite de ses maximums. Il réinitialise les capacités prévues entre repos. Au maximum deux repos courts procurent ces bénéfices entre deux repos longs."
+        },
+        {
+          "type": "p",
+          "text": "Un repos long dure au moins 8 heures dans des conditions suffisantes, une fois par période de 24 heures. Il restaure tous les PV et PM, réinitialise toutes les capacités de repos et retire un niveau de fatigue si le personnage a mangé, bu et disposé d'un abri adapté. Si une interruption empêche le repos réel, le MJ juge si la durée doit être prolongée. Les blessures et poisons qui ont leur propre durée ne disparaissent pas automatiquement."
+        },
+        {
+          "type": "p",
+          "text": "Une chute inflige 1d6 dégâts contondants par tranche complète de 3 m, maximum 10d6. Pour les autres dangers (feu, noyade, toxines, pièges), le MJ annonce l'effet et la sauvegarde adaptée ; 1d6 pour un danger modéré, 2d6 pour un danger important, 4d6 ou plus pour un danger mortel. Les dégâts inévitables n'exigent pas de jet d'attaque."
+        }
+      ]
+    },
+    {
+      "id": "progression",
+      "title": "13. Progression et classes complémentaires",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le jeu récompense l'aventure et non le nombre de créatures tuées. Le MJ attribue une étape de progression à tout le groupe après un objectif significatif : résoudre une enquête, obtenir un accord, explorer un lieu dangereux, sauver une communauté ou achever une partie importante de campagne. Deux étapes permettent de gagner un niveau. Le passage de niveau se fait entre deux scènes, généralement lors d'un repos sûr ; récupérez alors vos nouveaux PV et PM maximum. Au niveau 5, plus de progression de classe principale."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niveau",
+            "Étapes cumulées",
+            "Bonus et nouveautés"
+          ],
+          "rows": [
+            [
+              1,
+              0,
+              "6 points de compétence, premières capacités"
+            ],
+            [
+              2,
+              2,
+              "+2 points, nouvelle capacité ; +1 sort si lanceur"
+            ],
+            [
+              3,
+              4,
+              "+2 points, maîtrise +3, rang II si lanceur"
+            ],
+            [
+              4,
+              6,
+              "+2 points, +1 caractéristique (max. +4)"
+            ],
+            [
+              5,
+              8,
+              "+2 points, maîtrise +4, rang III si lanceur, accès à une classe complémentaire"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Une fois le niveau 5 de la classe principale atteint, le personnage pourra accéder à une classe complémentaire rattachée à cette classe. Les noms, capacités, conditions, nouveaux niveaux et règles de cumul ne sont pas encore définis. Les capacités des niveaux 1 à 5 restent acquises ; les modalités précises de poursuite seront définies avec les spécialisations. Aucun multiclassage entre les quatre classes principales n'est prévu dans les règles de base."
+        }
+      ]
+    },
+    {
+      "id": "meneur",
+      "title": "14. Guide rapide du maître du jeu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Préparez une situation plutôt qu'un déroulement obligatoire. Présentez un lieu, deux ou trois interlocuteurs avec des intérêts différents, un enjeu et plusieurs solutions. Les fiches géographiques d'Arthesya donnent un cadre aux missions : à Ferenyl, les découvertes et débats ; au Col, les travaux et la frontière ; à Azar Phu Den, les défis et les traversées ; à Valdérive, la cour ; à Erden, les bois ; à Boisjoli, les communautés rurales ; à Fur’ul, les marchés et les routes."
+        },
+        {
+          "type": "p",
+          "text": "Pour un groupe de quatre personnages de niveau 1, commencez avec 2 ou 3 adversaires modestes ou un adversaire solide et un objectif autre que tuer. Pour des niveaux supérieurs, augmentez progressivement le nombre, les PV ou les options tactiques, sans faire varier tous les paramètres d'un seul coup. Les profils suivants sont des outils génériques pour tester le système, pas des statistiques définitives des peuples."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Adversaire test",
+            "DEF",
+            "PV",
+            "Attaque / dégâts",
+            "Sauvegardes principales"
+          ],
+          "rows": [
+            [
+              "Bandit novice",
+              12,
+              7,
+              "+3 / 1d6 + 1",
+              "AGI +1, CON +0"
+            ],
+            [
+              "Garde entraîné",
+              15,
+              15,
+              "+4 / 1d8 + 2",
+              "FOR +2, CON +2"
+            ],
+            [
+              "Bête sauvage",
+              12,
+              12,
+              "+4 / 1d6 + 2",
+              "AGI +2, CON +2"
+            ],
+            [
+              "Brute",
+              13,
+              25,
+              "+5 / 2d6 + 2",
+              "FOR +3, CON +3"
+            ],
+            [
+              "Adversaire majeur (niveau 3–5)",
+              16,
+              45,
+              "+6 / 2d8 + 3",
+              "FOR +3, CON +4, SAG +2"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ces profils ont déjà leurs bonus d'attaque et de sauvegarde inclus. Pour une sauvegarde non indiquée, utilisez +0. Leur déplacement est de 6 m ; ils disposent d'une action et d'une réaction selon les règles de base. L'adversaire majeur convient plutôt à un groupe de niveau 3 à 5, éventuellement avec quelques alliés si les héros sont en pleine forme. Ajustez après les premiers tests."
+        },
+        {
+          "type": "p",
+          "text": "Exemple de première aventure : un village de Boisjoli ne reçoit plus son ravitaillement. Le groupe peut questionner les habitants (Persuasion/Intuition), examiner les traces (Survie/Investigation), franchir un obstacle (Athlétisme/Acrobaties) puis négocier ou combattre des bandits. Le MJ fixe les DD de 10 à 15 selon l'approche. Le retour des vivres est un objectif significatif, même si aucun combat n'a lieu."
+        },
+        {
+          "type": "p",
+          "text": "Un échec doit souvent changer la situation plutôt que terminer l'aventure. Les joueurs peuvent proposer une approche que le MJ n'avait pas prévue. Les limites des joueurs concernant les thèmes sensibles sont discutées avant la campagne ; une scène peut être interrompue ou éludée sans justification."
+        }
+      ]
+    },
+    {
+      "id": "aide-memoire",
+      "title": "15. Aide-mémoire et fiche de personnage",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "Calcul"
+          ],
+          "rows": [
+            [
+              "Test de compétence",
+              "1d20 + caractéristique + rang"
+            ],
+            [
+              "Attaque d'arme maîtrisée",
+              "1d20 + FOR ou AGI + maîtrise ≥ DEF"
+            ],
+            [
+              "Attaque magique",
+              "1d20 + INT ou SAG + maîtrise ≥ DEF"
+            ],
+            [
+              "Sauvegarde",
+              "1d20 + caractéristique + maîtrise si maîtrisée ≥ DD"
+            ],
+            [
+              "DD de sort",
+              "10 + INT ou SAG + maîtrise"
+            ],
+            [
+              "Initiative",
+              "1d20 + AGI"
+            ],
+            [
+              "Avantage / désavantage",
+              "2d20, garder le meilleur / le moins bon"
+            ],
+            [
+              "Tour de combat",
+              "6 m + 1 action ; 1 réaction disponible par cycle"
+            ],
+            [
+              "Repos court",
+              "30 min, niveau + CON PV (min. 1), +2 PM, 2 fois max."
+            ],
+            [
+              "Repos long",
+              "8 h, PV et PM complets, 1 fois par 24 h"
+            ],
+            [
+              "Monnaie",
+              "1 CO = 10 SA = 100 SC"
+            ]
+          ]
+        },
+        {
+          "type": "sheet"
+        },
+        {
+          "type": "note",
+          "title": "Version 0.1 — à tester",
+          "text": "Toutes les valeurs chiffrées, les noms de monnaie, les sorts et capacités constituent une première proposition de système. Les spécialisations, les peuples jouables, les cultes détaillés, les objets magiques et le bestiaire définitif seront développés séparément. Les premières parties permettront d'ajuster l'équilibrage des classes et la difficulté."
+        }
+      ]
+    }
+  ]
+}
