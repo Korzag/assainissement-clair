@@ -34,3 +34,7 @@ Le site contient les 57 fiches, les sept baronnies et le manuel. Les 80 images W
 ## Classes complémentaires — version 0.2
 
 Les quatre classes principales conservent les niveaux 1 à 5. Seize spécialisations sont définies dans `classSystem.complementaryClasses`, chacune avec sept capacités (niveaux 6 à 12), un rattachement unique, des ressources et une fiche. Les tables de progression et les règles sont mises à jour dans `donnees/regles.json`. L'équilibrage des capacités reste à tester en campagne.
+
+## Spécialisations supérieures — version 0.3
+
+Le personnage choisit sa classe principale aux niveaux 1 à 5, une des quatre spécialisations complémentaires aux niveaux 6 à 12 et une des deux spécialisations supérieures aux niveaux 13 à 15. Les 32 voies finales et leurs 96 capacités figurent dans `classSystem.advancedClasses` ; le rattachement est `parentClassId`. Le générateur produit les 52 fiches et l'arborescence interactive. Le manuel et la fiche imprimable couvrent les 15 niveaux. Les chiffres restent à éprouver en campagne.

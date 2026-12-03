@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "skills": [
     [
       "Athlétisme",
@@ -531,6 +531,24 @@
               28,
               6,
               "+6"
+            ],
+            [
+              13,
+              30,
+              7,
+              "+6"
+            ],
+            [
+              14,
+              32,
+              7,
+              "+7"
+            ],
+            [
+              15,
+              34,
+              7,
+              "+7"
             ]
           ]
         },
@@ -623,7 +641,7 @@
         },
         {
           "type": "p",
-          "text": "PV maximum : valeur de départ + CON, puis valeur de croissance + CON pour chaque niveau suivant (minimum 1 PV pour chaque tranche). Recalculez toutes les tranches si la CON permanente change. PM maximum pour un lanceur : base + caractéristique magique + 2 × (niveau − 1), minimum 1. Le Paladin, le Chevalier noir et le Barde obtiennent du mana au niveau 6 ; les autres classes martiales n'en ont pas. Une attaque d'arme maîtrisée ou un sort utilise le bonus de maîtrise, de +2 à +6 suivant le niveau."
+          "text": "PV maximum : valeur de départ + CON, puis valeur de croissance + CON pour chaque niveau suivant (minimum 1 PV pour chaque tranche). Recalculez toutes les tranches si la CON permanente change. PM maximum pour un lanceur : base + caractéristique magique + 2 × (niveau − 1), minimum 1. Le Paladin, le Chevalier noir et le Barde obtiennent du mana au niveau 6 ; les autres classes martiales n'en ont pas. Une attaque d'arme maîtrisée ou un sort utilise le bonus de maîtrise, de +2 à +7 suivant le niveau."
         },
         {
           "type": "p",
@@ -634,7 +652,7 @@
         },
         {
           "type": "p",
-          "text": "À chaque montée de niveau, outre les capacités ci-dessus, gagnez 2 points de compétence, augmentez vos PV et PM maximum selon les formules et mettez à jour la maîtrise. Aux niveaux 4, 8 et 12, augmentez une caractéristique. Les mages et prêtres apprennent un sort de base supplémentaire aux niveaux 2 à 5 ; ils en connaissent donc 3/4/5/6/7. Aux niveaux 6 à 12, ils gagnent les capacités de spécialisation et gardent leurs sorts de base. Le niveau d'un personnage ne diminue pas après une blessure. Les seize spécialisations figurent dans les fiches et le chapitre 13."
+          "text": "À chaque montée de niveau, outre les capacités ci-dessus, gagnez 2 points de compétence, augmentez vos PV et PM maximum selon les formules et mettez à jour la maîtrise. Aux niveaux 4, 8 et 12, augmentez une caractéristique. Les mages et prêtres apprennent un sort de base supplémentaire aux niveaux 2 à 5 ; ils en connaissent donc 3/4/5/6/7. Aux niveaux 6 à 15, ils gagnent les capacités de spécialisation et gardent leurs sorts de base. Le niveau d'un personnage ne diminue pas après une blessure. Les seize spécialisations complémentaires et les trente-deux spécialisations supérieures figurent dans les fiches et le chapitre 13."
         }
       ]
     },
@@ -806,7 +824,11 @@
         },
         {
           "type": "p",
-          "text": "Les techniques magiques de spécialisation sont acquises automatiquement au niveau indiqué, coûtent de 1 à 4 PM et ne constituent pas de nouveaux rangs de sorts. Elles utilisent le DD magique et les règles habituelles de concentration, de portée et d'armures maîtrisées. Sauf indication, elles exigent une action, de la voix, des gestes et une main libre ; les techniques explicitement liées à une arme, un bouclier ou au chant ne demandent pas de main libre. Les pouvoirs passifs n'ont pas de coût implicite. Les techniques ne peuvent pas être remplacées comme des sorts de base."
+          "text": "Les techniques magiques de spécialisation sont acquises automatiquement au niveau indiqué, coûtent de 1 à 5 PM et ne constituent pas de nouveaux rangs de sorts. Elles utilisent le DD magique et les règles habituelles de concentration, de portée et d'armures maîtrisées. Sauf indication, elles exigent une action, de la voix, des gestes et une main libre ; les techniques explicitement liées à une arme, un bouclier ou au chant ne demandent pas de main libre. Les pouvoirs passifs n'ont pas de coût implicite. Les techniques ne peuvent pas être remplacées comme des sorts de base."
+        },
+        {
+          "type": "p",
+          "text": "Les PV temporaires (Chevalier blanc) absorbent les dégâts avant les PV réels, ne sont pas des soins et ne se cumulent pas : le personnage conserve la plus grande réserve. Une attaque est un jet contre DEF, même lorsqu'elle est réalisée par un serviteur. Les sorts et techniques de coût 5 PM ne sont pas automatiquement dissipés par une technique limitée à 4 PM."
         },
         {
           "type": "p",
@@ -1156,7 +1178,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Le jeu récompense l'aventure et non le nombre de créatures tuées. Le MJ attribue une étape de progression à tout le groupe après un objectif significatif : résoudre une enquête, obtenir un accord, explorer un lieu dangereux, sauver une communauté ou achever une partie importante de campagne. Deux étapes permettent de gagner un niveau. Le passage de niveau se fait entre deux scènes, généralement lors d'un repos sûr ; récupérez alors vos nouveaux PV et PM maximum. Une fois le niveau 5 atteint, choisissez votre spécialisation ; la progression continue du niveau 6 au niveau 12."
+          "text": "Le jeu récompense l'aventure et non le nombre de créatures tuées. Le MJ attribue une étape de progression à tout le groupe après un objectif significatif : résoudre une enquête, obtenir un accord, explorer un lieu dangereux, sauver une communauté ou achever une partie importante de campagne. Deux étapes permettent de gagner un niveau. Le passage de niveau se fait entre deux scènes, généralement lors d'un repos sûr ; récupérez alors vos nouveaux PV et PM maximum. Une fois le niveau 5 atteint, choisissez votre spécialisation ; la progression continue du niveau 6 au niveau 12. Une fois le niveau 12 atteint, choisissez une voie supérieure, du niveau 13 au niveau 15."
         },
         {
           "type": "table",
@@ -1224,20 +1246,35 @@
             [
               12,
               22,
-              "+2 points, maîtrise +6, capacité de spécialisation ; +1 caractéristique (max. +4)"
+              "+2 points, maîtrise +6, capacité de spécialisation ; +1 caractéristique (max. +4) ; accès à une spécialisation supérieure"
+            ],
+            [
+              13,
+              24,
+              "+2 points, maîtrise +6, capacité de spécialisation supérieure"
+            ],
+            [
+              14,
+              26,
+              "+2 points, maîtrise +7, capacité de spécialisation supérieure"
+            ],
+            [
+              15,
+              28,
+              "+2 points, maîtrise +7, capacité de spécialisation supérieure"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Au niveau 6, choisissez une seule classe complémentaire parmi les quatre rattachées à votre classe principale. Aucun autre prérequis, alignement ni paiement n'est imposé. Le niveau du personnage reste le niveau total ; il ne revient pas à 1. Toutes les capacités, maîtrises, caractéristiques, sorts et compétences des niveaux 1 à 5 restent acquis. Le choix est définitif dans les règles de base (le MJ peut accepter une réorientation entre campagnes). Aucun multiclassage entre classes principales ou spécialisations."
+          "text": "Au niveau 6, choisissez une seule classe complémentaire parmi les quatre rattachées à votre classe principale. Aucun autre prérequis, alignement ni paiement n'est imposé. Le niveau du personnage reste le niveau total ; il ne revient pas à 1. Toutes les capacités, maîtrises, caractéristiques, sorts et compétences des niveaux 1 à 5 restent acquis. Le choix est définitif dans les règles de base (le MJ peut accepter une réorientation entre campagnes). Une seconde spécialisation, uniquement parmi les deux voies supérieures de la première, est choisie au niveau 13. Aucun multiclassage entre voies parallèles."
         },
         {
           "type": "specialty-summary"
         },
         {
           "type": "p",
-          "text": "Du niveau 6 au niveau 12, conservez le gain de PV de votre classe principale (minimum 1 PV par niveau), gagnez 2 points de compétence par niveau, et appliquez les plafonds du tableau général. Aux niveaux 8 et 12, augmentez une caractéristique de 1 (maximum +4). Une capacité de spécialisation est gagnée à chacun des sept niveaux. Les compétences conseillées ne donnent pas de points gratuits."
+          "text": "Du niveau 6 au niveau 15, conservez le gain de PV de votre classe principale (minimum 1 PV par niveau), gagnez 2 points de compétence par niveau, et appliquez les plafonds du tableau général. Aux niveaux 8 et 12, augmentez une caractéristique de 1 (maximum +4). Une capacité de spécialisation est gagnée à chaque niveau de 6 à 15 : sept capacités complémentaires puis trois supérieures. Les compétences conseillées ne donnent pas de points gratuits."
         },
         {
           "type": "p",
@@ -1251,6 +1288,26 @@
           "type": "note",
           "title": "Exemple de passage au niveau 6",
           "text": "Un guerrier de niveau 5 avec CON +2 et SAG +1 devient Paladin. Il conserve ses cinq capacités de guerrier, gagne 6 PV (4 + 2), 2 points de compétence (16 au total), 5 PM (4 + SAG) et Châtiment du serment. Sa maîtrise reste +4. Au niveau 7, il gagne 6 PV, 1 PM et Main bienveillante."
+        },
+        {
+          "type": "advanced-summary"
+        },
+        {
+          "type": "p",
+          "text": "Spécialisations supérieures : à partir du niveau 13, conservez toutes les capacités des niveaux 1 à 12, les maîtrises, les gains de PV de la classe principale et la progression de mana déjà acquise (+2 PM par niveau pour Mage et Prêtre, +1 pour Paladin, Chevalier noir et Barde). Les autres voies restent sans mana. Le niveau maximal est 15. Il n'y a pas de hausse de caractéristique après le niveau 12 dans cette version."
+        },
+        {
+          "type": "p",
+          "text": "Serviteurs avancés : une seule créature invoquée et contrôlée par personnage à la fois, toutes invocations magiques confondues ; en invoquer une autre met fin à la précédente. Le serviteur agit immédiatement après son invocateur et peut se déplacer selon ses instructions. L'invocateur dépense son action pour commander une attaque ou une tâche ; sans ordre, le serviteur esquive. Il ne dispose pas de réaction. Une capacité autorisant explicitement un ordre gratuit remplace cette dépense, sans créer un tour ou une seconde attaque. À 0 PV ou à la fin de l'effet, il disparaît. Ses statistiques figurent dans sa fiche ; il utilise le bonus d'attaque indiqué et n'ajoute pas d'autre maîtrise. Les limites de portée et d'espace libre s'appliquent ; les invocations ne remplacent pas les divinités elles-mêmes. Un compagnon animal n'est pas une invocation magique."
+        },
+        {
+          "type": "p",
+          "text": "Les techniques supérieures suivent les mêmes règles que les autres capacités. Les améliorations d'une capacité remplacent son ancienne valeur au lieu de l'ajouter, sauf indication explicite. Les dégâts bonus d'une attaque doublent leurs dés en cas de critique ; les dégâts indépendants résolus par sauvegarde ne peuvent pas être critiques. Les effets et résistances identiques ne se cumulent pas."
+        },
+        {
+          "type": "note",
+          "title": "Exemple de passage au niveau 13",
+          "text": "Un Mage d'eau de niveau 12 choisit Mage de glace au niveau 13. Il conserve son grimoire et ses sept capacités de Mage d'eau, gagne 3 + CON PV (minimum 1), 2 PM, 2 points de compétence (30 au total), et Froid mordant. Sa maîtrise reste +6 ; le plafond de rang passe à 7."
         }
       ]
     },
@@ -1328,6 +1385,10 @@
         {
           "type": "p",
           "text": "Aux niveaux 6 à 12, un adversaire avancé peut avoir DEF 17–19, 70–100 PV, attaque +7 à +9 et dégâts 2d8 + 4 à 3d8 + 5. Adaptez au groupe et aux capacités de contrôle. Ces valeurs sont provisoires, pas un bestiaire définitif."
+        },
+        {
+          "type": "p",
+          "text": "Aux niveaux 13 à 15, prévoyez des enjeux multiples plutôt qu'une simple hausse des PV ennemis. À titre d'essai, un adversaire majeur peut avoir DEF 19–21, 100–160 PV, attaque +9 à +11 et dégâts 3d8 + 5. Adaptez au groupe et aux ressources restantes ; ces chiffres ne sont pas un bestiaire définitif."
         }
       ]
     },
@@ -1393,8 +1454,8 @@
         },
         {
           "type": "note",
-          "title": "Version 0.2 — à tester",
-          "text": "Toutes les valeurs chiffrées, les noms de monnaie, les sorts et capacités constituent une première proposition de système. Les seize spécialisations sont définies jusqu'au niveau 12 ; leur équilibrage doit être testé. Les peuples jouables, les cultes détaillés, les objets magiques et le bestiaire définitif seront développés séparément. Les premières parties permettront d'ajuster l'équilibrage des classes et la difficulté."
+          "title": "Version 0.3 — à tester",
+          "text": "Toutes les valeurs chiffrées, les noms de monnaie, les sorts et capacités constituent une première proposition de système. Les 16 spécialisations complémentaires et 32 supérieures sont définies jusqu'au niveau 15 ; leur équilibrage doit être testé. Les peuples jouables, les cultes détaillés, les objets magiques et le bestiaire définitif seront développés séparément. Les premières parties permettront d'ajuster l'équilibrage des classes et la difficulté."
         }
       ]
     }
