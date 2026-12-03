@@ -70,3 +70,7 @@
   }else item.prepend(img);
  }
 })();
+
+/* Portraits des figures illustres : le sprite est visible sans JavaScript.
+   Les originaux individuels le remplacent quand ils sont présents. */
+(()=>{const cache=new Map();const load=path=>{if(!cache.has(path))cache.set(path,new Promise((resolve,reject)=>{const probe=new Image();probe.onload=()=>resolve(path);probe.onerror=reject;probe.src=path;}));return cache.get(path);};const show=img=>load(img.dataset.personOriginal).then(src=>{img.src=src;img.hidden=false;}).catch(()=>{});const imgs=document.querySelectorAll("img[data-person-original]");if("IntersectionObserver" in window){const obs=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){obs.unobserve(entry.target);show(entry.target.querySelector("img[data-person-original]"));}}},{rootMargin:"300px"});for(const img of imgs)obs.observe(img.parentElement);}else for(const img of imgs)show(img);})();

@@ -1,0 +1,532 @@
+[
+  {
+    "id": "gardell",
+    "name": "Gardell",
+    "title": "Le barde aux mille publics",
+    "category": "Art et célébrité",
+    "summary": "Le barde le plus célèbre du royaume. Talent immense, ego tout aussi considérable et succès dans les grandes villes d’Arthesya.",
+    "facts": [
+      [
+        "Profession",
+        "Barde et artiste itinérant"
+      ],
+      [
+        "Réputation",
+        "Adulé, réputé vaniteux"
+      ],
+      [
+        "Notoriété",
+        "Dans tout le royaume"
+      ]
+    ],
+    "places": [
+      "ville-royaume-1",
+      "baronnie-azar-phu-den",
+      "baronnie-furul"
+    ],
+    "classes": [
+      "barde"
+    ],
+    "sections": [
+      [
+        "Un nom que tout le royaume connaît",
+        [
+          "Il est des bardes que l’on écoute pour passer une soirée, et il y a Gardell, dont le nom suffit à transformer une soirée ordinaire en événement. Aucun autre artiste ne jouit d’une renommée comparable dans le royaume.",
+          "Des places marchandes aux salles de réception des grandes cités, sa présence attire autant les curieux que les admirateurs convaincus. Même ceux qui n’ont jamais assisté à l’un de ses spectacles connaissent sa réputation.",
+          "Gardell chante, raconte et transforme les récits qu’il recueille en véritables représentations. Il sait donner du relief aux exploits ordinaires et rendre mémorable une histoire que son public croyait déjà connaître.",
+          "Ses représentations sont des événements sociaux : artisans, marchands, voyageurs et nobles s’y côtoient, parfois pour la seule satisfaction de pouvoir dire qu’ils y étaient.",
+          "Il ne faut pas confondre la popularité de ses chansons avec une quelconque charge officielle. Gardell appartient d’abord au monde du spectacle, dont il est devenu la figure la plus visible."
+        ]
+      ],
+      [
+        "Le talent et la vanité",
+        [
+          "On dit volontiers que Gardell est imbu de lui-même. Ceux qui le défendent répondent que la certitude d’être exceptionnel fait précisément partie de son personnage de scène.",
+          "Il affectionne les étoffes élégantes, les entrées remarquées et les longues pauses avant les refrains attendus. Son art réside autant dans la maîtrise du silence que dans celle de la musique.",
+          "Un public difficile ne constitue pas pour lui une humiliation, mais un défi. Il peut redoubler d’efforts lorsqu’un spectateur demeure ostensiblement indifférent, surtout si la salle remarque cette résistance.",
+          "Le compliment qui le touche véritablement n’est pas toujours le plus bruyant : reconnaître la finesse d’un arrangement ou d’une improvisation peut valoir davantage qu’une ovation distraite.",
+          "Sa célébrité le rend cependant sensible à la comparaison. Évoquer un rival plus talentueux est probablement une manière de rendre la conversation particulièrement animée."
+        ]
+      ],
+      [
+        "Une voix qui traverse les baronnies",
+        [
+          "Gardell se produit dans les plus grandes villes d’Arthesya. Valdérive, avec sa cour et ses rassemblements, représente un cadre naturel pour les spectacles prestigieux auxquels son nom est associé.",
+          "Dans les cités marchandes de Fur’ul, le public peut attendre de lui des récits de voyages, de fortunes et d’aventures ; à Azar Phu Den, son tempérament s’accorde avec les festivités et les compétitions.",
+          "Ses chansons donnent aux événements une forme que l’on retient et que l’on répète. Une plaisanterie chantée devant des témoins peut parfois voyager plus loin qu’une proclamation écrite.",
+          "Cette circulation des récits fait de Gardell un personnage intéressant pour ceux qui cherchent à comprendre ce dont parle le royaume. Elle ne signifie pas qu’il connaît tous les secrets qu’on lui attribue.",
+          "Pour les autres bardes, il est à la fois un modèle et un encombrant point de comparaison : une référence dont chacun doit décider s’il veut imiter la manière ou inventer sa propre voix."
+        ]
+      ],
+      [
+        "Derrière les applaudissements",
+        [
+          "Les conversations à son sujet mêlent généralement admiration sincère et anecdotes de coulisses. Les récits de ses exigences, de ses caprices et de ses succès deviennent eux-mêmes une partie du spectacle.",
+          "On lui prête parfois le pouvoir de rendre célèbre une personne par une seule chanson, ou de ruiner sa réputation par quelques couplets. L’influence réelle d’un tel récit dépend évidemment du public qui le reprend.",
+          "Certains affirment qu’il dissimule des confidences de personnages importants dans ses textes ; d’autres estiment que les admirateurs cherchent simplement des significations cachées partout.",
+          "On ignore si la persona triomphante qu’il affiche correspond entièrement à l’homme lorsqu’il voyage loin des regards. Aucun récit ne permet de trancher cette question avec certitude.",
+          "Rencontrer Gardell, c’est donc rencontrer à la fois un artiste et une réputation. Ce qu’il choisit de montrer, ce qu’on raconte de lui et ce qu’il est véritablement ne se confondent pas nécessairement."
+        ]
+      ]
+    ],
+    "rumors": [
+      "Un spectacle privé lui aurait permis d’entendre une confidence embarrassante pour un puissant personnage. La confidence et son auteur restent inconnus.",
+      "Un autre barde prétend qu’un de ses refrains les plus célèbres provient d’une œuvre oubliée. L’accusation n’est pas établie.",
+      "Il se murmure qu’une ovation sincère l’intéresse davantage qu’une bourse bien remplie, mais nul ne s’accorde sur la question."
+    ],
+    "hooks": [
+      "Une chanson nouvelle semble relater des faits que les aventuriers croyaient secrets ; ils doivent découvrir de qui Gardell les tient.",
+      "Un organisateur charge le groupe de sauver une représentation menacée par un rival, une disparition ou un malentendu diplomatique.",
+      "Gardell promet d’immortaliser un exploit dont personne ne connaît encore la véritable issue. Il demande aux héros de l’accompagner pour recueillir un récit de première main."
+    ],
+    "portrait": "pnj/gardell.webp",
+    "preview": {
+      "column": 0,
+      "row": 0
+    }
+  },
+  {
+    "id": "pha-ku",
+    "name": "Pha Ku",
+    "title": "Le baron des jeux",
+    "category": "Noblesse et pouvoir",
+    "summary": "Baron d’Azar Phu Den, célèbre pour son goût passionné de la compétition, des défis et de l’amusement.",
+    "facts": [
+      [
+        "Titre",
+        "Baron d’Azar Phu Den"
+      ],
+      [
+        "Territoire",
+        "L’archipel des neuf îles"
+      ],
+      [
+        "Réputation",
+        "Passionné de jeux et de fêtes"
+      ]
+    ],
+    "places": [
+      "baronnie-azar-phu-den",
+      "archipel",
+      "ville-archipel-karnor",
+      "ville-archipel-vaeluna",
+      "ville-archipel-brisants",
+      "ville-archipel-aromai"
+    ],
+    "classes": [],
+    "sections": [
+      [
+        "Le visage d’Azar Phu Den",
+        [
+          "Pha Ku est le baron de l’archipel d’Azar Phu Den, ce territoire de neuf îles où les traditions maritimes, les fêtes et les compétitions occupent une place essentielle dans la vie quotidienne.",
+          "Dans le royaume, son nom évoque immédiatement les voiles colorées, les tribunes bruyantes, les repas interminables et la ferveur des insulaires lorsqu’un défi est lancé.",
+          "Contrairement à l’image austère que certains habitants du continent associent à la noblesse, Pha Ku est connu avant tout pour son appétit d’amusement.",
+          "Son tempérament semble refléter celui de sa baronnie : il apprécie le mouvement, les rencontres et les occasions de mesurer les talents des uns à ceux des autres.",
+          "Cette réputation ne doit pas faire oublier son titre. Derrière le personnage festif demeure un baron responsable d’un territoire dont les intérêts ne sont pas toujours ceux du continent."
+        ]
+      ],
+      [
+        "Le plaisir de la compétition",
+        [
+          "On le dit presque incapable de rester indifférent à une compétition. Régates, duels amicaux, épreuves d’adresse, jeux de force ou de stratégie sont autant d’occasions susceptibles de retenir son attention.",
+          "Il existe une différence importante, dans cette ambiance insulaire, entre aimer gagner et aimer l’épreuve elle-même. La réputation de Pha Ku tient surtout à sa fascination pour le défi.",
+          "Le challenger inattendu, celui qui ne dispose ni du meilleur navire ni de la plus belle armure, peut offrir un spectacle aussi intéressant qu’un champion reconnu.",
+          "Un tournoi est aussi l’occasion de présenter les usages d’une île aux autres. Les distinctions de rang deviennent parfois moins importantes le temps d’une épreuve disputée devant les habitants.",
+          "Lorsqu’une fête se termine, l’idée d’une revanche, d’une nouvelle règle ou d’une épreuve encore plus audacieuse est déjà propre à nourrir les conversations qui entourent le baron."
+        ]
+      ],
+      [
+        "Un pouvoir entre ports et arènes",
+        [
+          "Karnor et ses compétitions offrent un décor particulièrement naturel à un baron que la confrontation sportive passionne.",
+          "Vaeluna représente quant à elle l’atmosphère festive des ports où navigateurs, visiteurs et musiciens peuvent partager plusieurs jours de célébrations.",
+          "Port-des-Brisants rappelle l’autre visage de l’archipel : une culture de liberté maritime qui côtoie la piraterie et dont les tensions ne disparaissent pas pendant les fêtes.",
+          "Aro’Mai et les paysages plus retirés de certaines îles rappellent qu’Azar Phu Den ne se résume pas à ses arènes ; Pha Ku doit composer avec une diversité de communautés et de pratiques.",
+          "Le passage d’une île à l’autre offre de multiples occasions de rencontrer le baron ou ses représentants, sans qu’il soit nécessaire de fixer aujourd’hui un palais permanent ou une capitale insulaire."
+        ]
+      ],
+      [
+        "L’homme derrière le spectacle",
+        [
+          "Le goût du jeu peut être une qualité politique : un défi bien choisi peut rapprocher des adversaires, divertir une foule inquiète ou donner aux visiteurs une raison de s’intéresser aux îles.",
+          "Il peut également devenir un défaut si la recherche du spectacle prend le pas sur les besoins quotidiens des habitants. L’équilibre entre les deux reste une interrogation naturelle au sujet de Pha Ku.",
+          "Les insulaires ne forment pas une opinion uniforme : les concurrents, les familles de marins, les artisans et les victimes éventuelles de la piraterie n’attendent pas tous la même chose d’un baron.",
+          "Les histoires les plus extravagantes qui courent sur lui racontent souvent une épreuve rendue plus difficile au dernier instant, un pari improvisé ou une fête prolongée jusqu’au matin.",
+          "Son penchant pour la compétition est établi par sa réputation ; ses intentions politiques, sa fortune personnelle, sa famille et sa manière exacte de traiter la piraterie demeurent à préciser."
+        ]
+      ]
+    ],
+    "rumors": [
+      "Pha Ku aurait accepté de participer lui-même à une épreuve alors qu’il n’était censé que remettre le prix.",
+      "Un vainqueur insolent aurait reçu davantage d’égards qu’un concurrent de haut rang. On raconte plusieurs versions incompatibles de l’incident.",
+      "Certains assurent qu’un défi est le moyen le plus sûr d’obtenir une audience. Il serait imprudent de prendre cette histoire pour une règle officielle."
+    ],
+    "hooks": [
+      "Un tournoi organisé à Karnor est menacé par une contestation du résultat ; Pha Ku attend une résolution qui ne gâche pas la fête.",
+      "Une régate emprunte un chenal contesté par des équipages de Port-des-Brisants. Les héros doivent empêcher le défi de dégénérer.",
+      "Un prétendant au titre de champion propose une épreuve insolite dont le prix serait une audience personnelle avec le baron."
+    ],
+    "portrait": "pnj/pha-ku.webp",
+    "preview": {
+      "column": 1,
+      "row": 0
+    }
+  },
+  {
+    "id": "leandre-iv",
+    "name": "Léandre IV",
+    "title": "Le roi que le temps semble épargner",
+    "category": "Couronne",
+    "summary": "Souverain d’Arthesya, âgé de 103 ans. Sa vigueur extraordinaire alimente les rumeurs d’immortalité.",
+    "facts": [
+      [
+        "Titre",
+        "Roi d’Arthesya"
+      ],
+      [
+        "Âge",
+        "103 ans"
+      ],
+      [
+        "Siège de la Couronne",
+        "Valdérive"
+      ],
+      [
+        "Immortalité",
+        "Rumeur non confirmée"
+      ]
+    ],
+    "places": [
+      "royaume",
+      "baronnie-valderive",
+      "ville-royaume-1"
+    ],
+    "classes": [],
+    "sections": [
+      [
+        "Le souverain du royaume",
+        [
+          "Léandre IV est le roi d’Arthesya. À l’âge de cent trois ans, il demeure une figure centrale du royaume et de l’ordre politique qui relie ses sept baronnies.",
+          "Son âge est connu, commenté et répété bien au-delà des murs de Valdérive. Il frappe l’imagination d’un peuple pour lequel une vie aussi longue relève déjà de l’exception.",
+          "Plus étonnant encore que ses cent trois années est l’impression que le temps n’exerce pas sur lui toute la puissance qu’on lui connaît chez les autres hommes.",
+          "Ceux qui parlent de Léandre IV décrivent un souverain d’une vigueur singulière. Les marques visibles de l’âge ne suffisent pas à rendre compte de son endurance et de sa présence.",
+          "Le portrait public du roi, solennel et presque intemporel, est inséparable du fief royal de Valdérive, capitale située à proximité des sources de l’Auréance et de la Sélorne."
+        ]
+      ],
+      [
+        "Le poids des décennies",
+        [
+          "Il y a cinquante ans, Arthesya et les royaumes gobelins étaient engagés dans la Grande Guerre. Léandre IV avait alors environ cinquante-trois ans.",
+          "Ce simple calcul suffit à rappeler que le roi appartient à une génération ayant vécu cette période ; il ne permet toutefois pas d’affirmer quand il est monté sur le trône ni le rôle précis qu’il a joué dans le conflit.",
+          "Une personne aussi âgée peut être un témoin précieux des changements du royaume, des transformations des villes et de l’évolution des rapports entre les baronnies.",
+          "Sa parole peut donc susciter une attention particulière lorsqu’elle concerne un passé dont les témoignages se raréfient. Les archives et les souvenirs personnels demeurent néanmoins deux types de sources différents.",
+          "Pour les générations plus jeunes, l’existence même d’un roi centenaire rend la question du changement politique très abstraite : le souverain paraît parfois plus durable que les projets bâtis autour de lui."
+        ]
+      ],
+      [
+        "L’énigme de sa longévité",
+        [
+          "Le surnom officieux de roi immortel ne procède pas d’un titre royal, mais d’une rumeur tenace. L’extraordinaire longévité de Léandre IV nourrit des hypothèses auxquelles aucun témoignage incontestable n’a donné raison.",
+          "Les uns imaginent une affinité ancienne avec la magie ; les autres attribuent son état à une constitution exceptionnelle, à un secret médical ou à une tradition oubliée.",
+          "Dans les discussions savantes, notamment celles que pourrait susciter une telle énigme à Ferenyl, ces hypothèses seraient des questions de recherche, non des explications déjà acquises.",
+          "Il serait donc prématuré de parler de pacte, de sortilège ou d’élixir comme d’un fait historique. Rien ne démontre à ce jour que le roi soit réellement incapable de mourir.",
+          "L’incertitude elle-même donne au personnage une aura particulière. Ceux qui l’admirent y voient un prodige ; d’autres pourraient y voir un sujet d’inquiétude ou de convoitise."
+        ]
+      ],
+      [
+        "La Couronne et son avenir",
+        [
+          "Le roi est à la fois un homme et le détenteur d’une institution qui ne se confond pas avec sa personne. Sa présence exceptionnelle rend la distinction entre la permanence de l’un et celle de l’autre particulièrement délicate.",
+          "Dans un royaume de baronnies aux identités marquées, l’avenir de la Couronne est un sujet susceptible d’intéresser aussi bien les représentants des territoires que les habitants ordinaires.",
+          "Les rumeurs qui prêtent des ambitions royales à Erendyas, baron de Fur’ul, illustrent la manière dont la puissance d’un grand seigneur peut être interprétée à la lumière d’un avenir incertain.",
+          "Ces rumeurs ne constituent pas une preuve de complot ni une description des rapports privés entre Léandre IV et Erendyas. Les règles de succession, les héritiers et les alliances de la famille royale restent à définir.",
+          "Le roi sans âge demeure ainsi l’une des grandes énigmes d’Arthesya. Sa longévité est un fait extraordinaire ; son immortalité et le sens qu’elle pourrait donner à l’histoire du royaume demeurent des mystères."
+        ]
+      ]
+    ],
+    "rumors": [
+      "Des visiteurs prétendent l’avoir vu soutenir une longue audience sans montrer la moindre fatigue ; leurs récits peuvent être embellis.",
+      "Une hypothèse évoque une ancienne connaissance des mages. Aucun lien avec un rituel précis n’est établi.",
+      "Des spéculations circulent sur l’avenir de la Couronne. Aucune succession ni abdication imminente n’est confirmée."
+    ],
+    "hooks": [
+      "Deux documents authentiques séparés de plusieurs décennies semblent raconter une scène royale étrangement semblable ; le groupe doit établir leur contexte.",
+      "Un érudit demande aux héros de retrouver un témoignage ancien sur Léandre IV sans attirer l’attention de ceux qui exploitent les rumeurs.",
+      "Lors d’une visite à Valdérive, une indiscrétion sur la longévité royale déclenche une querelle entre savants, courtisans et témoins."
+    ],
+    "portrait": "pnj/leandre-iv.webp",
+    "preview": {
+      "column": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "geremaron",
+    "name": "Geremaron",
+    "title": "Le forgeron de légende",
+    "category": "Artisanat et mystères",
+    "summary": "Un artisan légendaire que l’on dit parfois présent au cœur de la Sylve Noire. Rares sont ceux qui ont obtenu une arme de sa fabrication.",
+    "facts": [
+      [
+        "Profession",
+        "Forgeron"
+      ],
+      [
+        "Lieu supposé",
+        "La Sylve Noire"
+      ],
+      [
+        "Réputation",
+        "Armes d’une rareté exceptionnelle"
+      ],
+      [
+        "Atelier permanent",
+        "Non localisé"
+      ]
+    ],
+    "places": [
+      "sylve-noire",
+      "baronnie-col",
+      "monts-infinis"
+    ],
+    "classes": [
+      "forgerfer",
+      "maitre-d-arme"
+    ],
+    "sections": [
+      [
+        "La légende du métal",
+        [
+          "Geremaron est un nom qui se prononce avec une attention particulière parmi les amateurs d’armes. À la différence d’un artisan ordinaire, sa réputation ne s’appuie pas sur l’abondance de ses productions, mais sur leur extrême rareté.",
+          "Il est considéré comme un forgeron légendaire, dont les créations ne sont accessibles qu’à un nombre très restreint de personnes.",
+          "Des combattants peuvent parler pendant des heures d’une arme qu’ils attribuent à Geremaron sans jamais avoir eu l’occasion d’en tenir une entre leurs mains.",
+          "Une telle renommée dépasse la simple question de l’efficacité d’une lame. Posséder une de ses créations représente, dans les récits, l’accès à une œuvre dont la fabrication suscite admiration et interrogation.",
+          "Le nombre exact de ses œuvres, leurs noms, leurs propriétaires et leurs propriétés ne sont pas établis. Il serait donc imprudent de déclarer qu’un objet est de Geremaron sur la seule foi de son prix ou de son apparence."
+        ]
+      ],
+      [
+        "Dans les profondeurs de la Sylve Noire",
+        [
+          "La Sylve Noire est une vaste forêt orientale du royaume, située en deçà des Monts Infinis. C’est dans ce territoire, associé à la rudesse du Col, que les récits situent parfois Geremaron.",
+          "Le mot parfois est essentiel : aucun emplacement stable, aucun itinéraire garanti et aucune adresse d’atelier ne sont connus de manière certaine.",
+          "On imagine aisément le contraste entre la pénombre des arbres et la lumière d’un foyer de forge. Cette image appartient déjà à la puissance évocatrice de sa légende.",
+          "Un promeneur qui aperçoit une fumée, entend un marteau ou découvre une clairière dégagée n’a pas pour autant trouvé Geremaron. La forêt peut abriter bien d’autres activités.",
+          "Les aventuriers qui souhaitent le rencontrer peuvent devoir obtenir l’aide de forestiers, recouper des indications et comprendre pourquoi des témoignages provenant d’un même secteur ne concordent pas."
+        ]
+      ],
+      [
+        "Des armes qui échappent au marché",
+        [
+          "Les rares créations qu’on lui attribue intéressent tout particulièrement les maîtres d’armes et les connaisseurs du travail du métal.",
+          "Une pièce de qualité exceptionnelle se reconnaît parfois à son équilibre, à la précision de ses assemblages ou à des détails invisibles au premier regard ; ces qualités ne suffisent pas à établir l’identité de son fabricant.",
+          "L’attrait de Geremaron suscite naturellement le risque des fausses attributions. Un marchand peut avoir intérêt à raconter une belle histoire sur une lame parfaitement ordinaire.",
+          "Le monde de la forge, particulièrement important dans une baronnie où le travail est une valeur essentielle, offre un contexte favorable à la transmission de récits techniques et de traditions artisanales.",
+          "Les qualités magiques éventuelles de ses armes restent inconnues. Une création de Geremaron n’est donc pas automatiquement un objet magique, invincible ou pourvu d’un bonus particulier dans les règles du jeu."
+        ]
+      ],
+      [
+        "Un artisan que personne ne possède",
+        [
+          "Les récits divergent sur les raisons pour lesquelles si peu de gens ont eu accès à ses œuvres. Certains parlent d’exigences de fabrication, d’autres de choix personnels ou de circonstances impossibles à reproduire.",
+          "Il est tentant de supposer qu’il choisit ses clients selon une épreuve morale ou martiale ; cette idée appartient pour le moment au domaine des histoires racontées à son sujet.",
+          "On ignore aussi si sa présence occasionnelle dans la Sylve Noire répond à un besoin technique, à une préférence personnelle ou à une raison dont les témoins ne savent rien.",
+          "Une rencontre avec Geremaron peut être plus précieuse qu’une simple transaction. Comprendre sa pratique, observer sa manière de travailler ou obtenir une réponse à une question peut constituer une aventure en soi.",
+          "Le forgeron demeure avant tout un homme dont le talent a fait naître une légende. Il reste à découvrir ce que cette légende doit à la réalité et ce qu’elle doit aux aspirations de ceux qui cherchent ses armes."
+        ]
+      ]
+    ],
+    "rumors": [
+      "Un forestier aurait entendu le martèlement d’une forge dans une clairière alors qu’aucun atelier ne figurait sur sa carte.",
+      "Une lame attribuée à Geremaron serait conservée loin du Col. Son authenticité, son propriétaire et ses propriétés restent à vérifier.",
+      "Certains pensent qu’il refuse de travailler pour les plus riches s’ils ne savent pas expliquer à quoi leur arme doit servir."
+    ],
+    "hooks": [
+      "Un collectionneur rémunère le groupe pour vérifier l’origine d’une arme réputée être de Geremaron, sans demander de la dérober.",
+      "Une série de témoignages contradictoires guide les aventuriers à travers la Sylve Noire jusqu’à un lieu dont ils doivent comprendre la véritable fonction.",
+      "Un artisan du Col a besoin de retrouver une technique perdue ; une rencontre avec le forgeron pourrait résoudre son problème, mais rien ne garantit son aide."
+    ],
+    "portrait": "pnj/geremaron.webp",
+    "preview": {
+      "column": 0,
+      "row": 1
+    }
+  },
+  {
+    "id": "murdril",
+    "name": "Murdril",
+    "title": "Le baron des terres rudes",
+    "category": "Noblesse et pouvoir",
+    "summary": "Baron du Col, austère et bonhomme, apprécié de ses concitoyens pour son caractère raisonnable et son peu de goût du faste.",
+    "facts": [
+      [
+        "Titre",
+        "Baron du Col"
+      ],
+      [
+        "Territoire",
+        "Frontière orientale"
+      ],
+      [
+        "Caractère",
+        "Austère, bonhomme, raisonnable"
+      ],
+      [
+        "Réputation",
+        "Apprécié de ses concitoyens"
+      ]
+    ],
+    "places": [
+      "baronnie-col",
+      "monts-infinis",
+      "passage-nord",
+      "fort-veille",
+      "sylve-noire"
+    ],
+    "classes": [],
+    "sections": [
+      [
+        "Un homme du Col",
+        [
+          "Murdril est le baron du Col, la grande baronnie orientale qui longe les Monts Infinis. Son caractère est souvent présenté comme le reflet des terres qu’il gouverne.",
+          "Dans cette région où les reliefs rendent les déplacements difficiles et où la proximité de la frontière marque les esprits, le travail est une valeur primordiale.",
+          "Le baron partage cette image d’austérité, non pas comme une recherche de dureté pour elle-même, mais comme une disposition à regarder les réalités avant les apparences.",
+          "Ses concitoyens l’apprécient, et sa réputation de bonhomie tempère l’idée que l’on pourrait se faire d’un noble habitué aux difficultés de la vie orientale.",
+          "Il est peu accoutumé au faste. Les ornements de sa charge ne constituent pas, à eux seuls, ce par quoi ses habitants semblent mesurer sa valeur."
+        ]
+      ],
+      [
+        "La raison plutôt que l’éclat",
+        [
+          "Murdril est décrit comme un homme raisonnable. Dans les conversations à son sujet, ce qualificatif revient plus naturellement que ceux de conquérant, de grand orateur ou de prince des fêtes.",
+          "Pour des habitants qui doivent tenir compte des saisons, du terrain et des ressources disponibles, une décision réalisable peut compter davantage qu’une promesse spectaculaire.",
+          "On pourrait donc s’attendre à ce qu’une demande concrète, formulée avec des éléments vérifiables, retienne mieux son attention qu’un long discours destiné à flatter sa dignité.",
+          "Sa bonhomie ne doit cependant pas être confondue avec une absence d’autorité. Un seigneur apprécié peut conserver un jugement sévère lorsque les intérêts de son territoire l’exigent.",
+          "Le contraste entre la simplicité qu’on lui prête et la solennité de sa fonction offre de nombreuses occasions de montrer sa personnalité, particulièrement lorsque les exigences du protocole le placent hors de son élément."
+        ]
+      ],
+      [
+        "La frontière et ses habitants",
+        [
+          "Les Monts Infinis constituent la limite orientale du monde connu. Le Col se trouve au contact de cette chaîne imposante, qui représente une difficulté quotidienne autant qu’une frontière politique.",
+          "Le passage septentrional vers les territoires gobelins donne à la région une importance particulière dans la géographie du royaume.",
+          "Il y a cinquante ans, la Grande Guerre a opposé Arthesya aux royaumes gobelins. Les habitants du Col sont naturellement concernés par la mémoire de cette frontière, même si les détails du conflit restent à établir.",
+          "Les préoccupations de la baronnie peuvent ainsi concerner aussi bien le ravitaillement et l’état des chemins que les échanges avec les territoires intérieurs ou les problèmes de surveillance.",
+          "Fort Veille, la Sylve Noire et les autres lieux orientaux donnent des cadres possibles aux missions liées au Col, sans que Murdril soit nécessairement présent lui-même à chacun de ces endroits."
+        ]
+      ],
+      [
+        "Une autorité fondée sur l’estime",
+        [
+          "Il n’est pas nécessaire que tous ses habitants pensent de la même façon pour que Murdril bénéficie d’une estime générale. Celle-ci se distingue de l’adulation qui entoure une célébrité ou un seigneur particulièrement brillant.",
+          "Dans un portrait du baron, un échange avec un artisan ou une discussion sur un problème matériel peuvent avoir davantage de valeur narrative qu’une scène de banquet aux ornements innombrables.",
+          "Sa capacité supposée à parler sans détour peut rassurer les visiteurs, mais aussi les mettre mal à l’aise s’ils attendent les formules polies des cours les plus raffinées.",
+          "On ne connaît pas encore ses relations privées avec Léandre IV, Pha Ku ou Erendyas. Son caractère raisonnable ne préjuge ni de ses alliances ni de ses positions sur l’avenir du royaume.",
+          "Murdril incarne une noblesse dont le prestige repose moins sur ce qu’elle montre que sur ce que ses concitoyens attendent d’elle : une autorité compréhensible, ferme lorsque nécessaire et proche des réalités du territoire."
+        ]
+      ]
+    ],
+    "rumors": [
+      "On raconte qu’il lui arrive de préférer la compagnie de travailleurs à celle d’invités venus spécialement pour une cérémonie.",
+      "Il aurait un jour renoncé à une décoration coûteuse au profit d’un aménagement utile à la baronnie. L’anecdote n’est pas documentée.",
+      "Des témoins prétendent qu’il supporte mal les discours interminables ; ses réactions véritables restent à découvrir."
+    ],
+    "hooks": [
+      "Un village oriental ne parvient plus à acheminer ses ressources ; Murdril demande une solution durable et refuse de se contenter d’une démonstration héroïque.",
+      "Deux groupes se disputent l’usage d’un chemin de montagne. Les aventuriers doivent présenter au baron des faits solides et un compromis raisonnable.",
+      "Une délégation du continent attend un accueil fastueux, tandis qu’une urgence locale réclame des moyens : le groupe peut faciliter une rencontre sans humilier les invités."
+    ],
+    "portrait": "pnj/murdril.webp",
+    "preview": {
+      "column": 1,
+      "row": 1
+    }
+  },
+  {
+    "id": "erendyas",
+    "name": "Erendyas",
+    "title": "Le seigneur que l’on remarque",
+    "category": "Noblesse et pouvoir",
+    "summary": "Baron de Fur’ul, riche, puissant et largement aimé. On lui prête des ambitions sur le trône, qu’il ne reconnaît jamais.",
+    "facts": [
+      [
+        "Titre",
+        "Baron de Fur’ul"
+      ],
+      [
+        "Territoire",
+        "Centre du royaume"
+      ],
+      [
+        "Réputation",
+        "Riche, puissant, aimé"
+      ],
+      [
+        "Ambition royale",
+        "Rumeur, jamais reconnue"
+      ]
+    ],
+    "places": [
+      "baronnie-furul",
+      "royaume",
+      "ville-royaume-1"
+    ],
+    "classes": [],
+    "sections": [
+      [
+        "Le baron de la plus grande baronnie",
+        [
+          "Erendyas est le baron de Fur’ul, la plus vaste des sept baronnies d’Arthesya, qui occupe une grande partie du centre du royaume.",
+          "Fur’ul est associée aux échanges, aux routes et à la prospérité. Dans cet environnement, la fortune personnelle et l’influence d’un seigneur peuvent prendre une dimension qui dépasse les limites de ses domaines.",
+          "Erendyas est justement décrit comme riche et puissant, mais cette seule description n’explique pas la place qu’il occupe dans l’imaginaire politique du royaume.",
+          "Il est aussi un homme remarqué et remarquable. Sa présence attire les regards, sa réputation le précède et l’importance que l’on prête à ses paroles augmente avec l’attention qu’il suscite.",
+          "Les voyageurs qui traversent la baronnie peuvent entendre parler de lui dans des contextes très différents, de la conversation commerciale aux discussions plus politiques, sans que chacun dispose d’informations de première main."
+        ]
+      ],
+      [
+        "La popularité comme force",
+        [
+          "Erendyas bénéficie d’une réputation d’homme aimé, et sa popularité fait partie intégrante de son pouvoir. Il n’est pas uniquement redouté pour sa fortune ou respecté pour son titre.",
+          "Dans une baronnie traversée par les échanges, une bonne réputation peut circuler avec les marchands, les voyageurs, les représentants et les nouvelles qui passent d’une ville à l’autre.",
+          "Son aisance et son élégance supposées contrastent volontiers avec l’austérité de Murdril ou le tempérament festif de Pha Ku. Ces différences de style n’établissent cependant aucune rivalité personnelle entre eux.",
+          "Un geste de courtoisie, une réception bien conduite ou la reconnaissance publique d’un interlocuteur sont autant de moyens plausibles par lesquels un homme remarquable peut donner à chacun le sentiment d’avoir été entendu.",
+          "Le fait qu’il soit aimé n’autorise pas à considérer tous ses sujets comme des partisans aveugles. Une réputation favorable n’abolit ni la diversité des intérêts ni les désaccords ordinaires d’un grand territoire."
+        ]
+      ],
+      [
+        "L’ombre du trône",
+        [
+          "À la fortune et au prestige d’Erendyas s’ajoute une rumeur qui nourrit les conversations : certains lui prêtent des ambitions sur le trône d’Arthesya.",
+          "Cette hypothèse prend un relief particulier dans un royaume gouverné par Léandre IV, un roi âgé de cent trois ans dont la longévité semble défier les attentes habituelles.",
+          "On imagine aisément pourquoi la puissance d’un baron aussi populaire peut donner lieu à des spéculations. Cela ne constitue pourtant ni un témoignage de complot, ni une preuve de prétention juridique à la Couronne.",
+          "Erendyas ne reconnaît évidemment pas les ambitions qu’on lui attribue. Ses dénégations doivent être rapportées comme telles, sans transformer automatiquement leur existence en confirmation de la rumeur.",
+          "Rien n’établit encore s’il souhaite réellement devenir roi, s’il profite d’une réputation entretenue par d’autres, ou si des adversaires utilisent ces bruits pour fragiliser sa position."
+        ]
+      ],
+      [
+        "Un personnage aux nombreuses lectures",
+        [
+          "Pour un observateur de la vie du royaume, Erendyas est intéressant parce que chacune de ses qualités peut recevoir plusieurs interprétations : la générosité, le charme et la puissance peuvent être sincères, stratégiques, ou les deux à la fois.",
+          "Sa richesse est également une ressource narrative. Elle peut attirer des demandeurs, des partenaires, des aventuriers à la recherche d’un patronage ou des personnes désireuses de vérifier des allégations.",
+          "Le groupe peut le rencontrer par l’intermédiaire d’affaires commerciales, d’une réception, d’une ambassade ou d’une mission concernant les routes de Fur’ul, sans devoir immédiatement entrer dans une intrigue de succession.",
+          "Les relations exactes entre Erendyas et les autres barons, ses alliances familiales, ses éventuels droits à la Couronne et les projets qu’il nourrit en privé restent à définir.",
+          "Erendyas demeure ainsi une figure de prestige et d’ambiguïté. On sait qu’il est riche, puissant et aimé ; on parle de ses ambitions royales, mais ce qu’il souhaite réellement reste une question ouverte."
+        ]
+      ]
+    ],
+    "rumors": [
+      "Certains courtisans verraient dans chacune de ses apparitions publiques une manière de construire sa stature royale.",
+      "Des admirateurs disent qu’il ferait un excellent souverain, sans que cette opinion prouve qu’il la partage.",
+      "On prétend que ses dénégations sont préparées avec un soin extrême. Il peut aussi simplement vouloir empêcher que la rumeur devienne une affaire politique."
+    ],
+    "hooks": [
+      "Un document prétend révéler un projet royal d’Erendyas ; les héros doivent vérifier sa provenance avant qu’il ne circule à Valdérive.",
+      "Deux groupes souhaitent obtenir l’appui du baron à une initiative commerciale et interprètent les mêmes paroles de manière opposée.",
+      "Lors d’une réception, un compliment imprudent sur son avenir politique crée un incident que les aventuriers doivent désamorcer sans présumer de ses véritables intentions."
+    ],
+    "portrait": "pnj/erendyas.webp",
+    "preview": {
+      "column": 2,
+      "row": 1
+    }
+  }
+]
