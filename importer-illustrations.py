@@ -16,8 +16,14 @@ for c in world["classes"] + system["complementaryClasses"] + system["advancedCla
     if c.get("illustration"):
         assert c["illustration"].startswith("/assets/illustrations/")
         expected.add(c["illustration"].removeprefix("/assets/illustrations/"))
+# Full-size portraits are optional until their archive is committed.
+people_file = ROOT / "donnees/personnages-illustres.json"
+optional = set()
+if people_file.is_file():
+    optional.update(p["portrait"] for p in json.loads(people_file.read_text(encoding="utf-8")))
+allowed = expected | optional
 safe = re.compile(r"(?:(?:classes|scenes|details|lieux|pnj)/)?[a-z0-9-]+\.webp")
-assert all(safe.fullmatch(rel) for rel in expected), "Unsafe path"
+assert all(safe.fullmatch(rel) for rel in allowed), "Unsafe path"
 archives = [ROOT / "public/assets/ARTHESYA_illustrations_site.zip"] + sorted((ROOT / "public/assets/illustrations-v5").glob("*.zip"))
 validated = {}
 for path in archives:
@@ -31,7 +37,7 @@ for path in archives:
             if not info.filename.startswith(PREFIX):
                 continue
             rel = info.filename.removeprefix(PREFIX)
-            if rel not in expected:
+            if rel not in allowed:
                 continue
             if info.file_size > 8 * 1024 * 1024:
                 raise SystemExit("Image too large: " + rel)
@@ -53,4 +59,4 @@ for rel, data in validated.items():
     p.parent.mkdir(parents=True, exist_ok=True)
     if not p.exists() or p.read_bytes() != data:
         p.write_bytes(data)
-print(f"{len(expected)} illustrations referenced by the site verified and installed.")
+print(f"{len(validated)} illustrations referenced by the site verified and installed.")

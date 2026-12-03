@@ -46,3 +46,7 @@ Les 52 classes disposent de portraits individuels, issus de planches recadrées.
 ## Atelier des personnages — version 0.4
 
 Les outils `/utilitaires/personnage/` et `/utilitaires/niveau/` utilisent `sources/personnage-moteur.js`, le catalogue `donnees/choix-capacites.json` et les données de l'assistant `donnees/personnage-donnees.json`. Le moteur valide l'historique, les paliers, les prérequis, les paramètres, les sorts et les budgets de compétence. Stockage local, import/export JSON et impression sont prévus. Les effets conditionnels restent à appliquer en jeu. Les capacités alternatives utilisent des familles de mécaniques thématiques ; équilibrage à tester.
+
+## Personnages illustres
+
+La nouvelle encyclopédie `/personnages/` est générée depuis `donnees/personnages-illustres.json` : identité, 20 paragraphes, lieux associés, rumeurs et accroches de campagne. Une planche d'aperçus WebP est incluse ; les originaux individuels `pnj/<id>.webp` peuvent être importés depuis `zz-02-personnages-illustres.zip` dans `public/assets/illustrations-v5/` sans modifier le site. Les portraits définitifs sont optionnels pour le script d'importation.
