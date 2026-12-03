@@ -38,3 +38,36 @@
  else imgs.forEach(reveal);
  for(const a of document.querySelectorAll("[data-original-link]"))load(a.dataset.originalLink).then(src=>{a.href=src;}).catch(()=>{});
 })();
+
+
+/* Show the individual class artwork throughout the class tree. */
+(()=>{
+ const items=document.querySelectorAll(".class-card, .tree-node, .tree-leaf");
+ for(const item of items){
+  const link=item.matches("a")?item:item.querySelector('a[href^="/classes/"]');
+  if(!link)continue;
+  const match=link.getAttribute("href")?.match(/^\/classes\/([a-z0-9-]+)\/$/);
+  if(!match)continue;
+  const compact=item.classList.contains("tree-leaf");
+  const img=document.createElement("img");
+  img.className="class-thumb"+(compact?" compact-thumb":"");
+  img.alt="";
+  img.loading="lazy";
+  img.decoding="async";
+  img.width=compact?64:300;
+  img.height=compact?76:300;
+  img.hidden=true;
+  const icon=item.querySelector(".class-emblem,.leaf-emblem");
+  img.addEventListener("load",()=>{img.hidden=false;if(icon)icon.hidden=true;},{once:true});
+  img.addEventListener("error",()=>{img.remove();},{once:true});
+  img.src="/assets/illustrations/classes/"+match[1]+".webp";
+  if(item.classList.contains("class-card")){
+   const a=document.createElement("a");
+   a.className="class-thumb-link";
+   a.href=link.getAttribute("href");
+   a.setAttribute("aria-label",link.textContent.trim());
+   a.append(img);
+   item.prepend(a);
+  }else item.prepend(img);
+ }
+})();
