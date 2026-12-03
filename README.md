@@ -22,3 +22,7 @@ Le site public sera remplacé uniquement après fusion de la branche et déploie
 ## Atlas — édition III
 
 La carte est générée en SVG à partir des entrées géographiques : côtes (`path`), villes et sites (`point`, `label`), forêts (`groves`), collines (`hills`), fleuves (`path`), et routes/affluents (`atlas`). Les noms et localisations inventés pour cette édition peuvent être ajustés. La capitale a deux sources proches, de part et d’autre des hauteurs. Les symboles sont vectoriels, sans image externe.
+
+## Manuel de jeu — version 0.1
+
+Les règles, compétences, sorts et tableaux de référence sont dans `donnees/regles.json`. Les caractéristiques et capacités de classe sont dans `donnees/univers.json`. Le générateur produit la page `/regles/` et les fiches de classe à partir de ces données. Les valeurs sont une première proposition à éprouver en campagne.
