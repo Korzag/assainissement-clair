@@ -1,0 +1,669 @@
+{
+  "baronnie-ferenyl": {
+    "lines": [
+      "La mer Boréale entoure une île de falaises pâles, de jardins en terrasses et de tours savantes.",
+      "Les voyageurs aperçoivent les coupoles de l'Académie avant les premières maisons.",
+      "Astelune et Serevane sont reliées par des chemins de pierre où circulent étudiants et messagers.",
+      "Le Bois des Voiles offre un refuge aux esprits saturés de discussions.",
+      "À Ferenyl, la maîtrise d'une discipline vaut souvent davantage qu'un titre de naissance.",
+      "Les débats publics mêlent astronomie, philosophie, médecine et étude des langues oubliées.",
+      "Les bibliothèques entretiennent des ateliers de copie et des salles ouvertes aux chercheurs.",
+      "Les apprentis apprennent aussi à démontrer leurs résultats devant leurs pairs.",
+      "Sur les marchés, on échange autant de cartes, d'instruments et de livres que de provisions.",
+      "Les familles insulaires transmettent leurs savoir-faire de navigateurs, jardiniers et artisans.",
+      "Un invité cultivé peut trouver un gîte auprès d'un cercle d'études.",
+      "Un inconnu vantant une révélation sans preuve s'attire une politesse glaciale.",
+      "L'Académie attire des talents venus de tout le royaume, mais ses accès ne sont pas tous publics.",
+      "Des rivalités opposent les chercheurs qui veulent partager leurs découvertes et ceux qui souhaitent les réserver.",
+      "Les habitants évoquent la Grande Guerre à travers des manuscrits, témoignages et collections dispersées.",
+      "Aucune certitude ne doit encore être tirée de ces documents sur l'issue du conflit.",
+      "Les étrangers viennent pour une expertise, une traduction, un enseignement ou une bourse de recherche.",
+      "Les aventures privilégient les énigmes, les enquêtes intellectuelles et les choix éthiques.",
+      "Les héros peuvent gagner la confiance d'un maître en résolvant un problème que les savants négligent.",
+      "Une découverte exceptionnelle risque autant de bouleverser une carrière que de faire progresser le savoir."
+    ],
+    "hooks": [
+      "Un registre de prêt désigne un lecteur qui n'existe dans aucun registre d'arrivée.",
+      "Deux maîtres sollicitent le groupe pour vérifier séparément une même découverte.",
+      "Un étudiant a rapporté des inscriptions du Bois des Voiles qui changent après la tombée du jour."
+    ]
+  },
+  "baronnie-col": {
+    "lines": [
+      "La baronnie longe toute la frontière orientale, au pied des Monts Infinis.",
+      "Ses vallées abruptes abritent des bourgs serrés contre la roche.",
+      "Au nord, le Col du Dernier Seuil demeure l'étroite porte vers les terres gobelines.",
+      "Les pierres sombres, le vent froid et les routes difficiles donnent au pays son austérité.",
+      "Le travail est ici une valeur fondamentale et non une simple nécessité.",
+      "Mineurs, maçons, forgerons et gardes sont respectés pour la fiabilité de leur ouvrage.",
+      "Les maisons robustes possèdent de vastes réserves destinées aux périodes d'isolement.",
+      "Les voyageurs apprennent vite à partager le feu, le matériel et les tâches.",
+      "Les marchés privilégient les outils solides, le métal, les étoffes épaisses et les denrées conservées.",
+      "Les conversations sont brèves, souvent suivies d'un geste concret d'entraide.",
+      "Une réputation se construit davantage par les engagements tenus que par les discours.",
+      "Les fêtes existent, mais le calendrier de travail et les intempéries en dictent le rythme.",
+      "La proximité de l'ancienne guerre rappelle que la frontière ne se résume pas à un trait de carte.",
+      "Les récits familiaux diffèrent sur ce qui s'est passé il y a cinquante ans.",
+      "Les gardes du Fort de la Veille observent les signaux des cols et les mouvements inhabituels.",
+      "Les villages reculés redoutent autant les pénuries que les dangers venus des montagnes.",
+      "Les aventuriers sont utiles lorsqu'une route s'effondre ou qu'une équipe de travailleurs disparaît.",
+      "Une enquête doit tenir compte de la difficulté des déplacements et des rivalités entre ateliers.",
+      "La confiance acquise auprès des habitants ouvre les portes que l'argent seul laisse fermées.",
+      "Le Col est le cadre de campagnes d'endurance, de solidarité et de décisions difficiles."
+    ],
+    "hooks": [
+      "Une cloche d'alerte retentit alors que personne ne se trouve dans la tour.",
+      "Une galerie de mine débouche sur une salle dont le plan n'apparaît dans aucune archive.",
+      "Des familles contestent la fermeture d'une route qui assure leur subsistance."
+    ]
+  },
+  "baronnie-azar-phu-den": {
+    "lines": [
+      "Neuf îles émergent des eaux de la mer d'Occident, chacune entourée de criques et de récifs.",
+      "Les lagons turquoise contrastent avec les falaises abruptes et la végétation tropicale.",
+      "Les ports vivent au rythme des voiles, des musiques et des départs de pirogues.",
+      "Des villages colorés s'accrochent aux collines au-dessus des plages.",
+      "Les habitants accordent une grande place aux festivités et aux défis publics.",
+      "Les régates, la lutte, la danse et les concours d'adresse nourrissent une saine rivalité entre îles.",
+      "Un compétiteur respecté peut être invité à la table d'un équipage influent.",
+      "La musique et le récit oral prolongent les veillées bien après le coucher du soleil.",
+      "La pêche, la navigation et la culture des fruits assurent une part essentielle de la vie quotidienne.",
+      "Les artisans travaillent le bois, les fibres végétales et les étoffes aux couleurs franches.",
+      "Les marchés accueillent des marins d'origines diverses, chacun porteur de nouvelles du large.",
+      "Les alliances se font parfois autour d'un banquet, d'une course ou d'un pari.",
+      "Les frontières entre commerce licite, course maritime et piraterie sont régulièrement disputées.",
+      "La liberté des équipages peut entrer en tension avec les intérêts de la couronne.",
+      "Les cartes marines ne signalent pas toutes les passes et criques connues des pilotes locaux.",
+      "Les histoires de la Grande Guerre circulent surtout dans les chansons et souvenirs des anciens.",
+      "Un groupe peut débarquer pour un tournoi puis se retrouver engagé dans une intrigue d'armateur.",
+      "Les campagnes alternent exploration insulaire, défis, négociation et aventures de mer.",
+      "Les rivalités ne sont pas toujours meurtrières : l'humiliation publique a ici un prix considérable.",
+      "Azar Phu Den doit rester un lieu vivant, joyeux et dangereux, jamais une simple île de pirates."
+    ],
+    "hooks": [
+      "Une régate s'achève avec une embarcation vide et un équipage introuvable.",
+      "Un équipage accuse son rival de posséder une carte copiée sur un original familial.",
+      "Le vainqueur d'un tournoi doit remettre un trophée dont personne ne connaît la provenance."
+    ]
+  },
+  "baronnie-valderive": {
+    "lines": [
+      "Le fief royal occupe un territoire resserré autour de Valdérive, au nord-ouest du continent.",
+      "Les hauteurs voisines donnent naissance à l'Auréance et à la Sélorne.",
+      "Des routes pavées convergent vers la capitale entre domaines, relais et vergers.",
+      "Les clochers, les remparts et les bannières royales rythment l'horizon.",
+      "L'autorité de la couronne s'y manifeste dans les cérémonies et la présence de ses officiers.",
+      "Les artisans cherchent à obtenir des commandes du palais et de ses maisons.",
+      "Les quartiers proches des institutions attirent juristes, scribes, hérauts et ambassadeurs.",
+      "Les tavernes des faubourgs accueillent les voyageurs qui attendent une audience.",
+      "Les habitants apprécient les règles qui protègent leurs activités mais connaissent le poids des formalités.",
+      "Une lettre correctement scellée peut ouvrir une porte fermée à un grand marchand.",
+      "Les cérémonies publiques mettent en scène la continuité de la couronne.",
+      "Les petits domaines alentour dépendent étroitement des besoins de la capitale.",
+      "Les eaux des deux fleuves possèdent une valeur pratique et symbolique pour le royaume.",
+      "Les archives royales sont un lieu privilégié de recherche sur la Grande Guerre.",
+      "Les versions officielles et familiales de ce conflit ne coïncident pas nécessairement.",
+      "La concentration des pouvoirs rend la baronnie sensible aux querelles de prestige.",
+      "Les aventuriers y trouvent des missions d'escorte, d'investigation et de diplomatie.",
+      "Une faveur obtenue auprès d'une maison peut susciter la jalousie d'une autre.",
+      "Le fief royal offre des enjeux politiques même lorsque le groupe n'approche jamais du souverain.",
+      "Valdérive constitue un point de départ naturel pour des campagnes qui parcourent ensuite les sept baronnies."
+    ],
+    "hooks": [
+      "Un courrier royal a été authentifié par deux sceaux contradictoires.",
+      "Un ingénieur signale une modification inhabituelle du débit des deux sources.",
+      "Une délégation attend une escorte discrète dont le trajet n'est connu que d'un seul officier."
+    ]
+  },
+  "baronnie-erden": {
+    "lines": [
+      "Les terres d'Erden s'étendent au sud-ouest, entre coteaux, forêts et côte battue par les vents.",
+      "Les chemins suivent souvent les crêtes pour éviter les vallons boueux.",
+      "Montfauve domine les collines tandis que Belorme s'ouvre vers les espaces boisés.",
+      "Les maisons de bois sombre et de pierre claire composent des hameaux dispersés.",
+      "La chasse et le travail forestier occupent une place importante dans l'économie locale.",
+      "Les habitants connaissent les saisons, les pistes et les ressources des bois.",
+      "Les veillées réunissent les familles autour d'histoires de chasse et de vieilles promesses.",
+      "L'accueil peut sembler réservé avant de devenir chaleureux autour d'un repas.",
+      "Les tanneurs, charpentiers et guides vendent leurs services aux voyageurs.",
+      "Les chemins côtiers permettent aux pêcheurs de rejoindre de petits abris naturels.",
+      "Les terres de chasse créent parfois des conflits entre propriétaires et habitants.",
+      "Le prestige local repose sur le courage, la parole donnée et la connaissance du terrain.",
+      "Les anciennes bornes de pierre rappellent que les droits d'usage ne sont pas toujours simples.",
+      "Des familles conservent leurs propres récits de la Grande Guerre.",
+      "La végétation masque des chemins et des bâtiments dont l'histoire est mal documentée.",
+      "La baronnie peut fournir des ressources au reste du royaume sans accepter toutes ses exigences.",
+      "Les aventuriers trouvent des missions de pistage, d'exploration et de protection des communautés.",
+      "Le danger d'une expédition vient autant de l'égarement que des créatures rencontrées.",
+      "Les dilemmes opposent souvent la loyauté locale aux ordres venus de l'extérieur.",
+      "Erden convient à des campagnes de mystère forestier, de survie et d'engagement personnel."
+    ],
+    "hooks": [
+      "Une borne portant deux armoiries révèle un litige territorial oublié.",
+      "Un guide expérimenté revient seul d'une chasse collective et refuse de retourner dans les bois.",
+      "Une concession de coupe menace un sentier que les habitants tiennent pour sacré."
+    ]
+  },
+  "baronnie-boisjoli": {
+    "lines": [
+      "Boisjoli est un petit territoire méridional organisé autour d'Orvannes.",
+      "Les vergers, pâtures, haies et petits bois succèdent aux grandes routes du royaume.",
+      "Les hameaux sont séparés par des chemins étroits où le passage d'un étranger se remarque.",
+      "L'horizon est fait de collines douces et de clochers modestes.",
+      "La vie locale s'organise autour des troupeaux, du lait, des récoltes et des saisons.",
+      "Les artisans réparent davantage qu'ils ne remplacent et transmettent leurs techniques aux enfants.",
+      "Les marchés restent modestes mais les produits y sont choisis avec soin.",
+      "Une foire annuelle peut devenir le principal événement attendu par les villages.",
+      "L'hospitalité prend souvent la forme d'un bol de soupe et d'une place près du feu.",
+      "Les habitants connaissent les liens de parenté, les promesses et les disputes de leurs voisins.",
+      "Les nouvelles de la cour mettent du temps à parvenir jusqu'aux fermes reculées.",
+      "Une décision extérieure peut bouleverser un équilibre que les notables jugent pourtant insignifiant.",
+      "Les petits sanctuaires, chemins anciens et coutumes populaires participent à l'identité du pays.",
+      "Les vieux récits de la Grande Guerre sont transmis au coin de l'âtre plutôt que dans les archives.",
+      "Les habitants n'aiment pas que leurs traditions soient tournées en ridicule.",
+      "Le calme apparent peut dissimuler une querelle de succession ou un secret familial.",
+      "Une campagne peut commencer par un troupeau disparu ou une fête de village.",
+      "Les aventuriers doivent écouter et enquêter avant de proposer des solutions spectaculaires.",
+      "Les récompenses prennent parfois la forme d'un refuge durable, d'une dette morale ou de provisions.",
+      "Boisjoli est idéal pour un début de campagne intimiste, où les petites décisions ont de grandes conséquences."
+    ],
+    "hooks": [
+      "Plusieurs ruches sont retrouvées intactes mais entièrement silencieuses.",
+      "Le dernier héritier d'une ferme disparaît à la veille d'une vente de terres.",
+      "Des empreintes s'arrêtent au seuil d'une grange restée fermée toute la nuit."
+    ]
+  },
+  "baronnie-furul": {
+    "lines": [
+      "Fur'ul forme la plus vaste baronnie et occupe le cœur du continent.",
+      "Ses plaines, ses vallées et ses terres irriguées sont traversées par les routes principales.",
+      "Les bourgs marchands côtoient des fermes, des moulins et des cités animées.",
+      "La Sélorne apporte une voie de circulation et une ressource essentielle aux campagnes.",
+      "Le territoire ne se réduit pas à une culture uniforme tant ses paysages sont variés.",
+      "Les marchés concentrent les productions agricoles, le bois, les étoffes et les marchandises des autres baronnies.",
+      "Les voituriers et bateliers y trouvent autant de travail que les artisans urbains.",
+      "Les auberges des carrefours font circuler nouvelles, contrats et rumeurs.",
+      "La taille de la baronnie rend difficile une administration parfaitement homogène.",
+      "Les villes défendent leurs privilèges et les campagnes leurs usages locaux.",
+      "Les péages, droits de passage et fournitures au royaume suscitent des négociations permanentes.",
+      "Une grande récolte peut nourrir autant les ambitions politiques que les greniers.",
+      "Les monuments et registres de familles permettent d'aborder la mémoire de la Grande Guerre.",
+      "Les routes fréquentées rendent certaines disparitions plus troublantes qu'en territoire sauvage.",
+      "La prospérité n'empêche ni la pauvreté saisonnière ni les abus de puissants intermédiaires.",
+      "Les voyageurs trouvent des opportunités dans chaque bourg, mais aussi des obligations.",
+      "Fur'ul offre le cadre idéal d'une campagne itinérante faite de contrats, de rencontres et d'enquêtes.",
+      "Une simple escorte peut conduire le groupe à arbitrer un conflit entre plusieurs communautés.",
+      "Les alliances commerciales constituent un ressort de jeu aussi important que les combats.",
+      "Le cœur du royaume est un carrefour où les histoires des sept baronnies finissent par se croiser."
+    ],
+    "hooks": [
+      "Trois guildes réclament le même chargement de grain, chacune munie d'un contrat valide.",
+      "Un pont vital pour les récoltes est fermé par une décision contestée.",
+      "Des marchands découvrent des pièces anciennes mêlées à la recette de plusieurs marchés."
+    ]
+  },
+  "ville-royaume-1": {
+    "lines": [
+      "Valdérive se dresse au nord-ouest du royaume, au pied des hauteurs d'où naissent deux fleuves.",
+      "La capitale rassemble des remparts, des tours élancées et des quartiers d'artisans.",
+      "Les étendards royaux sont visibles dès l'arrivée par les grandes routes.",
+      "Les sources de l'Auréance et de la Sélorne donnent aux environs une importance particulière.",
+      "Les portes de la ville filtrent les chariots, les visiteurs et les délégations.",
+      "Dans les rues basses, forges, boulangeries et étals mêlent leurs odeurs.",
+      "Les quartiers proches du palais offrent des façades plus riches et des cours silencieuses.",
+      "Les auberges des voyageurs restent ouvertes tard lors des cérémonies.",
+      "Les scribes proposent des services de copie, de traduction et de rédaction de requêtes.",
+      "Les hérauts annoncent les audiences et événements sur les places publiques.",
+      "La noblesse, les marchands et les serviteurs de la cour se croisent sans toujours se comprendre.",
+      "Une présentation auprès d'un officier peut valoir davantage qu'une bourse.",
+      "Les escaliers et passages entre quartiers dessinent autant de frontières sociales.",
+      "Les registres de la ville constituent des pistes pour retrouver des familles de la Grande Guerre.",
+      "Des objets commémoratifs voisinent avec des souvenirs personnels moins flatteurs.",
+      "Les rumeurs de cour circulent parfois avant les annonces officielles.",
+      "Les personnages peuvent commencer comme escortes, émissaires, enquêteurs ou simples visiteurs.",
+      "Un rendez-vous manqué peut modifier la place du groupe dans une négociation.",
+      "Les récompenses peuvent prendre la forme de lettres de recommandation et de privilèges temporaires.",
+      "La capitale offre une campagne urbaine où chaque choix peut avoir des conséquences à l'échelle du royaume."
+    ],
+    "hooks": [
+      "Un messager attend le groupe à l'une des sources, mais ne connaît pas le nom de son commanditaire.",
+      "Deux copies d'un ancien traité portent des dates incompatibles.",
+      "Un artisan reçoit une commande royale impossible à achever dans le délai imparti."
+    ]
+  },
+  "ville-royaume-2": {
+    "lines": [
+      "Brumecap s'étend sur les rivages occidentaux non loin de l'estuaire de l'Auréance.",
+      "La brume se lève lentement au-dessus des quais et des maisons en gradins.",
+      "Les pêcheurs connaissent les bancs de sable mouvants mieux que les cartographes.",
+      "Des fanaux signalent les passages lorsque la visibilité devient mauvaise.",
+      "Les cargaisons venues du large rejoignent des entrepôts proches des portes.",
+      "Le marché de l'aube est animé par les cris des vendeurs et le roulement des tonneaux.",
+      "Les pilotes louent leurs services aux navires qui connaissent mal les eaux locales.",
+      "Les tavernes mêlent histoires de traversées et discussions sur les droits de port.",
+      "Les familles de marins se transmettent des carnets de navigation.",
+      "La réparation des coques et la fabrication de cordages occupent plusieurs ateliers.",
+      "Les marchands de l'archipel apportent des denrées que les habitants attendent avec impatience.",
+      "Un bateau immobilisé peut mettre tout un quartier en difficulté.",
+      "Les marées cachent ou révèlent des vestiges échoués.",
+      "Certains anciens souvenirs de la Grande Guerre arrivent avec les voyageurs de passage.",
+      "Les registres des départs et arrivées constituent une piste précieuse pour une enquête.",
+      "Les dockers connaissent souvent le dernier itinéraire d'une personne recherchée.",
+      "Les aventures commencent par une cargaison égarée ou un appel de détresse venu de la mer.",
+      "Le groupe peut choisir de protéger un équipage ou de défendre les droits d'un négociant.",
+      "Le brouillard permet des scènes tendues sans multiplier les affrontements.",
+      "Brumecap constitue une porte d'entrée naturelle vers Azar Phu Den."
+    ],
+    "hooks": [
+      "Un fanal continue de briller sur un rocher réputé inaccessible.",
+      "Un coffre récupéré à marée basse contient des documents d'une autre époque.",
+      "Deux pilotes affirment avoir accompagné le même navire à des heures incompatibles."
+    ]
+  },
+  "ville-royaume-3": {
+    "lines": [
+      "Hauterive occupe les terres du nord au-dessus d'un réseau de vallons.",
+      "Le relief permet de surveiller les chemins avant qu'ils ne débouchent sur la cité.",
+      "Des maisons de pierre entourent des terrasses et des jardins protégés du vent.",
+      "Les matins clairs offrent des vues vers la mer Boréale.",
+      "Les cultivateurs vendent fruits, grains et plantes de coteaux sur la place.",
+      "Les voituriers s'arrêtent pour vérifier roues, fers et attelages.",
+      "Des guides proposent des itinéraires évitant les passages les plus difficiles.",
+      "Les auberges accueillent autant de négociants que de voyageurs en direction de Ferenyl.",
+      "Les artisans aiment présenter leur production au premier soleil de la journée.",
+      "Les familles attachent de l'importance aux terres héritées et à leur entretien.",
+      "Les petits conflits de bornage reviennent régulièrement devant les notables.",
+      "Les étudiants revenant de l'île sont souvent invités à raconter leurs découvertes.",
+      "Des anciennes terrasses et caves témoignent d'occupations successives.",
+      "Les archives de propriété offrent parfois des indices remontant à la Grande Guerre.",
+      "La cité vit avec la nécessité de maintenir des routes praticables en toute saison.",
+      "Les différences de relief rendent les détours plus longs qu'ils ne paraissent sur la carte.",
+      "Une mission d'escorte peut se transformer en arbitrage entre deux communautés.",
+      "Un groupe prudent interroge les travailleurs avant de se lancer dans les vallons.",
+      "Une course contre un orage constitue un ressort simple et efficace de scénario.",
+      "Hauterive sert de halte au début d'un voyage dans le nord du royaume."
+    ],
+    "hooks": [
+      "Un chemin communal a été déplacé sur les registres sans que personne ne l'ait déplacé sur le terrain.",
+      "Un guide demande de vérifier une balise apparue sur une crête.",
+      "Une caravane de livres ne parvient plus à franchir un pont affaissé."
+    ]
+  },
+  "ville-royaume-4": {
+    "lines": [
+      "Clairval se situe au nord des plaines centrales, entre collines basses et champs ouverts.",
+      "Ses façades claires réfléchissent la lumière sur de larges places.",
+      "La cité est un point de rencontre des routes qui rejoignent les terres orientales.",
+      "Les voyageurs y apprécient la visibilité du paysage après les chemins boisés.",
+      "Les marchés font la part belle aux étoffes, céréales et outils de voyage.",
+      "Les aubergistes louent des cours où plusieurs charrettes peuvent être garées ensemble.",
+      "Les artisans de la ville travaillent avec les producteurs de la campagne environnante.",
+      "Des rues larges facilitent le passage des convois sans supprimer les embouteillages de foire.",
+      "Les notables tiennent à la bonne réputation commerciale de leurs habitants.",
+      "Une dette mal documentée peut en revanche ouvrir une dispute entre familles.",
+      "Les voyageurs étrangers sont accueillis tant qu'ils respectent les usages des marchés.",
+      "Les places servent à diffuser les annonces et les nouvelles du royaume.",
+      "Les anciens relais conservent des registres utiles aux historiens.",
+      "Quelques familles possèdent des souvenirs matériels de la Grande Guerre.",
+      "Les caravanes venant du Col apportent des récits de la frontière et du travail des mines.",
+      "Les marchands cherchent à diversifier leurs fournisseurs pour limiter les interruptions de route.",
+      "Les personnages peuvent être engagés comme enquêteurs indépendants dans un litige de livraison.",
+      "Le groupe doit parfois choisir entre un contrat avantageux et le respect d'une parole ancienne.",
+      "Les scènes de foule offrent des occasions de filature et de négociation.",
+      "Clairval convient aux intrigues commerciales qui débouchent sur les régions du nord ou de l'est."
+    ],
+    "hooks": [
+      "Une vente publique se termine par la saisie d'un lot dont l'origine est disputée.",
+      "Un registre de pesée a été modifié après la fermeture du marché.",
+      "Deux convois ont reçu le même laissez-passer."
+    ]
+  },
+  "ville-royaume-5": {
+    "lines": [
+      "Gardefer est située dans le nord-est, aux approches des Monts Infinis.",
+      "La pierre sombre des bâtiments rappelle les matériaux extraits dans les hauteurs.",
+      "Les ateliers résonnent du bruit des marteaux bien avant l'ouverture du marché.",
+      "Les voyageurs remarquent les murs massifs et les réserves de bois sec.",
+      "La cité vit du travail du métal, des outils et des services aux routes frontalières.",
+      "Les maîtres artisans accordent de l'importance à la précision et à la durabilité.",
+      "Les apprentis apprennent d'abord à maintenir l'ordre et la sécurité de l'atelier.",
+      "Les auberges servent des repas nourrissants aux travailleurs et aux convois.",
+      "Les contrats sont examinés avec soin lorsque les livraisons doivent franchir les reliefs.",
+      "La qualité d'une pièce défectueuse peut mettre en cause toute une équipe.",
+      "Les habitants se méfient des promesses de richesse rapide.",
+      "La solidarité est visible lorsque plusieurs ateliers viennent en aide à un voisin.",
+      "Les anciens outils et objets de famille témoignent des métiers transmis.",
+      "La Grande Guerre demeure présente dans des récits de ceux qui travaillaient pour la frontière.",
+      "La proximité du Col crée une demande régulière de matériel et de vivres.",
+      "Les inquiétudes politiques peuvent vite se traduire par des difficultés économiques.",
+      "Les aventuriers sont recherchés pour retrouver des livraisons ou arbitrer un différend technique.",
+      "Une scène de forge permet de rencontrer des témoins qui ne fréquentent pas les palais.",
+      "Le groupe peut se rendre indispensable en protégeant les moyens de travail plutôt qu'une richesse abstraite.",
+      "Gardefer est une bonne étape pour les campagnes orientées vers la frontière."
+    ],
+    "hooks": [
+      "Un lot d'outils ne porte pas la marque de l'atelier qui l'a vendu.",
+      "Un vieux minerai suscite une dispute entre trois maîtres artisans.",
+      "Un apprenti disparaît après avoir annoncé une découverte dans un entrepôt."
+    ]
+  },
+  "ville-royaume-6": {
+    "lines": [
+      "Rochebrune s'adosse aux contreforts orientaux au milieu de roches couleur de terre.",
+      "La cité s'est développée par terrasses successives reliées par des escaliers.",
+      "Les toits bas résistent aux vents qui descendent des montagnes.",
+      "Les chemins les plus fréquentés serpentent entre talus et murs de soutènement.",
+      "Les habitants travaillent la pierre, le bois des versants et les matériaux de construction.",
+      "Les tailleurs de pierre distinguent d'un coup d'œil les matériaux destinés aux fondations.",
+      "Les marchés sont plus petits que ceux de la plaine mais très spécialisés.",
+      "Des relais accueillent les mulets et chariots avant les montées difficiles.",
+      "L'entraide se manifeste lorsqu'un mur ou un toit menace de céder.",
+      "Les familles observent de près les changements de météo.",
+      "Les habitants apprécient les visiteurs qui respectent les règles locales de sécurité.",
+      "La cité attire des guides connaissant les vallées et les voies peu fréquentées.",
+      "Des murs abandonnés et anciennes carrières ponctuent les alentours.",
+      "Les récits de la Grande Guerre remontent parfois au détour d'une histoire de construction.",
+      "Les carrières et pistes sont des sources de revenus autant que de conflits.",
+      "Les pluies peuvent rendre la livraison de matériaux particulièrement difficile.",
+      "Une campagne peut commencer par une commande de pierre qui cache une découverte archéologique.",
+      "Les personnages doivent prévoir le terrain avant de partir à la recherche d'un disparu.",
+      "Les choix locaux opposent fréquemment l'exploitation des ressources à la protection des habitations.",
+      "Rochebrune offre un cadre d'exploration minérale et d'enquête de proximité."
+    ],
+    "hooks": [
+      "Une dalle gravée est extraite d'une carrière que l'on croyait naturelle.",
+      "Une maison ancienne présente des fissures qui suivent un dessin régulier.",
+      "Un guide propose un itinéraire par une route fermée sans motif public."
+    ]
+  },
+  "ville-royaume-7": {
+    "lines": [
+      "Mirelande occupe les terres orientales du bassin de la Sélorne.",
+      "Les prairies humides et petits cours d'eau donnent au paysage des reflets changeants.",
+      "Des maisons aux soubassements élevés bordent les rues près des fossés.",
+      "À la mauvaise saison, des nappes de brume recouvrent les chemins bas.",
+      "Les cultivateurs entretiennent les canaux et surveillent les niveaux d'eau.",
+      "Les marchés offrent des plantes, des paniers tressés et des produits venus de la rivière.",
+      "Les bateliers savent reconnaître les endroits où le courant devient trompeur.",
+      "Les habitants disposent de petites passerelles pour rejoindre des jardins éloignés.",
+      "Les voyageurs sont conseillés sur les chemins utilisables après les pluies.",
+      "Les disputes d'entretien des fossés peuvent mobiliser plusieurs familles.",
+      "Un bon voisin est celui qui aide à maintenir l'écoulement de l'eau.",
+      "Les artisans utilisent les matériaux végétaux que les terres humides fournissent.",
+      "Les vieilles digues et moulins racontent l'histoire du paysage.",
+      "Les souvenirs de la Grande Guerre sont parfois conservés dans les fermes isolées.",
+      "La cité entretient des liens commerciaux avec les grandes routes intérieures.",
+      "Le contrôle des eaux oppose parfois propriétaires et cultivateurs.",
+      "Les aventures prennent volontiers la forme d'enquêtes liées à une crue ou à une disparition.",
+      "Le groupe peut résoudre un problème sans violence en trouvant l'origine d'un désaccord.",
+      "La brume et les reflets créent une atmosphère idéale pour les scènes de suspense.",
+      "Mirelande mêle la vie laborieuse des campagnes aux mystères des zones humides."
+    ],
+    "hooks": [
+      "Une vanne s'ouvre chaque nuit alors que sa clé reste dans un coffre.",
+      "Les eaux rejettent des objets appartenant à des propriétaires différents.",
+      "Un batelier affirme avoir aperçu une maison là où sa carte indique un champ."
+    ]
+  },
+  "ville-royaume-8": {
+    "lines": [
+      "Val-de-Cendre est installée dans le sud-est du royaume, près des contreforts.",
+      "Ses terres sombres et ses bâtiments de pierre donnent au nom de la cité tout son relief.",
+      "Des fumées d'ateliers restent parfois suspendues dans les vallons.",
+      "Les routes traversent des pentes où la végétation devient plus rare.",
+      "Les artisans utilisent les ressources minérales des environs sans connaître toutes leurs origines.",
+      "Les marchands apportent les denrées agricoles des plaines aux travailleurs.",
+      "Les habitants entretiennent des citernes et réserves pour les saisons difficiles.",
+      "Les marchés s'organisent autour de produits solides et faciles à transporter.",
+      "L'hospitalité est directe, sans cérémonial superflu.",
+      "Les voyageurs gagnent le respect par leur capacité à tenir leurs engagements.",
+      "Les guides connaissent les passages sûrs lorsque le vent soulève la poussière.",
+      "Les travailleurs débattent du partage des risques et des rémunérations.",
+      "Les sites abandonnés donnent parfois naissance à des récits contradictoires.",
+      "Des anciens rapprochent certains vestiges des événements de la Grande Guerre sans pouvoir le prouver.",
+      "La situation orientale expose la cité aux inquiétudes de la frontière.",
+      "La dépendance aux convois de ravitaillement crée des tensions lors des fermetures de route.",
+      "Les aventuriers peuvent protéger une communauté ou explorer un site oublié.",
+      "Une enquête dans les ateliers doit tenir compte de la réputation des témoins.",
+      "Un phénomène inexplicable dans un vallon peut être naturel, magique ou simplement humain.",
+      "Val-de-Cendre offre une atmosphère sévère propice aux aventures de terrain."
+    ],
+    "hooks": [
+      "Un dépôt abandonné devient soudain trop chaud pour que l'on y entre.",
+      "Un chargement de pierre porte des marques que les artisans ne reconnaissent pas.",
+      "Une famille demande de retrouver un proche parti inspecter un vallon isolé."
+    ]
+  },
+  "ville-royaume-9": {
+    "lines": [
+      "Selvar se trouve près de l'embouchure méridionale de la Sélorne.",
+      "Les eaux douces se mêlent aux eaux salées au milieu de bancs et de roseaux.",
+      "Les quais se développent autour des embarcations fluviales et maritimes.",
+      "Les maisons portent les traces de l'humidité et des vents venus du sud.",
+      "Le port organise la circulation des denrées du cœur du royaume vers le large.",
+      "Les bateliers surveillent les marées, les crues et les dépôts de sable.",
+      "Les pêcheurs vendent leurs prises à côté des entrepôts de grain.",
+      "Les charpentiers réparent des bateaux adaptés aux deux types de navigation.",
+      "Les familles de riverains entretiennent une connaissance précise de l'embouchure.",
+      "Les voyageurs doivent se méfier des raccourcis annoncés par des guides improvisés.",
+      "Les notables du port négocient avec les marchands de l'amont.",
+      "Les conflits de cargaison se règlent souvent autour des registres des quais.",
+      "Des épaves anciennes alimentent les histoires locales.",
+      "Les documents de navigation peuvent préserver des traces de la Grande Guerre.",
+      "Les intempéries et changements du lit du fleuve affectent la prospérité.",
+      "Un mauvais choix d'aménagement peut opposer les pêcheurs aux transporteurs.",
+      "Les aventuriers trouvent des missions de sauvetage et de recherche de marchandises.",
+      "Les scènes sur les quais permettent de suivre plusieurs pistes à la fois.",
+      "Le fleuve est une voie naturelle vers les autres villes du royaume.",
+      "Selvar constitue un carrefour idéal pour une campagne fluviale ou maritime."
+    ],
+    "hooks": [
+      "Une embarcation dérive avec des vivres intacts mais aucun passager.",
+      "Un pilote découvre que plusieurs marques de navigation ont été déplacées.",
+      "Une cargaison officiellement perdue réapparaît chez un marchand inconnu."
+    ]
+  },
+  "ville-royaume-10": {
+    "lines": [
+      "Port-Aubier s'ouvre sur le littoral méridional du royaume.",
+      "Les maisons de pierre et de bois descendent vers les abris portuaires.",
+      "Des alignements de mâts se détachent au-dessus des quais.",
+      "Le vent apporte les odeurs de sel, de résine et de bois mouillé.",
+      "Le port est une halte pour les équipages et les caravanes venues de l'intérieur.",
+      "Les ateliers fabriquent des pièces de navigation, caisses et planches.",
+      "Les vendeurs de vivres connaissent les besoins des navires prêts à appareiller.",
+      "Les places proches des quais deviennent animées lors des jours de départ.",
+      "Les habitants distinguent les équipages habitués des visiteurs de passage.",
+      "Une parole donnée avant l'embarquement engage fortement celui qui la prononce.",
+      "Les familles se réunissent sur les quais lorsque les navires reviennent.",
+      "Les échanges avec les îles enrichissent les tavernes de récits étrangers.",
+      "Les anciens dépôts témoignent du développement progressif du port.",
+      "Les récits de la Grande Guerre peuvent remonter avec les souvenirs des marins les plus âgés.",
+      "La cité reste vulnérable aux tempêtes et aux ruptures de ravitaillement.",
+      "La concurrence entre armateurs crée des alliances temporaires.",
+      "Les aventures y commencent facilement par une proposition d'embarquement.",
+      "Le groupe peut choisir un navire en fonction du capitaine plutôt que du prix.",
+      "Les enquêtes sur des expéditions nécessitent de croiser les journaux de bord et les témoignages.",
+      "Port-Aubier offre un départ vers les aventures de mer et les routes du sud."
+    ],
+    "hooks": [
+      "Un capitaine offre un passage gratuit à condition de ne jamais ouvrir une cabine.",
+      "Une liste de passagers contient plusieurs noms de personnes absentes.",
+      "Un équipage refuse de repartir après avoir découvert un objet dans ses filets."
+    ]
+  },
+  "ville-royaume-11": {
+    "lines": [
+      "Montfauve domine les collines du sud-ouest sur un relief marqué.",
+      "Les remparts et le vieux quartier se détachent sur les bois environnants.",
+      "Les maisons sont bâties pour résister aux vents et aux pluies des coteaux.",
+      "Les voyageurs remontent par des chemins aux perspectives changeantes.",
+      "La cité accueille guides, charpentiers, chasseurs et cultivateurs des terres voisines.",
+      "Le marché échange peaux, outils, fruits et produits forestiers.",
+      "Les artisans adaptent leur travail aux ressources offertes par chaque saison.",
+      "Des cours servent de halte aux chevaux et aux convois de bois.",
+      "Les habitants sont attachés à leur autonomie et à la parole donnée.",
+      "Les histoires racontées à table donnent une place importante au courage et à l'adresse.",
+      "Les visiteurs peuvent être invités à une veillée s'ils ont rendu service.",
+      "La proximité des bois oblige à entretenir les chemins et connaître les pistes.",
+      "Des tours et anciennes fondations donnent de la profondeur aux paysages.",
+      "Les familles évoquent leurs propres souvenirs de la Grande Guerre sans toujours s'accorder.",
+      "Les terrains de chasse et droits de passage provoquent des tensions périodiques.",
+      "La cité peut servir de refuge lorsqu'une tempête ferme les routes.",
+      "Les aventuriers sont utiles pour retrouver une personne perdue dans les coteaux.",
+      "Le groupe doit décider s'il suit les règles d'une communauté ou les ordres d'un commanditaire.",
+      "Une aventure de pistage peut devenir une enquête sur de vieilles promesses.",
+      "Montfauve constitue une base pour explorer les terres d'Erden."
+    ],
+    "hooks": [
+      "Un concours de chasse révèle une piste qui ne devrait pas exister.",
+      "Une borne forestière est retrouvée brisée avec un signe inconnu.",
+      "Un notable engage le groupe pour faire respecter un serment dont la validité est contestée."
+    ]
+  },
+  "ville-royaume-12": {
+    "lines": [
+      "Belorme se situe à l'ouest, près des terres boisées d'Erden.",
+      "Les maisons s'organisent autour d'arbres anciens et de rues étroites.",
+      "La lisière des bois est rapidement accessible depuis les habitations.",
+      "Les chemins de terre gardent les traces des chariots et des animaux.",
+      "Le travail du bois, les récoltes et les petites productions locales structurent l'économie.",
+      "Les guides vendent une connaissance des forêts que peu de cartes reproduisent.",
+      "Les artisans choisissent leurs essences selon leur résistance et leur usage.",
+      "Les auberges accueillent les travailleurs de retour des coupes et des expéditions.",
+      "La communauté connaît les familles et remarque rapidement les arrivées inhabituelles.",
+      "Les droits de cueillette et de chasse donnent lieu à de longues discussions.",
+      "Les habitants aiment partager une histoire avant de délivrer un renseignement important.",
+      "Les voyageurs respectueux des sentiers trouvent facilement des indications utiles.",
+      "Les vieux arbres servent de repères et parfois de mémoire collective.",
+      "Les souvenirs de la Grande Guerre sont mêlés aux récits de familles disparues ou déplacées.",
+      "Une modification de la forêt peut bouleverser les activités du bourg.",
+      "Les conflits entre coupeurs de bois et gardiens de certains espaces restent possibles.",
+      "Les aventuriers trouvent des missions discrètes d'exploration, de garde ou d'enquête.",
+      "Une piste peut être interprétée différemment par un chasseur et un forestier.",
+      "Les dangers doivent conserver une part de mystère plutôt que surgir à chaque détour.",
+      "Belorme est une excellente porte d'entrée vers les aventures forestières d'Erden."
+    ],
+    "hooks": [
+      "Un arbre marqué pour l'abattage porte un signe qui ressemble à une ancienne signature.",
+      "Une équipe de coupe revient avec un membre supplémentaire que personne ne connaît.",
+      "Des animaux abandonnent soudain un secteur habituellement fréquenté."
+    ]
+  },
+  "ville-royaume-13": {
+    "lines": [
+      "Lysandre occupe le bassin intérieur de la Sélorne et ses chemins de traversée.",
+      "La rivière organise le plan de plusieurs quartiers et des points de passage.",
+      "Les moulins et quais donnent une activité constante aux rives.",
+      "Les voyageurs voient les champs se prolonger jusqu'aux premières maisons.",
+      "Le marché relie les produits agricoles aux artisans des cités voisines.",
+      "Les bateliers et voituriers se disputent parfois les mêmes contrats.",
+      "Les ateliers dépendent du débit de l'eau et de l'état des ouvrages.",
+      "Les aubergistes entretiennent des contacts avec les relais des différentes routes.",
+      "Les habitants sont habitués aux négociations entre personnes de provenances diverses.",
+      "Les familles marchandes surveillent attentivement leurs délais et créances.",
+      "Un différend peut mettre en cause plusieurs villages sans quitter la place du marché.",
+      "Les fêtes locales accompagnent les saisons de navigation et de récolte.",
+      "Les fondations des ponts donnent des indices sur des périodes plus anciennes.",
+      "Des registres de passage peuvent remonter jusqu'à la Grande Guerre.",
+      "Les crues ou les sécheresses affectent des personnes qui ne se connaissent pas.",
+      "Les décisions sur l'eau sont donc régulièrement discutées.",
+      "Les aventuriers peuvent être recrutés pour éclaircir des disparitions de chargement.",
+      "Une enquête peut remonter le fleuve et faire découvrir d'autres baronnies.",
+      "Le groupe gagne à comprendre les intérêts de tous avant de choisir un camp.",
+      "Lysandre est un carrefour adapté aux campagnes de commerce et de voyage."
+    ],
+    "hooks": [
+      "Une barge arrive avec un manifeste exact mais une cargaison entièrement différente.",
+      "Deux moulins s'accusent mutuellement de détourner l'eau.",
+      "Une lettre ancienne remonte dans un panier de pêche sous un pont."
+    ]
+  },
+  "ville-royaume-14": {
+    "lines": [
+      "Orvannes est le centre des campagnes de Boisjoli, loin des grands foyers politiques.",
+      "La ville conserve l'aspect d'un bourg entouré de vergers et de pâturages.",
+      "Une place modeste accueille un marché de produits locaux et quelques auberges.",
+      "Les petites rues sont traversées par des troupeaux autant que par des voyageurs.",
+      "Les producteurs vendent fromages, miel, fruits et laine selon les saisons.",
+      "Les ateliers de réparation sont essentiels aux exploitations éloignées.",
+      "Les habitants viennent au marché pour échanger des nouvelles autant que des marchandises.",
+      "Les familles connaissent les chemins qui restent praticables après les pluies.",
+      "La réputation d'un étranger se construit rapidement, pour le meilleur ou le pire.",
+      "Les fêtes de saison réunissent des hameaux habituellement dispersés.",
+      "La solidarité se manifeste lors des moissons, des naissances et des accidents de ferme.",
+      "Les querelles de voisinage peuvent durer plusieurs générations.",
+      "Des chemins anciens relient les fermes à de petits lieux de culte.",
+      "Les récits de la Grande Guerre appartiennent ici à la mémoire familiale.",
+      "Les décisions venues du centre du royaume paraissent parfois très éloignées des besoins du bourg.",
+      "Les changements d'usage des terres inquiètent les personnes qui en vivent.",
+      "Les aventuriers trouvent des problèmes modestes en apparence mais essentiels aux habitants.",
+      "Les enquêtes privilégient les rencontres et les indices matériels plutôt que les grands combats.",
+      "Une récompense peut être un logement durable ou l'amitié de plusieurs familles.",
+      "Orvannes offre un excellent départ de campagne pour des personnages de niveau un."
+    ],
+    "hooks": [
+      "Les cloches d'un hameau sonnent alors que personne ne se trouve dans son clocher.",
+      "Un marchand propose d'acheter toutes les ruches du bourg sans expliquer son projet.",
+      "Un enfant indique le chemin d'une ferme qu'aucun adulte ne reconnaît."
+    ]
+  },
+  "ville-mages-1": {
+    "lines": [
+      "Astelune occupe la partie occidentale de l'Île des Mages.",
+      "Ses terrasses de pierre claire alternent bibliothèques, jardins et cours d'étude.",
+      "Les visiteurs remarquent les fenêtres hautes et l'abondance de livres.",
+      "Les rues proches du rivage rejoignent des lieux plus calmes sur les hauteurs.",
+      "Les ateliers de copie et de reliure fournissent de nombreux lecteurs.",
+      "Les professeurs et élèves fréquentent des salles où l'on discute à voix haute.",
+      "Les marchands de papier, d'encre et d'instruments côtoient les artisans ordinaires.",
+      "Les jardins permettent d'observer des plantes utiles à différentes disciplines.",
+      "Les habitants accordent une grande valeur à la curiosité méthodique.",
+      "Un visiteur peut être invité à expliquer son savoir-faire devant un petit cercle.",
+      "Les rivalités intellectuelles sont parfois aussi vives que les disputes commerciales.",
+      "Les étudiants les moins fortunés recherchent des travaux de copie ou d'assistance.",
+      "Les archives anciennes ne sont pas toutes cataloguées avec la même précision.",
+      "Des témoignages de la Grande Guerre peuvent être conservés dans les collections privées.",
+      "La cité dépend des échanges insulaires pour une partie de ses fournitures.",
+      "L'accès à certains documents peut faire l'objet d'un débat entre chercheurs.",
+      "Les aventuriers sont engagés pour localiser un texte ou vérifier une information de terrain.",
+      "Le groupe peut gagner sa réputation en apportant une preuve difficile à obtenir.",
+      "Une intrigue savante fonctionne mieux si plusieurs explications plausibles sont en concurrence.",
+      "Astelune convient aux enquêtes érudites et aux premiers contacts avec Ferenyl."
+    ],
+    "hooks": [
+      "Un copiste reçoit chaque matin une page qui complète un texte qu'il n'a jamais vu.",
+      "Une collection privée propose une carte à deux acheteurs rivaux.",
+      "Un chercheur réclame l'aide du groupe pour vérifier un témoignage ancien."
+    ]
+  },
+  "ville-mages-2": {
+    "lines": [
+      "Serevane se trouve dans la partie orientale de l'Île des Mages.",
+      "Les quais et terrasses animées donnent à la cité un caractère maritime.",
+      "Les navires apportent des livres, des matériaux et des visiteurs venus du continent.",
+      "Les rues proches du port alternent étals, ateliers et cafés de discussion.",
+      "Les artisans spécialisés fabriquent et réparent des instruments de mesure.",
+      "Les étudiants se regroupent dans les espaces publics pour comparer leurs travaux.",
+      "Les vendeurs de cartes proposent des documents d'origines très diverses.",
+      "Les marins fréquentent les savants lorsqu'une observation peut améliorer leur navigation.",
+      "Les habitants apprécient les échanges entre connaissances théoriques et expériences pratiques.",
+      "Les négociants tentent parfois de tirer profit d'une découverte avant sa vérification.",
+      "Les invitations à un débat peuvent réunir des personnes qui n'ont aucun autre lien.",
+      "La ville offre aux étrangers des possibilités de travail auprès des marchands.",
+      "Les entrepôts abritent parfois des objets dont la provenance demeure incertaine.",
+      "Les récits maritimes de la Grande Guerre peuvent être confrontés aux archives du port.",
+      "Les tempêtes interrompent les échanges et mettent à l'épreuve les réserves.",
+      "Les voyages de recherche dépendent de la qualité des préparatifs.",
+      "Les aventuriers peuvent accompagner une expédition scientifique ou retrouver un instrument disparu.",
+      "Les personnages doivent distinguer un véritable phénomène de la mise en scène d'un imposteur.",
+      "Une découverte crédible ouvre des portes vers l'Académie ou Astelune.",
+      "Serevane est le point de départ idéal d'une campagne maritime et intellectuelle."
+    ],
+    "hooks": [
+      "Un instrument mesure une direction que les autres appareils ne détectent pas.",
+      "Un navire rapporte des cartes qui semblent dessinées à partir de positions impossibles.",
+      "Deux étudiants disparaissent après avoir accepté une mission rémunérée sur le continent."
+    ]
+  }
+}
