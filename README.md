@@ -42,3 +42,7 @@ Le personnage choisit sa classe principale aux niveaux 1 à 5, une des quatre sp
 ## Édition V5 — illustrations et archipel
 
 Les 52 classes disposent de portraits individuels, issus de planches recadrées. Les 61 fiches géographiques utilisent des galeries sans fichier partagé entre lieux, mêlant vues d’ambiance, détails et repères géographiques. Quatre villes et quatre personnages proposés sont ajoutés à Azar Phu Den, avec marqueurs superposés aux deux cartes illustrées. Les nouveaux fichiers sont conservés dans les douze archives `public/assets/illustrations-v5/`. `python3 importer-illustrations.py` vérifie puis installe les images attendues ; le navigateur peut lire directement les archives de secours.
+
+## Atelier des personnages — version 0.4
+
+Les outils `/utilitaires/personnage/` et `/utilitaires/niveau/` utilisent `sources/personnage-moteur.js`, le catalogue `donnees/choix-capacites.json` et les données de l'assistant `donnees/personnage-donnees.json`. Le moteur valide l'historique, les paliers, les prérequis, les paramètres, les sorts et les budgets de compétence. Stockage local, import/export JSON et impression sont prévus. Les effets conditionnels restent à appliquer en jeu. Les capacités alternatives utilisent des familles de mécaniques thématiques ; équilibrage à tester.
