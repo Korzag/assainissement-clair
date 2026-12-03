@@ -1,0 +1,33 @@
+name: Installer les illustrations ARTHESYA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - public/assets/ARTHESYA_illustrations_site.zip
+      - importer-illustrations.py
+      - .github/workflows/illustrations-arthesya.yml
+permissions:
+  contents: write
+concurrency:
+  group: illustrations-arthesya-main
+  cancel-in-progress: false
+jobs:
+  illustrations:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier et extraire les originaux
+        run: python3 importer-illustrations.py
+      - name: Publier les images extraites
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- public/assets/illustrations
+          if git diff --cached --quiet; then
+            echo "Illustrations déjà installées."
+          else
+            git commit -m "Installer les 80 illustrations originales d'ARTHESYA"
+            git push origin HEAD:main
+          fi
