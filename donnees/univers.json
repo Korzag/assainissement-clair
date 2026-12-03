@@ -1980,7 +1980,7 @@
         "baseClassIds": [
           "guerrier"
         ],
-        "emblem": "sword",
+        "emblem": "barbare",
         "description": "Combattant instinctif qui canalise sa fureur et sa résistance physique.",
         "role": "Assaut, endurance, rupture des lignes.",
         "caracteristiques": "FOR, CON",
@@ -2045,7 +2045,7 @@
         "baseClassIds": [
           "guerrier"
         ],
-        "emblem": "sword",
+        "emblem": "paladin",
         "description": "Guerrier animé par un serment, qui combine protection martiale et puissance sacrée.",
         "role": "Protection, mêlée, soutien ponctuel.",
         "caracteristiques": "FOR, SAG, CON",
@@ -2113,7 +2113,7 @@
         "baseClassIds": [
           "guerrier"
         ],
-        "emblem": "sword",
+        "emblem": "maitre-d-arme",
         "description": "Technicien du combat qui privilégie la précision, le placement et la maîtrise des armes.",
         "role": "Duel, contrôle, adaptation.",
         "caracteristiques": "FOR ou AGI, CON",
@@ -2178,7 +2178,7 @@
         "baseClassIds": [
           "guerrier"
         ],
-        "emblem": "sword",
+        "emblem": "chevalier-noir",
         "description": "Guerrier qui utilise les ombres et la peur ; son choix ne fixe pas automatiquement sa moralité.",
         "role": "Mêlée, affaiblissement, survie.",
         "caracteristiques": "FOR, CHA, CON",
@@ -2246,7 +2246,7 @@
         "baseClassIds": [
           "mage"
         ],
-        "emblem": "wand",
+        "emblem": "mage-eau",
         "description": "Spécialiste de l'eau, de la glace et des courants qui façonne le terrain.",
         "role": "Contrôle, protection, exploration aquatique.",
         "caracteristiques": "INT, CON",
@@ -2312,7 +2312,7 @@
         "baseClassIds": [
           "mage"
         ],
-        "emblem": "wand",
+        "emblem": "mage-feu",
         "description": "Mage offensif maîtrisant la chaleur, les braises et les explosions.",
         "role": "Dégâts de zone et assaut magique.",
         "caracteristiques": "INT, CON",
@@ -2378,7 +2378,7 @@
         "baseClassIds": [
           "mage"
         ],
-        "emblem": "wand",
+        "emblem": "mage-air",
         "description": "Mage des vents, de la foudre et de la liberté de mouvement.",
         "role": "Mobilité, contrôle, dégâts électriques.",
         "caracteristiques": "INT, AGI",
@@ -2444,7 +2444,7 @@
         "baseClassIds": [
           "mage"
         ],
-        "emblem": "wand",
+        "emblem": "necromant",
         "description": "Chercheur des forces vitales, de la mort et des traces laissées par les défunts. La nécromancie n'impose pas une moralité.",
         "role": "Affaiblissement, invocation, enquête surnaturelle.",
         "caracteristiques": "INT, CON",
@@ -2510,7 +2510,7 @@
         "baseClassIds": [
           "voleur"
         ],
-        "emblem": "dagger",
+        "emblem": "aventurier",
         "description": "Explorateur polyvalent qui sait survivre, improviser et résoudre des problèmes.",
         "role": "Exploration, enquête, mobilité.",
         "caracteristiques": "AGI, SAG, INT",
@@ -2575,7 +2575,7 @@
         "baseClassIds": [
           "voleur"
         ],
-        "emblem": "dagger",
+        "emblem": "barde",
         "description": "Artiste, conteur et négociateur qui renforce ses compagnons par la musique et la parole.",
         "role": "Soutien, interaction sociale, perturbation.",
         "caracteristiques": "CHA, AGI",
@@ -2643,7 +2643,7 @@
         "baseClassIds": [
           "voleur"
         ],
-        "emblem": "dagger",
+        "emblem": "dresseur",
         "description": "Pisteur qui noue un lien avec un animal et combine leurs talents.",
         "role": "Pistage, exploration, coordination.",
         "caracteristiques": "AGI, SAG",
@@ -2708,7 +2708,7 @@
         "baseClassIds": [
           "voleur"
         ],
-        "emblem": "dagger",
+        "emblem": "franc-tireur",
         "description": "Spécialiste des armes à distance, des angles de tir et de la précision.",
         "role": "Dégâts à distance, couverture.",
         "caracteristiques": "AGI, SAG",
@@ -2773,7 +2773,7 @@
         "baseClassIds": [
           "pretre"
         ],
-        "emblem": "priest",
+        "emblem": "combattant-lumiere",
         "description": "Prêtre qui canalise sa magie dans les armes et défend ses compagnons au contact.",
         "role": "Mêlée, protection, dégâts radiants.",
         "caracteristiques": "SAG, FOR, CON",
@@ -2839,7 +2839,7 @@
         "baseClassIds": [
           "pretre"
         ],
-        "emblem": "priest",
+        "emblem": "soigneur",
         "description": "Spécialiste de la préservation de la vie, des soins de campagne et des afflictions.",
         "role": "Soins, stabilisation, soutien.",
         "caracteristiques": "SAG, CON",
@@ -2905,7 +2905,7 @@
         "baseClassIds": [
           "pretre"
         ],
-        "emblem": "priest",
+        "emblem": "grand-pretre",
         "description": "Prêtre spécialisé dans les rites, les bénédictions et la cohésion du groupe, sans devoir diriger une institution.",
         "role": "Bénédictions, protection magique, médiation.",
         "caracteristiques": "SAG, CHA",
@@ -2971,7 +2971,7 @@
         "baseClassIds": [
           "pretre"
         ],
-        "emblem": "priest",
+        "emblem": "druide",
         "description": "Prêtre dont la magie se tourne vers le vivant, les saisons et les équilibres naturels.",
         "role": "Terrain, exploration, transformation.",
         "caracteristiques": "SAG, CON",

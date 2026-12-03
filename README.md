@@ -30,3 +30,7 @@ Les règles, compétences, sorts et tableaux de référence sont dans `donnees/r
 ## Publication unifiée — illustrations originales
 
 Le site contient les 57 fiches, les sept baronnies et le manuel. Les 80 images WebP sont fournies par `public/assets/ARTHESYA_illustrations_site.zip` (archive ajoutée par le propriétaire). `python3 importer-illustrations.py` extrait uniquement les 80 chemins attendus dans `public/assets/illustrations/`. Le script du navigateur sait également lire directement les images de l’archive lorsque les fichiers individuels ne sont pas encore présents ; les SVG restent le dernier secours. L’atlas affiche la carte illustrée par défaut, permet de basculer vers la planche politique et conserve le zoom, le déplacement, le plein écran et les liens cliquables. Les planches illustrées sont artistiques ; les rattachements et les lieux non représentés sur une planche sont documentés dans les fiches et l’atlas vectoriel.
+
+## Classes complémentaires — version 0.2
+
+Les quatre classes principales conservent les niveaux 1 à 5. Seize spécialisations sont définies dans `classSystem.complementaryClasses`, chacune avec sept capacités (niveaux 6 à 12), un rattachement unique, des ressources et une fiche. Les tables de progression et les règles sont mises à jour dans `donnees/regles.json`. L'équilibrage des capacités reste à tester en campagne.
