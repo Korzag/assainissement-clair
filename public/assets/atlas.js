@@ -6,7 +6,7 @@
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
  function render(){x=clamp(x,0,W-W/scale);y=clamp(y,0,H-H/scale);svg.setAttribute("viewBox",[x,y,W/scale,H/scale].join(" "));viewport.classList.toggle("zoomed",scale>1);}
  function coords(clientX,clientY){const p=svg.createSVGPoint();p.x=clientX;p.y=clientY;return p.matrixTransform(svg.getScreenCTM().inverse());}
- function zoom(factor,point){const nx=clamp(scale*factor,1,5),p=point||{x:x+W/(2*scale),y:y+H/(2*scale)};x=p.x-(p.x-x)*scale/nx;y=p.y-(p.y-y)*scale/nx;scale=nx;render();}
+ function zoom(factor,point){const nx=clamp(scale*factor,1,8),p=point||{x:x+W/(2*scale),y:y+H/(2*scale)};x=p.x-(p.x-x)*scale/nx;y=p.y-(p.y-y)*scale/nx;scale=nx;render();}
  document.getElementById("zoom-in").addEventListener("click",()=>zoom(1.45));
  document.getElementById("zoom-out").addEventListener("click",()=>zoom(1/1.45));
  document.getElementById("zoom-reset").addEventListener("click",()=>{scale=1;x=0;y=0;render();});
@@ -19,5 +19,7 @@
  viewport.addEventListener("keydown",ev=>{if(ev.target!==viewport)return;const d=70/scale;const keys={ArrowLeft:[-d,0],ArrowRight:[d,0],ArrowUp:[0,-d],ArrowDown:[0,d]};if(keys[ev.key]){ev.preventDefault();x+=keys[ev.key][0];y+=keys[ev.key][1];render();}else if(ev.key==="+"||ev.key==="="){ev.preventDefault();zoom(1.45);}else if(ev.key==="-"){ev.preventDefault();zoom(1/1.45);}});
  const name=document.getElementById("place-name"),description=document.getElementById("place-description"),link=document.getElementById("place-link");
  for(const a of svg.querySelectorAll(".map-link")){const show=()=>{name.textContent=a.dataset.name;description.textContent=a.dataset.description;link.href=a.getAttribute("href");link.textContent="Ouvrir la fiche →";};a.addEventListener("pointerenter",show);a.addEventListener("focus",show);a.addEventListener("pointerdown",show);}
+ const toggle=document.getElementById("toggle-baronnies");if(toggle)toggle.addEventListener("click",()=>{const active=svg.classList.toggle("show-baronnies");toggle.setAttribute("aria-pressed",String(active));});
+ const full=document.getElementById("atlas-fullscreen");if(full)full.addEventListener("click",async()=>{const atlas=viewport.closest(".atlas");if(document.fullscreenElement){await document.exitFullscreen?.();return;}if(atlas.requestFullscreen){try{await atlas.requestFullscreen();return;}catch{}}atlas.classList.toggle("atlas-expanded");});
  render();
 })();

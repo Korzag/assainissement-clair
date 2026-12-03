@@ -1,0 +1,1 @@
+"use strict";(()=>{const items=document.querySelectorAll("img[data-original]");for(const img of items){const original=img.dataset.original,probe=new Image();probe.onload=()=>{img.src=original;const link=img.closest(".art-link");if(link)link.href=original;const status=img.closest("figure")?.querySelector(".art-status");if(status)status.textContent="";};probe.src=original;}})();

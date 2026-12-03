@@ -27,6 +27,12 @@
         "aureance",
         "selorne",
         "ville-royaume-1"
+      ],
+      "gallery": [
+        "lieux/royaume.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
       ]
     },
     {
@@ -44,6 +50,12 @@
         "passage-nord",
         "monts-infinis",
         "gobelins"
+      ],
+      "gallery": [
+        "lieux/terres-inconnues.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
       ]
     },
     {
@@ -126,6 +138,13 @@
         "royaume",
         "passage-nord",
         "terres-inconnues"
+      ],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/monts-infinis.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
       ]
     },
     {
@@ -145,6 +164,13 @@
       "related": [
         "monts-infinis",
         "terres-inconnues"
+      ],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/passage-nord.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
       ]
     },
     {
@@ -163,6 +189,13 @@
         "ville-mages-2",
         "academie",
         "royaume"
+      ],
+      "baronnie": "baronnie-ferenyl",
+      "gallery": [
+        "lieux/ile-des-mages.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
       ]
     },
     {
@@ -183,6 +216,13 @@
       "related": [
         "academie",
         "ville-mages-2"
+      ],
+      "baronnie": "baronnie-ferenyl",
+      "gallery": [
+        "lieux/ville-mages-1.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
       ]
     },
     {
@@ -203,6 +243,13 @@
       "related": [
         "academie",
         "ville-mages-1"
+      ],
+      "baronnie": "baronnie-ferenyl",
+      "gallery": [
+        "lieux/ville-mages-2.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
       ]
     },
     {
@@ -223,6 +270,13 @@
       "related": [
         "ville-mages-1",
         "ville-mages-2"
+      ],
+      "baronnie": "baronnie-ferenyl",
+      "gallery": [
+        "lieux/academie.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
       ]
     },
     {
@@ -245,6 +299,13 @@
         "ile-7",
         "ile-8",
         "ile-9"
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/archipel.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -264,6 +325,13 @@
       "label": [
         120,
         315
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-1.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -283,6 +351,13 @@
       "label": [
         217,
         366
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-2.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -302,6 +377,13 @@
       "label": [
         81,
         424
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-3.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -321,6 +403,13 @@
       "label": [
         165,
         470
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-4.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -340,6 +429,13 @@
       "label": [
         239,
         542
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-5.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -359,6 +455,13 @@
       "label": [
         78,
         575
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-6.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -378,6 +481,13 @@
       "label": [
         159,
         647
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-7.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -397,6 +507,13 @@
       "label": [
         247,
         712
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-8.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -416,6 +533,13 @@
       "label": [
         98,
         770
+      ],
+      "baronnie": "baronnie-azar-phu-den",
+      "gallery": [
+        "lieux/ile-9.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
       ]
     },
     {
@@ -430,6 +554,12 @@
       ],
       "related": [
         "royaume"
+      ],
+      "gallery": [
+        "lieux/ocean.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
       ]
     },
     {
@@ -452,6 +582,13 @@
       "related": [
         "aureance",
         "selorne"
+      ],
+      "baronnie": "baronnie-valderive",
+      "gallery": [
+        "lieux/ville-royaume-1.webp",
+        "valderive-2.webp",
+        "valderive-3.webp",
+        "valderive-4.webp"
       ]
     },
     {
@@ -471,7 +608,14 @@
         479
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-2.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-3",
@@ -490,7 +634,14 @@
         343
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-3.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-4",
@@ -509,7 +660,14 @@
         353
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-4.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-5",
@@ -528,7 +686,14 @@
         344
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/ville-royaume-5.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-6",
@@ -547,7 +712,14 @@
         480
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/ville-royaume-6.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-7",
@@ -566,7 +738,14 @@
         604
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/ville-royaume-7.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-8",
@@ -585,7 +764,14 @@
         773
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/ville-royaume-8.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-9",
@@ -604,7 +790,14 @@
         800
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-9.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-10",
@@ -623,7 +816,14 @@
         795
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-10.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-11",
@@ -642,7 +842,14 @@
         756
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-erden",
+      "gallery": [
+        "lieux/ville-royaume-11.webp",
+        "erden-2.webp",
+        "erden-3.webp",
+        "erden-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-12",
@@ -661,7 +868,14 @@
         639
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-erden",
+      "gallery": [
+        "lieux/ville-royaume-12.webp",
+        "erden-2.webp",
+        "erden-3.webp",
+        "erden-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-13",
@@ -680,7 +894,14 @@
         543
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ville-royaume-13.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "id": "ville-royaume-14",
@@ -699,7 +920,14 @@
         629
       ],
       "parent": "royaume",
-      "related": []
+      "related": [],
+      "baronnie": "baronnie-boisjoli",
+      "gallery": [
+        "lieux/ville-royaume-14.webp",
+        "boisjoli-2.webp",
+        "boisjoli-3.webp",
+        "boisjoli-4.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -717,7 +945,13 @@
         411,
         394
       ],
-      "angle": -20
+      "angle": -20,
+      "gallery": [
+        "lieux/aureance.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -737,7 +971,13 @@
         693,
         551
       ],
-      "angle": 19
+      "angle": 19,
+      "gallery": [
+        "lieux/selorne.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -764,6 +1004,13 @@
       "label": [
         590,
         300
+      ],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/bois-de-lorne.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
       ]
     },
     {
@@ -791,6 +1038,13 @@
       "label": [
         464,
         492
+      ],
+      "baronnie": "baronnie-erden",
+      "gallery": [
+        "lieux/foret-des-cornes.webp",
+        "erden-2.webp",
+        "erden-3.webp",
+        "erden-4.webp"
       ]
     },
     {
@@ -824,6 +1078,13 @@
       "label": [
         1020,
         387
+      ],
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/sylve-noire.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
       ]
     },
     {
@@ -845,6 +1106,13 @@
       "label": [
         721,
         190
+      ],
+      "baronnie": "baronnie-ferenyl",
+      "gallery": [
+        "lieux/bois-des-voiles.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
       ]
     },
     {
@@ -872,6 +1140,13 @@
       "label": [
         760,
         676
+      ],
+      "baronnie": "baronnie-boisjoli",
+      "gallery": [
+        "lieux/foret-de-ronce.webp",
+        "boisjoli-2.webp",
+        "boisjoli-3.webp",
+        "boisjoli-4.webp"
       ]
     },
     {
@@ -909,6 +1184,13 @@
       "label": [
         470,
         291
+      ],
+      "baronnie": "baronnie-valderive",
+      "gallery": [
+        "lieux/hauteurs-de-valderive.webp",
+        "valderive-2.webp",
+        "valderive-3.webp",
+        "valderive-4.webp"
       ]
     },
     {
@@ -944,6 +1226,13 @@
       "label": [
         503,
         644
+      ],
+      "baronnie": "baronnie-erden",
+      "gallery": [
+        "lieux/collines-fauves.webp",
+        "erden-2.webp",
+        "erden-3.webp",
+        "erden-4.webp"
       ]
     },
     {
@@ -958,6 +1247,13 @@
       "label": [
         895,
         485
+      ],
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/lac-miroir.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
       ]
     },
     {
@@ -977,6 +1273,13 @@
       "label": [
         805,
         809
+      ],
+      "baronnie": "baronnie-boisjoli",
+      "gallery": [
+        "lieux/marais-gris.webp",
+        "boisjoli-2.webp",
+        "boisjoli-3.webp",
+        "boisjoli-4.webp"
       ]
     },
     {
@@ -997,7 +1300,14 @@
         1136,
         246
       ],
-      "symbol": "fort"
+      "symbol": "fort",
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/fort-veille.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -1015,7 +1325,14 @@
         710,
         450
       ],
-      "symbol": "ruin"
+      "symbol": "ruin",
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/ruines-erynd.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -1033,7 +1350,14 @@
         622,
         696
       ],
-      "symbol": "temple"
+      "symbol": "temple",
+      "baronnie": "baronnie-furul",
+      "gallery": [
+        "lieux/sanctuaire-aube.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     },
     {
       "parent": "royaume",
@@ -1051,7 +1375,311 @@
         1144,
         635
       ],
-      "symbol": "cave"
+      "symbol": "cave",
+      "baronnie": "baronnie-col",
+      "gallery": [
+        "lieux/gouffre-oubli.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
+    },
+    {
+      "id": "mer-occident",
+      "name": "Mer d’Occident",
+      "kind": "Mer",
+      "direction": "Eaux du royaume",
+      "description": "Mer située à l’ouest du continent, entre le royaume et les neuf îles.",
+      "label": [
+        173,
+        167
+      ],
+      "related": [],
+      "gallery": [
+        "lieux/mer-occident.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
+      ]
+    },
+    {
+      "id": "mer-boreale",
+      "name": "Mer Boréale",
+      "kind": "Mer",
+      "direction": "Eaux du royaume",
+      "description": "Mer septentrionale qui sépare le continent de Ferenyl.",
+      "label": [
+        432,
+        218
+      ],
+      "related": [],
+      "gallery": [
+        "lieux/mer-boreale.webp",
+        "furul-1.webp",
+        "furul-4.webp",
+        "col-1.webp"
+      ]
+    },
+    {
+      "id": "baronnie-ferenyl",
+      "slug": "ferenyl",
+      "name": "Baronnie de Ferenyl",
+      "kind": "Baronnie",
+      "direction": "Nord — Île des Mages",
+      "color": "#997cc1",
+      "identity": "Savoir, études et magie",
+      "members": [
+        "ile-des-mages",
+        "ville-mages-1",
+        "ville-mages-2",
+        "academie",
+        "bois-des-voiles"
+      ],
+      "label": [
+        802,
+        219
+      ],
+      "parent": "royaume",
+      "description": "Savoir, études et magie. Nord — Île des Mages.",
+      "related": [
+        "ile-des-mages",
+        "ville-mages-1",
+        "ville-mages-2",
+        "academie",
+        "bois-des-voiles"
+      ],
+      "gallery": [
+        "ferenyl-1.webp",
+        "ferenyl-2.webp",
+        "ferenyl-3.webp",
+        "ferenyl-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-col",
+      "slug": "col",
+      "name": "Baronnie du Col",
+      "kind": "Baronnie",
+      "direction": "Frontière orientale",
+      "color": "#a75c4d",
+      "identity": "Travail, austérité et frontière",
+      "members": [
+        "monts-infinis",
+        "passage-nord",
+        "ville-royaume-5",
+        "ville-royaume-6",
+        "ville-royaume-7",
+        "ville-royaume-8",
+        "fort-veille",
+        "gouffre-oubli",
+        "sylve-noire"
+      ],
+      "label": [
+        1104,
+        529
+      ],
+      "parent": "royaume",
+      "description": "Travail, austérité et frontière. Frontière orientale.",
+      "related": [
+        "monts-infinis",
+        "passage-nord",
+        "ville-royaume-5",
+        "ville-royaume-6",
+        "ville-royaume-7",
+        "ville-royaume-8",
+        "fort-veille",
+        "gouffre-oubli",
+        "sylve-noire"
+      ],
+      "gallery": [
+        "col-1.webp",
+        "col-2.webp",
+        "col-3.webp",
+        "col-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-azar-phu-den",
+      "slug": "azar-phu-den",
+      "name": "Baronnie d’Azar Phu Den",
+      "kind": "Baronnie",
+      "direction": "Archipel occidental",
+      "color": "#3f9e9c",
+      "identity": "Festivités, tournois et piraterie",
+      "members": [
+        "archipel",
+        "ile-1",
+        "ile-2",
+        "ile-3",
+        "ile-4",
+        "ile-5",
+        "ile-6",
+        "ile-7",
+        "ile-8",
+        "ile-9"
+      ],
+      "label": [
+        155,
+        278
+      ],
+      "parent": "royaume",
+      "description": "Festivités, tournois et piraterie. Archipel occidental.",
+      "related": [
+        "archipel",
+        "ile-1",
+        "ile-2",
+        "ile-3",
+        "ile-4",
+        "ile-5",
+        "ile-6",
+        "ile-7",
+        "ile-8",
+        "ile-9"
+      ],
+      "gallery": [
+        "azar-phu-den-1.webp",
+        "azar-phu-den-2.webp",
+        "azar-phu-den-3.webp",
+        "azar-phu-den-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-valderive",
+      "slug": "valderive",
+      "name": "Baronnie de Valdérive",
+      "kind": "Baronnie",
+      "direction": "Nord-ouest — fief royal",
+      "color": "#c59b4f",
+      "identity": "Couronne et diplomatie",
+      "members": [
+        "ville-royaume-1",
+        "hauteurs-de-valderive"
+      ],
+      "label": [
+        477,
+        423
+      ],
+      "parent": "royaume",
+      "description": "Couronne et diplomatie. Nord-ouest — fief royal.",
+      "related": [
+        "ville-royaume-1",
+        "hauteurs-de-valderive"
+      ],
+      "gallery": [
+        "valderive-1.webp",
+        "valderive-2.webp",
+        "valderive-3.webp",
+        "valderive-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-erden",
+      "slug": "erden",
+      "name": "Baronnie d’Erden",
+      "kind": "Baronnie",
+      "direction": "Sud-ouest",
+      "color": "#6989ae",
+      "identity": "Forêts, chasse et traditions",
+      "members": [
+        "ville-royaume-11",
+        "ville-royaume-12",
+        "foret-des-cornes",
+        "collines-fauves"
+      ],
+      "label": [
+        466,
+        657
+      ],
+      "parent": "royaume",
+      "description": "Forêts, chasse et traditions. Sud-ouest.",
+      "related": [
+        "ville-royaume-11",
+        "ville-royaume-12",
+        "foret-des-cornes",
+        "collines-fauves"
+      ],
+      "gallery": [
+        "erden-1.webp",
+        "erden-2.webp",
+        "erden-3.webp",
+        "erden-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-boisjoli",
+      "slug": "boisjoli",
+      "name": "Baronnie de Boisjoli",
+      "kind": "Baronnie",
+      "direction": "Sud — autour d’Orvannes",
+      "color": "#8ca85d",
+      "identity": "Campagnes, élevage et tranquillité",
+      "members": [
+        "ville-royaume-14",
+        "foret-de-ronce",
+        "marais-gris"
+      ],
+      "label": [
+        791,
+        651
+      ],
+      "parent": "royaume",
+      "description": "Campagnes, élevage et tranquillité. Sud — autour d’Orvannes.",
+      "related": [
+        "ville-royaume-14",
+        "foret-de-ronce",
+        "marais-gris"
+      ],
+      "gallery": [
+        "boisjoli-1.webp",
+        "boisjoli-2.webp",
+        "boisjoli-3.webp",
+        "boisjoli-4.webp"
+      ]
+    },
+    {
+      "id": "baronnie-furul",
+      "slug": "furul",
+      "name": "Baronnie de Fur’ul",
+      "kind": "Baronnie",
+      "direction": "Centre du royaume",
+      "color": "#a9a35a",
+      "identity": "Commerce et prospérité",
+      "members": [
+        "ville-royaume-2",
+        "ville-royaume-3",
+        "ville-royaume-4",
+        "ville-royaume-9",
+        "ville-royaume-10",
+        "ville-royaume-13",
+        "bois-de-lorne",
+        "lac-miroir",
+        "ruines-erynd",
+        "sanctuaire-aube"
+      ],
+      "label": [
+        751,
+        470
+      ],
+      "parent": "royaume",
+      "description": "Commerce et prospérité. Centre du royaume.",
+      "related": [
+        "ville-royaume-2",
+        "ville-royaume-3",
+        "ville-royaume-4",
+        "ville-royaume-9",
+        "ville-royaume-10",
+        "ville-royaume-13",
+        "bois-de-lorne",
+        "lac-miroir",
+        "ruines-erynd",
+        "sanctuaire-aube"
+      ],
+      "gallery": [
+        "furul-1.webp",
+        "furul-2.webp",
+        "furul-3.webp",
+        "furul-4.webp"
+      ]
     }
   ],
   "entities": [
@@ -1330,7 +1958,7 @@
   "atlas": {
     "width": 1600,
     "height": 1000,
-    "edition": 3,
+    "edition": 4,
     "tributaries": [
       "M580 380 C588 404 560 429 568 461",
       "M684 484 C680 519 650 531 679 562",
@@ -1348,5 +1976,187 @@
       "M385 610 Q484 580 615 514 M677 766 Q726 672 795 600",
       "M650 116 Q726 102 801 110 T959 116"
     ]
-  }
+  },
+  "baronnies": [
+    {
+      "id": "baronnie-ferenyl",
+      "slug": "ferenyl",
+      "name": "Baronnie de Ferenyl",
+      "kind": "Baronnie",
+      "direction": "Nord — Île des Mages",
+      "color": "#997cc1",
+      "identity": "Savoir, études et magie",
+      "members": [
+        "ile-des-mages",
+        "ville-mages-1",
+        "ville-mages-2",
+        "academie",
+        "bois-des-voiles"
+      ],
+      "label": [
+        802,
+        219
+      ]
+    },
+    {
+      "id": "baronnie-col",
+      "slug": "col",
+      "name": "Baronnie du Col",
+      "kind": "Baronnie",
+      "direction": "Frontière orientale",
+      "color": "#a75c4d",
+      "identity": "Travail, austérité et frontière",
+      "members": [
+        "monts-infinis",
+        "passage-nord",
+        "ville-royaume-5",
+        "ville-royaume-6",
+        "ville-royaume-7",
+        "ville-royaume-8",
+        "fort-veille",
+        "gouffre-oubli",
+        "sylve-noire"
+      ],
+      "label": [
+        1104,
+        529
+      ]
+    },
+    {
+      "id": "baronnie-azar-phu-den",
+      "slug": "azar-phu-den",
+      "name": "Baronnie d’Azar Phu Den",
+      "kind": "Baronnie",
+      "direction": "Archipel occidental",
+      "color": "#3f9e9c",
+      "identity": "Festivités, tournois et piraterie",
+      "members": [
+        "archipel",
+        "ile-1",
+        "ile-2",
+        "ile-3",
+        "ile-4",
+        "ile-5",
+        "ile-6",
+        "ile-7",
+        "ile-8",
+        "ile-9"
+      ],
+      "label": [
+        155,
+        278
+      ]
+    },
+    {
+      "id": "baronnie-valderive",
+      "slug": "valderive",
+      "name": "Baronnie de Valdérive",
+      "kind": "Baronnie",
+      "direction": "Nord-ouest — fief royal",
+      "color": "#c59b4f",
+      "identity": "Couronne et diplomatie",
+      "members": [
+        "ville-royaume-1",
+        "hauteurs-de-valderive"
+      ],
+      "label": [
+        477,
+        423
+      ]
+    },
+    {
+      "id": "baronnie-erden",
+      "slug": "erden",
+      "name": "Baronnie d’Erden",
+      "kind": "Baronnie",
+      "direction": "Sud-ouest",
+      "color": "#6989ae",
+      "identity": "Forêts, chasse et traditions",
+      "members": [
+        "ville-royaume-11",
+        "ville-royaume-12",
+        "foret-des-cornes",
+        "collines-fauves"
+      ],
+      "label": [
+        466,
+        657
+      ]
+    },
+    {
+      "id": "baronnie-boisjoli",
+      "slug": "boisjoli",
+      "name": "Baronnie de Boisjoli",
+      "kind": "Baronnie",
+      "direction": "Sud — autour d’Orvannes",
+      "color": "#8ca85d",
+      "identity": "Campagnes, élevage et tranquillité",
+      "members": [
+        "ville-royaume-14",
+        "foret-de-ronce",
+        "marais-gris"
+      ],
+      "label": [
+        791,
+        651
+      ]
+    },
+    {
+      "id": "baronnie-furul",
+      "slug": "furul",
+      "name": "Baronnie de Fur’ul",
+      "kind": "Baronnie",
+      "direction": "Centre du royaume",
+      "color": "#a9a35a",
+      "identity": "Commerce et prospérité",
+      "members": [
+        "ville-royaume-2",
+        "ville-royaume-3",
+        "ville-royaume-4",
+        "ville-royaume-9",
+        "ville-royaume-10",
+        "ville-royaume-13",
+        "bois-de-lorne",
+        "lac-miroir",
+        "ruines-erynd",
+        "sanctuaire-aube"
+      ],
+      "label": [
+        751,
+        470
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "Il y a environ 50 ans",
+      "title": "La Grande Guerre",
+      "status": "Établi",
+      "text": "Arthesya et les royaumes gobelins sont engagés dans une grande guerre. Le conflit constitue le point de départ de l’histoire récente du royaume."
+    },
+    {
+      "date": "Origines du conflit",
+      "title": "Les causes de la guerre",
+      "status": "À définir",
+      "text": "Les causes, les premières hostilités et les intérêts respectifs des royaumes restent à préciser."
+    },
+    {
+      "date": "Pendant la guerre",
+      "title": "Les sept territoires face au conflit",
+      "status": "Proposition de campagne",
+      "text": "Les campagnes peuvent explorer des témoignages contradictoires, des archives, des familles déplacées et les souvenirs des combattants. Le rôle exact de chaque baronnie reste ouvert."
+    },
+    {
+      "date": "Après la guerre",
+      "title": "L’issue et ses conséquences",
+      "status": "À définir",
+      "text": "La durée, les vainqueurs, les pertes, les accords éventuels et l’état actuel des relations avec les royaumes gobelins ne sont pas encore fixés."
+    },
+    {
+      "date": "Aujourd’hui",
+      "title": "Cinquante ans de mémoire",
+      "status": "Proposition de campagne",
+      "text": "Des personnages peuvent rechercher les traces de la Grande Guerre, comparer les récits familiaux aux archives et découvrir ce qui a été oublié. Ces pistes ne présupposent pas l’issue du conflit."
+    }
+  ]
 }
