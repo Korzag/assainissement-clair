@@ -665,5 +665,1025 @@
       "Un navire rapporte des cartes qui semblent dessinées à partir de positions impossibles.",
       "Deux étudiants disparaissent après avoir accepté une mission rémunérée sur le continent."
     ]
+  },
+  "royaume": {
+    "lines": [
+      "Le grand royaume continental s’étend entre la mer occidentale et les Monts Infinis. Sa capitale, Valdérive, se trouve au nord-ouest, près des sources de deux grands fleuves. Quatorze villes sont indiquées sur la carte ; les frontières des provinces restent à définir.",
+      "Les routes des sept baronnies donnent au lieu son premier caractère.",
+      "La diversité des communautés et des climats complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les institutions de la couronne et les usages locaux constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les archives et la mémoire du conflit offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les caravanes et les délégations méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un itinéraire à travers plusieurs territoires.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Le grand royaume offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un itinéraire à travers plusieurs territoires.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "terres-inconnues": {
+    "lines": [
+      "Au-delà des Monts Infinis s’étend le monde des gobelins. Sa géographie et ses habitants sont encore largement inconnus du royaume.",
+      "La brume au-delà des Monts Infinis donnent au lieu son premier caractère.",
+      "Les rares témoignages des voyageurs complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les limites du savoir des cartographes constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits contradictoires de la Grande Guerre offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les difficultés de communication méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une enquête sur un témoignage venu de l’est.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Terres inconnues offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une enquête sur un témoignage venu de l’est.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "monts-infinis": {
+    "lines": [
+      "Une immense chaîne de montagnes forme la frontière orientale du royaume. À son extrémité nord subsiste un passage très étroit vers les terres inconnues.",
+      "Les crêtes neigeuses et les vallées profondes donnent au lieu son premier caractère.",
+      "Les versants rocailleux et les variations du temps complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les chemins des guides et les abris de montagne constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les souvenirs incertains du conflit frontalier offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les difficultés du ravitaillement méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une expédition vers un refuge isolé.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Les Monts Infinis offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une expédition vers un refuge isolé.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "passage-nord": {
+    "lines": [
+      "Le passage étroit à l’extrémité nord des Monts Infinis, qui permet de rejoindre les terres orientales inconnues. Le nom est une proposition pour cette édition de l’atlas.",
+      "Le défilé étroit et ses parois donnent au lieu son premier caractère.",
+      "Les contrôles et les haltes de voyageurs complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les pierres marquées et les sentiers exposés constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits de la Grande Guerre offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les changements de visibilité et les éboulements méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un message arrivé de l’autre côté du col.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Col du Dernier Seuil offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un message arrivé de l’autre côté du col.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-des-mages": {
+    "lines": [
+      "Une grande île au nord du continent. Elle accueille deux villes principales ainsi que l’Académie de magie.",
+      "Les falaises et les terrasses de Ferenyl donnent au lieu son premier caractère.",
+      "Les deux cités et l’Académie complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les jardins d’étude et les ateliers savants constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les collections de témoignages anciens offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les traversées de la mer Boréale méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une recherche entre les deux villes.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "L’Île des Mages offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une recherche entre les deux villes.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "academie": {
+    "lines": [
+      "L’Académie de magie se trouve sur l’Île des Mages. Son fonctionnement, ses enseignements et son histoire restent à définir.",
+      "Les salles de cours et les observatoires donnent au lieu son premier caractère.",
+      "Les bibliothèques et les ateliers d’expérimentation complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les relations entre maîtres et étudiants constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les manuscrits portant sur la Grande Guerre offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les règles d’accès aux collections méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une expérience dont les résultats se contredisent.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Académie de magie offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une expérience dont les résultats se contredisent.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "archipel": {
+    "lines": [
+      "Neuf petites îles se trouvent à l’ouest du continent. Leurs noms, leurs habitants, leurs particularités et leurs histoires seront définis progressivement.",
+      "Les neuf îles aux rivages irréguliers donnent au lieu son premier caractère.",
+      "Les lagons, les récifs et les pirogues complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les festivités et les compétitions constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les chansons anciennes et les journaux de bord offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les rivalités de navigation méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une régate qui conduit à une crique oubliée.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "L’archipel des neuf îles offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une régate qui conduit à une crique oubliée.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-1": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les anses rocheuses donnent au lieu son premier caractère.",
+      "La lumière sur les eaux complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une embarcation échouée.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 1 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une embarcation échouée.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-2": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les plages abritées donnent au lieu son premier caractère.",
+      "Les changements de marée complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un trophée perdu.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 2 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un trophée perdu.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-3": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les pistes de crête donnent au lieu son premier caractère.",
+      "Le vent sur les hauteurs complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une course interrompue.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 3 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une course interrompue.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-4": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les petits débarcadères donnent au lieu son premier caractère.",
+      "Les chemins du rivage complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un équipage en retard.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 4 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un équipage en retard.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-5": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les récifs donnent au lieu son premier caractère.",
+      "Les eaux peu profondes complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un fanal éteint.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 5 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un fanal éteint.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-6": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les vergers côtiers donnent au lieu son premier caractère.",
+      "Les sentiers ombragés complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un chant dont le sens est oublié.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 6 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un chant dont le sens est oublié.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-7": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les falaises exposées donnent au lieu son premier caractère.",
+      "Les embruns complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un défi lancé par un visiteur.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 7 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un défi lancé par un visiteur.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-8": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les chenaux étroits donnent au lieu son premier caractère.",
+      "Les courants entre les îles complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un carnet retrouvé.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 8 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un carnet retrouvé.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ile-9": {
+    "lines": [
+      "L’une des neuf îles de l’archipel occidental. Son numéro est un repère de travail, et non son nom officiel. Sa population, son histoire et ses particularités restent à définir.",
+      "Les criques isolées donnent au lieu son premier caractère.",
+      "Les grottes du littoral complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navigateurs et les concurrents des fêtes insulaires constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits transmis lors des veillées offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les passages que les cartes ne détaillent pas méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une crique dont le plan est contesté.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Île 9 offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une crique dont le plan est contesté.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ocean": {
+    "lines": [
+      "Au sud du royaume s’étend un immense océan. Aucune terre n’y est connue.",
+      "L’immensité marine au sud du royaume donnent au lieu son premier caractère.",
+      "Les vents, les courants et les tempêtes complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les navires qui longent les côtes constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits des traversées anciennes offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les limites des cartes marines méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un navire dont le journal s’interrompt.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Océan du sud offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un navire dont le journal s’interrompt.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "aureance": {
+    "lines": [
+      "Un des deux grands fleuves issus des hauteurs de Valdérive. Il s’écoule vers l’ouest, puis rejoint la mer près de Brumecap.",
+      "Les sources proches de Valdérive donnent au lieu son premier caractère.",
+      "Les rives et les passages vers l’ouest complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les moulins et les terres cultivées constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les anciens droits d’usage de l’eau offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les variations de débit méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un conflit entre deux communautés riveraines.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "L’Auréance offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un conflit entre deux communautés riveraines.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "selorne": {
+    "lines": [
+      "Le second grand fleuve prend naissance près de Valdérive. Il traverse les terres intérieures vers le sud-est et se jette dans l’océan du sud près de Selvar.",
+      "Les sources des hauteurs royales donnent au lieu son premier caractère.",
+      "Le cours sinueux vers le sud-est complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les ponts, les barges et les moulins constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les archives des passages fluviaux offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les crues et les bancs de sable méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une barge retrouvée sans équipage.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "La Sélorne offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une barge retrouvée sans équipage.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "bois-de-lorne": {
+    "lines": [
+      "Massif forestier situé au nord des terres intérieures, entre Valdérive et Hauterive.",
+      "Les frondaisons du nord intérieur donnent au lieu son premier caractère.",
+      "Les sentiers entre Valdérive et Hauterive complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les guides et les cueilleurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les anciennes bornes de chemin offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les pistes qui disparaissent sous les feuilles méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une balise déplacée pendant la nuit.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Bois de Lorne offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une balise déplacée pendant la nuit.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "foret-des-cornes": {
+    "lines": [
+      "Grande forêt des terres occidentales, au nord-est de Belorme.",
+      "Les grands arbres des terres occidentales donnent au lieu son premier caractère.",
+      "Les clairières et les traces animales complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les chasseurs et les forestiers constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les droits anciens de passage offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les détours imposés par la végétation méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un concours de chasse perturbé par une piste étrange.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Forêt des Cornes offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un concours de chasse perturbé par une piste étrange.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "sylve-noire": {
+    "lines": [
+      "Vaste forêt située dans les terres de l’est, en deçà des montagnes.",
+      "Les massifs sombres des terres orientales donnent au lieu son premier caractère.",
+      "Les sous-bois épais et les vallons complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les coupeurs de bois et les guides constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les vestiges mal documentés offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les brumes de la lisière méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une équipe qui ne revient pas de son chantier.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "La Sylve Noire offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une équipe qui ne revient pas de son chantier.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "bois-des-voiles": {
+    "lines": [
+      "Forêt située sur l’Île des Mages, au sud-ouest de l’académie.",
+      "Les bosquets méridionaux de Ferenyl donnent au lieu son premier caractère.",
+      "Les chemins d’étude et les plantes complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les naturalistes et les étudiants constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les anciennes annotations botaniques offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les différences entre observations méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une inscription qui paraît changer au crépuscule.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Bois des Voiles offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une inscription qui paraît changer au crépuscule.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "foret-de-ronce": {
+    "lines": [
+      "Forêt méridionale entre les plaines intérieures et la côte sud.",
+      "Les haies et les arbres méridionaux donnent au lieu son premier caractère.",
+      "Les passages étroits et les clairières complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les bergers et les habitants de Boisjoli constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les limites anciennes de pâturage offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les chemins recouverts par les ronces méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un troupeau qui refuse de suivre son chemin habituel.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Forêt de Ronce offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un troupeau qui refuse de suivre son chemin habituel.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "hauteurs-de-valderive": {
+    "lines": [
+      "Les hauteurs autour de la capitale, où se trouvent les sources des deux grands fleuves.",
+      "Les pentes au-dessus de la capitale donnent au lieu son premier caractère.",
+      "Les deux sources et les ruisseaux complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les gardiens des eaux et les voyageurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les archives des aménagements offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les variations inhabituelles du débit méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une source dont le niveau baisse sans explication.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Hauteurs de Valdérive offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une source dont le niveau baisse sans explication.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "collines-fauves": {
+    "lines": [
+      "Région vallonnée de la partie sud-ouest du royaume.",
+      "Les coteaux du sud-ouest donnent au lieu son premier caractère.",
+      "Les crêtes et les vallons cultivés complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les chasseurs, les guides et les cultivateurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les vieilles limites de domaines offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les détours et les chemins boueux méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une pierre portant deux armoiries.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Collines Fauves offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une pierre portant deux armoiries.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "lac-miroir": {
+    "lines": [
+      "Lac des plaines centrales, alimenté par les eaux des hauteurs orientales.",
+      "Les eaux du bassin central donnent au lieu son premier caractère.",
+      "Les berges et les reflets des reliefs complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les pêcheurs et les observateurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les témoignages recueillis au fil des saisons offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les changements de niveau méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un reflet qui ne correspond pas au paysage.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Lac du Miroir offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un reflet qui ne correspond pas au paysage.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "marais-gris": {
+    "lines": [
+      "Zone humide des basses terres, à l’ouest de l’estuaire de la Sélorne.",
+      "Les roseaux et les sols humides donnent au lieu son premier caractère.",
+      "Les passages praticables et les zones inondées complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les guides et les riverains constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les anciennes digues et cartes offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les brumes et les sols instables méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une passerelle retrouvée loin de son emplacement.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Marais Gris offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une passerelle retrouvée loin de son emplacement.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "fort-veille": {
+    "lines": [
+      "Forteresse marquée à l’entrée occidentale du passage septentrional des Monts Infinis. Son histoire reste à définir.",
+      "Les murs de pierre de la frontière donnent au lieu son premier caractère.",
+      "Les tours et les chemins de garde complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les sentinelles et les équipes de ravitaillement constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les registres relatifs à la Grande Guerre offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les signaux et les mauvaises conditions météo méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une alerte dont aucun guetteur ne reconnaît l’origine.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Fort de la Veille offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une alerte dont aucun guetteur ne reconnaît l’origine.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "ruines-erynd": {
+    "lines": [
+      "Site de ruines signalé dans les terres intérieures. Son origine et son histoire ne sont pas encore établies.",
+      "Les pierres effondrées des terres intérieures donnent au lieu son premier caractère.",
+      "Les fondations visibles et les salles obstruées complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les chercheurs et les voyageurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les interprétations concurrentes des vestiges offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les risques de fragilité du site méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une inscription que deux experts traduisent différemment.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Ruines d’Erynd offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une inscription que deux experts traduisent différemment.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "sanctuaire-aube": {
+    "lines": [
+      "Lieu remarquable indiqué dans les terres du sud. Sa fonction religieuse et son histoire restent à préciser.",
+      "Le paysage méridional et les premières lueurs donnent au lieu son premier caractère.",
+      "Les pierres et les chemins d’accès complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les visiteurs et les gardiens éventuels constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits dont l’origine reste à vérifier offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les usages du lieu à respecter méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu une offrande dont personne ne reconnaît le symbole.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Sanctuaire de l’Aube offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Une offrande dont personne ne reconnaît le symbole.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "gouffre-oubli": {
+    "lines": [
+      "Site naturel marqué au pied des Monts Infinis. Sa profondeur et son histoire restent à définir.",
+      "Les parois rocheuses des contreforts donnent au lieu son premier caractère.",
+      "Les abords et les profondeurs invisibles complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les guides et les curieux constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les relevés incomplets des explorateurs offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les risques de chute et de mauvaise visibilité méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un écho qui semble répondre aux visiteurs.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Gouffre de l’Oubli offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un écho qui semble répondre aux visiteurs.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "mer-occident": {
+    "lines": [
+      "Mer située à l’ouest du continent, entre le royaume et les neuf îles.",
+      "Les eaux entre continent et archipel donnent au lieu son premier caractère.",
+      "Les récifs et les chenaux des pilotes complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les voiliers marchands et les équipages libres constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les récits des marins âgés offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les brumes et les changements de marée méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un signal inattendu au large.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Mer d’Occident offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un signal inattendu au large.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
+  },
+  "mer-boreale": {
+    "lines": [
+      "Mer septentrionale qui sépare le continent de Ferenyl.",
+      "Les eaux froides du nord donnent au lieu son premier caractère.",
+      "Les traversées entre continent et Ferenyl complètent le paysage et permettent d’en varier les descriptions.",
+      "À l’arrivée, le maître du jeu peut insister sur la lumière, les sons et les conditions du moment.",
+      "Les observateurs et navigateurs constituent des interlocuteurs possibles lorsque leur présence est cohérente avec le lieu.",
+      "Les personnages ne disposent pas nécessairement de la même connaissance du terrain que ces habitués.",
+      "Les informations obtenues doivent être confrontées à ce que le groupe observe directement.",
+      "Un itinéraire qui paraît simple sur l’atlas peut demander du temps une fois sur place.",
+      "Les anciens carnets de navigation offrent des pistes à explorer sans en fixer d’avance l’interprétation.",
+      "Les témoignages anciens peuvent diverger : leur fiabilité fait partie de l’enquête.",
+      "Les vents et les brouillards méritent une attention particulière lors de la préparation d’une expédition.",
+      "Les conditions de visite peuvent changer entre le matin et la nuit ou d’une saison à l’autre.",
+      "Une rencontre locale peut fournir une indication, une demande de service ou un avertissement.",
+      "Les héros peuvent choisir d’observer, de négocier ou de poursuivre leur route plutôt que de combattre.",
+      "Le lieu peut servir d’étape indépendante ou de transition vers une autre région d’Arthesya.",
+      "Les traces de la Grande Guerre ne doivent y être introduites que si elles correspondent au récit historique retenu.",
+      "Les noms secondaires et l’histoire détaillée restent adaptables aux besoins du meneur.",
+      "Une première scène peut mettre en jeu un instrument de navigation qui se dérègle.",
+      "Les conséquences d’une décision doivent rester liées à la nature du lieu et aux personnes rencontrées.",
+      "Mer Boréale offre ainsi un cadre modulable pour des scènes de découverte, d’enquête ou de voyage."
+    ],
+    "hooks": [
+      "Un instrument de navigation qui se dérègle.",
+      "Deux témoignages se contredisent sur un événement récent.",
+      "Un indice découvert sur place renvoie vers un autre lieu du royaume."
+    ],
+    "template": true
   }
 }
