@@ -56,10 +56,9 @@
   img.decoding="async";
   img.width=compact?64:300;
   img.height=compact?76:300;
-  img.hidden=true;
   const icon=item.querySelector(".class-emblem,.leaf-emblem");
-  img.addEventListener("load",()=>{img.hidden=false;if(icon)icon.hidden=true;},{once:true});
-  img.addEventListener("error",()=>{img.remove();},{once:true});
+  if(icon)icon.hidden=true;
+  img.addEventListener("error",()=>{const wrapper=img.closest(".class-thumb-link");if(wrapper)wrapper.remove();else img.remove();if(icon)icon.hidden=false;},{once:true});
   img.src="/assets/illustrations/classes/"+match[1]+".webp";
   if(item.classList.contains("class-card")){
    const a=document.createElement("a");
