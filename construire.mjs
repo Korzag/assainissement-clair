@@ -309,6 +309,7 @@ world.choiceData=JSON.parse(readFileSync(join(root,"donnees/choix-capacites.json
 world.characterData=JSON.parse(readFileSync(join(root,"donnees/personnage-donnees.json"),"utf8"));
 world.people=JSON.parse(readFileSync(join(root,"donnees/personnages-illustres.json"),"utf8"));
 const files=build(world);
+files["public/projet-shaman/index.html"]=readFileSync(join(root,"sources","projet-shaman.html"),"utf8");
 for(const name of ["arthesya.css","atlas.js","illustrations.js","directory.js","personnage-moteur.js","personnage.js"])files["public/assets/"+name]=readFileSync(join(root,"sources",name),"utf8");
 // Retirer uniquement les anciennes pages générées et les anciens assets du site.
 for(const name of readdirSync(join(root,"public"),{withFileTypes:true})){

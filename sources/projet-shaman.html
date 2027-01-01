@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Projet Shaman · Carnet de roman</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4efe4;color:#203e39;font:15px system-ui}header{background:linear-gradient(115deg,#102d30,#295553);color:#fff7e2;position:relative;overflow:hidden}header svg{position:absolute;right:0;bottom:0;height:100%}section,main{width:min(1120px,93%);margin:auto;position:relative}section{padding:42px 0 46px}small{font:bold 11px system-ui;letter-spacing:2px;text-transform:uppercase;color:#94512e}header small{color:#f6cb8b}h1,h2{font:normal 56px Georgia;margin:9px 0 0}h1 i{color:#ffdc9e}h2{font-size:30px;margin:0}nav,footer,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{padding:14px 0;border-bottom:1px solid #d5ccba}button,select,input,textarea{font:inherit;color:inherit}button,select{cursor:pointer;background:transparent;border:1px solid #cbc4b4;padding:9px 12px;border-radius:7px;font-size:14px}nav button{border-color:transparent;font-weight:600}button:hover{background:#e8decb}button[aria-pressed=true],.primary{background:#214c45;color:white}.primary:hover{background:#30645b}.row{justify-content:space-between;margin:23px 0 16px}article{display:grid;grid-template-columns:235px 1fr;gap:24px}aside,form{min-width:0}aside button{display:block;width:100%;text-align:left;margin-bottom:6px;overflow-wrap:anywhere}form{background:#fffcf5;border:1px solid #ddd2bb;box-shadow:0 6px 20px #59351409;padding:24px;border-radius:10px}input,textarea{width:100%;border:0;background:transparent;padding:8px 0}input{font:28px Georgia;border-bottom:1px solid #ddd2bb}textarea{resize:vertical;font:18px/1.65 Georgia;min-height:290px}textarea::placeholder,input::placeholder{color:#787569}p{line-height:1.55;color:#616860;font-size:14px}form .row{margin:0 0 12px}footer{margin:22px 0 10px}output{margin-left:auto;font-size:13px}#remove{color:#93442c}button:disabled{opacity:.4;cursor:default}summary{cursor:pointer}details{margin-bottom:36px}
+@media(max-width:780px){section{padding:30px 0 66px}header svg{height:68%;right:-54px}h1{font-size:37px;text-shadow:0 1px 5px #143132}header small{font-size:9px}article{display:block}aside{display:flex;gap:6px;overflow:auto}aside button{white-space:nowrap;width:auto;max-width:85vw;text-overflow:ellipsis;overflow:hidden;flex-shrink:0}form{padding:14px}nav{gap:2px}nav button,button,select{font-size:13px;padding:8px}output{width:100%}h2{font-size:24px}input{font-size:23px}}
+</style>
+<header><svg viewBox="0 0 700 190" aria-hidden="true">
+<defs><path id="fir" d="M0 0l-7 22 4-2-9 19 6-2-11 21 9-4-14 23 19-4v12h6V73l19 4L8 54l9 4L6 37l6 2-9-19 4 2Z"/></defs>
+<g fill="#f3ce8e"><circle cx="466" cy="86" r="52"/><path d="M320 27l2 9 8 2-8 2-2 9-2-9-8-2 8-2ZM595 15l2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/></g>
+<g id="stars" fill="#fff5c9"></g>
+<path fill="#68847a" d="M80 190L282 89l49 20 57-47 64 51 98-47 150 86v38"/>
+<path fill="#e1dcba" d="M354 90l34-28 37 30-31-15 2 9-13-10Z"/>
+<path fill="#376561" d="M120 190l134-60 84 15 82-33 42 13 112-66 126 80v51"/>
+<path fill="#193e3e" d="M70 190l170-35 104 3 117-22 90-35 149 42v47"/>
+<path fill="#d9b677" d="M463 137q-90 14-26 20t-57 33h95q59-26-18-36t6-17"/>
+<g fill="#102c2c" id="forest"><path d="M0 190l270-27 100 27h130l200-91v91Z"/></g></svg>
+<section><small>Atelier d’écriture · Roman jeunesse</small><h1>Projet <i>Shaman</i></h1></section></header>
+<main><nav aria-label="Rubriques"></nav>
+<div class="row"><h2></h2><button class="primary" id="add"></button></div>
+<article><aside aria-label="Fiches"></aside><form onsubmit="return false">
+<div class="row"><small id="pos"></small><select aria-label="État"><option>Piste</option><option>En cours</option><option>À revoir</option><option>Validé</option></select></div>
+<input aria-label="Titre de la fiche"><p id="guide"></p>
+<textarea aria-label="Texte" placeholder="Écris ici, même en vrac…"></textarea>
+<div class="row"><span id="words"></span><div><button type="button" id="up" aria-label="Avancer dans la liste">↑</button> <button type="button" id="down" aria-label="Reculer dans la liste">↓</button> <button type="button" id="remove">Supprimer</button></div></div></form></article>
+<footer><button id="backup" class="primary">Sauvegarder (.json)</button><button id="restore">Importer</button><button id="read">Exporter le texte</button><output></output></footer>
+<input hidden type="file" accept=".json,application/json">
+<details><summary>Où sont mes textes et comment les partager ?</summary><p>Le carnet s’enregistre dans ce navigateur sur cet appareil. Il n’y a aucune synchronisation. Effacer les données du site ou fermer une session privée peut effacer tes textes. Sauvegarde régulièrement le fichier JSON. Tu peux le joindre à la conversation pour travailler sur le roman, puis importer la version mise à jour. L’export texte rassemble toutes les rubriques dans l’ordre des fiches.</p></details></main>
+<script>
+const $=s=>document.querySelector(s), key='shaman.v1';
+for(let i=1;i<65;i++){
+ const x=(i*173)%700;
+ $('#stars').innerHTML+='<circle cx="'+x+'" cy="'+(i*i*17%126)+'" r="'+(.4+i%3*.35)+'"/>';
+ if(x>505||x<346&&x>142) $('#forest').innerHTML+='<use href="#fir" transform="translate('+x+' '+((x>505?188-(x-505)*.43:185)-i%8*8)+') scale('+(i%8*.11+.27)+')"/>';
+}
+const tabs=[
+['Pitch','Une version','Le cœur du roman','À quel âge s’adresse le roman ? Qui est le héros, que veut-il et que risque-t-il de perdre ?'],
+['Personnages','Un personnage','Nom du personnage','Âge, désir, peur, secret… Comment parle ce personnage ? Quelle décision va le transformer ?'],
+['Lieux','Un lieu','Nom du lieu','Que voit-on, qu’entend-on en arrivant ? Que peut-il se passer ici et nulle part ailleurs ?'],
+['Univers','Une règle','Règle ou coutume','Comment fonctionne ce monde ? Quelles sont ses limites et que coûte une transgression ?'],
+['Chronologie','Un événement','Quand et quoi ?','Quand cela arrive-t-il ? Qui le sait à cet instant ? Utilise les flèches pour classer les événements dans le temps.'],
+['Intrigues','Une intrigue','Fil de l’histoire','Quelle question se pose le lecteur ? Où semer les indices et quand révéler la réponse ?'],
+['Chapitres','Un chapitre','Titre du chapitre','Qui raconte ? Que veut le personnage au début de la scène et qu’est-ce qui a changé à la fin ?'],
+['Idées','Une idée','Note libre','Une réplique, une image, une question à trancher ou une piste pour plus tard…']];
+const blank=()=>({title:'',body:'',state:0}), fresh=()=>Object.fromEntries(tabs.map(([t])=>[t,[blank()]]));
+let data=fresh(),tab=0,index=0,locked=false;
+const list=()=>data[tabs[tab][0]],current=()=>list()[index],statusLine=$('output'),title=$('form input'),body=$('textarea'),state=$('select'),file=$('[type=file]');
+function parse(raw){
+ const obj=JSON.parse(raw);
+ if(!obj||Object.keys(obj).length!==tabs.length||!tabs.every(([t])=>Array.isArray(obj[t])&&obj[t].length&&obj[t].every(f=>f&&typeof f.title==='string'&&typeof f.body==='string'&&[0,1,2,3].includes(f.state))))throw Error();
+ return obj;
+}
+try{const old=localStorage.getItem(key);if(old!==null)data=parse(old);statusLine.value='Enregistrement local · ce navigateur uniquement'}catch{locked=true;statusLine.value='Lecture impossible · sauvegarde par fichier uniquement'}
+function save(){
+ try{if(locked)throw Error();if(localStorage.getItem(key)!==last)throw Error();lastWrite()}catch{statusLine.value='Stockage indisponible ou modifié ailleurs · sauvegarde le fichier JSON'}
+}
+let last;
+try{last=localStorage.getItem(key)}catch{}
+function lastWrite(){const raw=JSON.stringify(data);localStorage.setItem(key,raw);last=raw;statusLine.value='Enregistré dans ce navigateur ✓'}
+function choices(target,names,active,choose){
+ $(target).replaceChildren(...names.map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',i===active);b.onclick=()=>choose(i);return b}))
+}
+function count(){let n=(body.value.match(/\S+/g)||[]).length;$('#words').textContent=n+' mot'+(n>1?'s':'')}
+function labels(){choices('aside',list().map((f,i)=>(i+1)+'. '+(f.title.trim()||tabs[tab][2])),index,i=>{index=i;render()})}
+function render(){
+ choices('nav',tabs.map(t=>t[0]),tab,i=>{tab=i;index=0;render()});
+ const [name,add,hint,guide]=tabs[tab];
+ $('h2').textContent=name;$('#add').textContent='+ '+add;$('#guide').textContent=guide;
+ $('#pos').textContent='Fiche '+(index+1)+' / '+list().length;
+ title.placeholder=hint;title.value=current().title;body.value=current().body;state.selectedIndex=current().state;
+ $('#up').disabled=!index;$('#down').disabled=index===list().length-1;labels();count();
+ $('aside [aria-pressed=true]').scrollIntoView({block:'nearest',inline:'nearest'});
+}
+title.oninput=()=>{current().title=title.value;labels();save()};
+body.oninput=()=>{current().body=body.value;count();save()};
+state.onchange=()=>{current().state=state.selectedIndex;save()};
+$('#add').onclick=()=>{index=list().push(blank())-1;save();render();title.focus()};
+$('#remove').onclick=()=>{if(confirm('Supprimer définitivement cette fiche ?')){list().splice(index,1);if(!list().length)list().push(blank());index=Math.min(index,list().length-1);save();render()}};
+function move(d){const a=list(),j=index+d;[a[index],a[j]]=[a[j],a[index]];index=j;save();render()}
+$('#up').onclick=()=>move(-1);$('#down').onclick=()=>move(1);
+function download(ext,content){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.download='Projet-Shaman-'+new Date().toISOString().slice(0,19).replaceAll(':','-')+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+$('#backup').onclick=()=>download('json',JSON.stringify(data,null,2));
+$('#read').onclick=()=>download('txt','PROJET SHAMAN\n'+tabs.map(([t])=>'\n'+t.toUpperCase()+'\n'+data[t].filter(f=>f.title||f.body).map(f=>'\n'+f.title+' ['+state.options[f.state].text+']\n'+f.body+'\n').join('')).join(''));
+$('#restore').onclick=()=>file.click();
+file.onchange=async()=>{if(!file.files.length)return;try{const next=parse(await file.files[0].text());if(confirm('Remplacer tout le carnet par ce fichier ? Sauvegarde la version actuelle avant de continuer.')){data=next;index=tab=0;save();render()}}catch{alert('Fichier incompatible. Choisis une sauvegarde JSON de Projet Shaman.')}finally{file.value=''}};
+render();
+</script></html>
